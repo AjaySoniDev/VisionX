@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="1260" viewBox="0 0 1960 1260" role="img" aria-label="VXN-RAMNet Research Prototype Architecture (Monochrome Dark)">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Inter, Arial, Helvetica, sans-serif; }
+      .mono { font-family: 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .eyebrow { font-size: 11px; font-weight: 700; fill: #8C939D; letter-spacing: 1.8px; }
+      .title { font-size: 29px; font-weight: 700; fill: #E5E7EB; letter-spacing: -0.3px; }
+      .subtitle { font-size: 13.8px; font-weight: 400; fill: #8C939D; }
+      .sec-title { font-size: 12px; font-weight: 700; fill: #E5E7EB; letter-spacing: 1.0px; }
+      .card-title { font-size: 13.4px; font-weight: 700; fill: #E5E7EB; }
+      .body { font-size: 11.2px; font-weight: 400; fill: #C4C9D0; }
+      .muted { font-size: 10.4px; font-weight: 400; fill: #8C939D; }
+      .chip { font-size: 9.8px; font-weight: 700; letter-spacing: 0.6px; }
+      .foot { font-size: 10.6px; font-weight: 400; fill: #8C939D; }
+    </style>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2126" stroke-width="0.7"/>
+    </pattern>
+
+    <marker id="arrHi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.8" markerHeight="6.8" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.6 5 L 0 8.8 z" fill="#D1D5DB"/>
+    </marker>
+    <marker id="arrMid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.4" markerHeight="6.4" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.6 5 L 0 8.8 z" fill="#9CA3AF"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.0" markerHeight="6.0" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.6 5 L 0 8.8 z" fill="#5A6068"/>
+    </marker>
+  </defs>
+
+  <rect width="1960" height="1260" fill="#111214"/>
+  <rect width="1960" height="1260" fill="url(#grid)"/>
+
+<line x1="48" y1="22" x2="1912" y2="22" stroke="#D1D5DB" stroke-width="1.6"/>
+<text x="48" y="48" class="eyebrow">VXN-RAMNET  ·  STANDALONE RESEARCH PROTOTYPE  ·  VISIONX CODE ARCHITECTURE</text>
+<text x="48" y="84" class="title">VXN-RAMNet — Causal Visual-Inertial Route-Memory Flow Architecture</text>
+<text x="48" y="108" class="subtitle">Hardware-agnostic streaming engine mapping synchronized camera + IMU packets to explainable navigation actions via adaptive route graphs &amp; turn-gated DTW.</text>
+<g><rect x="1506" y="36" width="118" height="22" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="1565.0" y="50.4" text-anchor="middle" class="chip" fill="#E5E7EB">RESEARCH CORE</text></g>
+<g><rect x="1634" y="36" width="114" height="22" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="1691.0" y="50.4" text-anchor="middle" class="chip" fill="#E5E7EB">PKT → ACTION</text></g>
+<g><rect x="1758" y="36" width="92" height="22" rx="4" fill="#25292E" stroke="#D1D5DB" stroke-width="0.9"/><text x="1804.0" y="50.4" text-anchor="middle" class="chip" fill="#E5E7EB">v1.0 SPEC</text></g>
+<g><rect x="1860" y="36" width="52" height="22" rx="4" fill="#16181B" stroke="#5A6068" stroke-width="0.9"/><text x="1886.0" y="50.4" text-anchor="middle" class="chip" fill="#8C939D">V2</text></g>
+<line x1="48" y1="126" x2="1912" y2="126" stroke="#343940" stroke-width="1.1"/>
+<rect x="48" y="148" width="1864" height="98" rx="10" fill="#16181B" stroke="#D1D5DB" stroke-width="1.6"/>
+<rect x="48" y="148" width="198" height="98" rx="10" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<rect x="230" y="149" width="16" height="96" fill="#25292E"/>
+<line x1="246" y1="148" x2="246" y2="246" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="147" y="184" text-anchor="middle" class="chip" fill="#8C939D">INPUT CONTRACT</text>
+<text x="147" y="208" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#E5E7EB">SensorPacket</text>
+<text x="147" y="228" text-anchor="middle" class="muted">2 Hz stream or replay</text>
+<rect x="268" y="168" width="222" height="58" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<text x="379.0" y="193" text-anchor="middle" font-size="11.6" font-weight="700" fill="#E5E7EB">VisionX V1 Belt (Pi AP)</text>
+<text x="379.0" y="211" text-anchor="middle" class="muted">OV5647 + BMI270 · TCP 8766</text>
+<rect x="504" y="168" width="214" height="58" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<text x="611.0" y="193" text-anchor="middle" font-size="11.6" font-weight="700" fill="#E5E7EB">Mobile / Wearable Cam</text>
+<text x="611.0" y="211" text-anchor="middle" class="muted">Android CameraX + IMU</text>
+<rect x="732" y="168" width="220" height="58" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<text x="842.0" y="193" text-anchor="middle" font-size="11.6" font-weight="700" fill="#E5E7EB">Offline Benchmark Suite</text>
+<text x="842.0" y="211" text-anchor="middle" class="muted">Recorded NPZ / CSV / Video</text>
+<rect x="976" y="164" width="914" height="66" rx="7" fill="#1D2024" stroke="#343940" stroke-width="1"/>
+<text x="994" y="187" class="mono" font-size="11.6" font-weight="700" fill="#E5E7EB">P_t = ( I_t ,  U_t ,  τ_t ,  d_t )</text>
+<text x="994" y="207" class="mono" font-size="10.4" fill="#C4C9D0">I_t: 640x480 JPEG/RGB   U_t: (50, 6) SI @ 100 Hz   τ_t: monotonic_ns   d_t: optional ToF mm (V2)</text>
+<path d="M 980 246 L 980 278" fill="none" stroke="#D1D5DB" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<rect x="48" y="278" width="468" height="200" rx="10" fill="#16181B" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="48" y="278" width="468" height="34" rx="10" fill="#25292E" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="48.8" y="298" width="466.4" height="14" fill="#25292E"/>
+  <line x1="48" y1="312" x2="516" y2="312" stroke="#5A6068" stroke-width="1.0"/>
+  <rect x="60" y="286" width="26" height="18" rx="4" fill="#111214" stroke="#9CA3AF" stroke-width="1.0"/>
+  <text x="73" y="298.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E5E7EB">01</text>
+  <text x="96" y="299" class="sec-title">SYNC, FRESHNESS &amp; QUALITY GATE</text>
+<rect x="66" y="328" width="432" height="134" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="80" y="351" font-size="13.0" font-weight="700" fill="#E5E7EB">Deterministic Admission Checks</text>
+  <g><rect x="444" y="337" width="44" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="466.0" y="349.4" text-anchor="middle" class="chip" fill="#E5E7EB">GATE</text></g>
+  <line x1="78" y1="360" x2="486" y2="360" stroke="#343940" stroke-width="0.9"/>
+  <text x="80" y="378" class="body">• Freshness:   age = now − τ_t ≤ 1.0 s (else FAULT)</text>
+  <text x="80" y="394.5" class="body">• Integrity:   strictly increasing τ &amp; finite SI</text>
+  <text x="80" y="411.0" class="body">• Image gate:  reject dark, blank &amp; blown frames</text>
+  <text x="80" y="427.5" class="body">• Blur gate:   flag sharp gyro RMS spikes</text>
+  <text x="80" y="444.0" class="body">• Queue:       bounded, drop stale &amp; count drops</text>
+<path d="M 516 378 L 552 378" fill="none" stroke="#D1D5DB" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<rect x="552" y="278" width="1360" height="200" rx="10" fill="#16181B" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="552" y="278" width="1360" height="34" rx="10" fill="#25292E" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="552.8" y="298" width="1358.4" height="14" fill="#25292E"/>
+  <line x1="552" y1="312" x2="1912" y2="312" stroke="#5A6068" stroke-width="1.0"/>
+  <rect x="564" y="286" width="26" height="18" rx="4" fill="#111214" stroke="#9CA3AF" stroke-width="1.0"/>
+  <text x="577" y="298.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E5E7EB">02</text>
+  <text x="600" y="299" class="sec-title">DUAL FEATURE EXTRACTORS  ·  SINGLE UNIFIED STACK (DESKTOP ↔ MOBILE)</text>
+<rect x="570" y="328" width="650" height="134" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="584" y="351" font-size="13.0" font-weight="700" fill="#E5E7EB">Visual Encoder  φ_V(I_t)  ·  EfficientNet-B0</text>
+  <g><rect x="1166" y="337" width="44" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="1188.0" y="349.4" text-anchor="middle" class="chip" fill="#E5E7EB">FP16</text></g>
+  <line x1="582" y1="360" x2="1208" y2="360" stroke="#343940" stroke-width="0.9"/>
+  <text x="584" y="378" class="body">Frozen ImageNet backbone → Global Avg Pool → 1,280-D float32</text>
+  <text x="584" y="394.5" class="mono" font-size="10.4" fill="#E5E7EB">q_t = v / ||v||₂   ⇒   cosine similarity = q_t · m_j ∈ [−1, 1]</text>
+  <text x="584" y="411.0" class="body">Single export: LiteRT / ONNX FP16 (no Keras vs PyTorch split)</text>
+  <text x="584" y="427.5" class="body">Parity requirement: max cosine delta &lt; 1e-4 (Python ↔ Android)</text>
+<rect x="1242" y="328" width="652" height="134" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="1256" y="351" font-size="13.0" font-weight="700" fill="#E5E7EB">IMU Kinematic Engine  φ_I(U_t)  ·  0.5 s Causal</text>
+  <g><rect x="1831.6" y="337" width="52.400000000000006" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="1857.8" y="349.4" text-anchor="middle" class="chip" fill="#E5E7EB">CAUSAL</text></g>
+  <line x1="1254" y1="360" x2="1882" y2="360" stroke="#343940" stroke-width="0.9"/>
+  <text x="1256" y="378" class="body">6-position bias/scale + rest gyro bias (no cm-integration!)</text>
+  <text x="1256" y="394.5" class="mono" font-size="10.4" fill="#E5E7EB">Δyaw_t = ∫ ω(s) · ĝ(s) ds   (gravity-projected, tilt-tolerant)</text>
+  <text x="1256" y="411.0" class="body">motion ∈ {STOPPED, WALKING}   ·   stability ∈ {0, 1}</text>
+  <text x="1256" y="427.5" class="body">turn ∈ {NONE, LEFT (&gt;+35°), RIGHT (&lt;−35°), TURNAROUND (&gt;140°)}</text>
+<line x1="895" y1="478" x2="895" y2="496" stroke="#9CA3AF" stroke-width="1.6"/>
+<line x1="1568" y1="478" x2="1568" y2="496" stroke="#9CA3AF" stroke-width="1.6"/>
+<line x1="410" y1="496" x2="1568" y2="496" stroke="#9CA3AF" stroke-width="1.6"/>
+<path d="M 410 496 L 410 516" fill="none" stroke="#D1D5DB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 1356 496 L 1356 516" fill="none" stroke="#D1D5DB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<g><rect x="613.0" y="487.0" width="74" height="18" rx="4" fill="#111214" stroke="#5A6068" stroke-width="0.9"/><text x="650" y="499.4" text-anchor="middle" class="chip" fill="#C4C9D0">(q_t , φ_I)</text></g>
+<g><rect x="1093.0" y="487.0" width="74" height="18" rx="4" fill="#111214" stroke="#5A6068" stroke-width="0.9"/><text x="1130" y="499.4" text-anchor="middle" class="chip" fill="#C4C9D0">(q_t , φ_I)</text></g>
+<rect x="48" y="516" width="720" height="368" rx="10" fill="#16181B" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="48" y="516" width="720" height="34" rx="10" fill="#25292E" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="48.8" y="536" width="718.4" height="14" fill="#25292E"/>
+  <line x1="48" y1="550" x2="768" y2="550" stroke="#5A6068" stroke-width="1.0"/>
+  <rect x="60" y="524" width="26" height="18" rx="4" fill="#111214" stroke="#9CA3AF" stroke-width="1.0"/>
+  <text x="73" y="536.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E5E7EB">A</text>
+  <text x="96" y="537" class="sec-title">LEARNING MODE  ·  learn(packet)  →  ROUTE MEMORY GRAPH G = (V, E)</text>
+<rect x="66" y="566" width="684" height="96" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="80" y="589" font-size="13.0" font-weight="700" fill="#E5E7EB">Adaptive Keyframe Selector (4–6x Compression)</text>
+  <g><rect x="674.8" y="575" width="65.2" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="707.4" y="587.4" text-anchor="middle" class="chip" fill="#E5E7EB">ADAPTIVE</text></g>
+  <line x1="78" y1="598" x2="738" y2="598" stroke="#343940" stroke-width="0.9"/>
+  <text x="80" y="616" class="body">Insert node v_i ONLY on meaningful visual or kinematic change:</text>
+  <text x="80" y="632.5" class="mono" font-size="10.4" fill="#E5E7EB">(q_t · m_last &lt; 0.85)   OR   (|Δyaw_accum| ≥ 25°)   OR   turn / stop→walk</text>
+  <text x="80" y="649.0" class="body">Compresses 5-min walk (~600 frames) → ~80–150 nodes (~250–400 KB fp16)</text>
+<rect x="66" y="678" width="684" height="114" rx="8" fill="#1D2024" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="80" y="700" font-size="11.4" font-weight="700" fill="#E5E7EB">Directed Multi-Turn Route Graph G = (V, E)</text>
+<text x="736" y="700" text-anchor="end" class="muted">Arbitrary turns &amp; branches</text>
+<path d="M 158 732 L 238 732" fill="none" stroke="#D1D5DB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 238 743 L 158 743" fill="none" stroke="#5A6068" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arrDim)"/>
+<path d="M 286 732 L 376 732" fill="none" stroke="#D1D5DB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 376 743 L 286 743" fill="none" stroke="#5A6068" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arrDim)"/>
+<path d="M 424 732 L 514 732" fill="none" stroke="#D1D5DB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 514 743 L 424 743" fill="none" stroke="#5A6068" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arrDim)"/>
+<path d="M 562 732 L 652 732" fill="none" stroke="#D1D5DB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 652 743 L 562 743" fill="none" stroke="#5A6068" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arrDim)"/>
+<circle cx="134" cy="736" r="20" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<text x="134" y="740" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#E5E7EB">v₀</text>
+<text x="134" y="767" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8C939D">START</text>
+<circle cx="262" cy="736" r="20" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<text x="262" y="740" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#E5E7EB">v₁..₈</text>
+<text x="262" y="767" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8C939D">EDGE e1</text>
+<circle cx="400" cy="736" r="20" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<text x="400" y="740" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#E5E7EB">v₉</text>
+<text x="400" y="767" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8C939D">TURN L</text>
+<circle cx="538" cy="736" r="20" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<text x="538" y="740" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#E5E7EB">v₁₀..₁₅</text>
+<text x="538" y="767" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8C939D">EDGE e2</text>
+<circle cx="676" cy="736" r="20" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<text x="676" y="740" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#E5E7EB">v₁₆</text>
+<text x="676" y="767" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8C939D">GOAL</text>
+<g><rect x="249.0" y="770.0" width="318" height="18" rx="4" fill="#111214" stroke="#5A6068" stroke-width="0.9"/><text x="408.0" y="782.4" text-anchor="middle" class="chip" fill="#C4C9D0">e_rev: separate reverse-view edge for 180° return</text></g>
+<rect x="66" y="804" width="684" height="66" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="80" y="827" font-size="12.2" font-weight="700" fill="#E5E7EB">Node Record &amp; Provenance</text>
+  <line x1="78" y1="836" x2="738" y2="836" stroke="#343940" stroke-width="0.9"/>
+  <text x="80" y="854" class="mono" font-size="10.4" fill="#E5E7EB">v_i = { id, edge_id, emb: fp16[1280], grav_u, rel_yaw, motion, turn, t_ns }</text>
+<path d="M 768 734 L 814 734" fill="none" stroke="#D1D5DB" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<g><rect x="778.0" y="705.0" width="26" height="18" rx="4" fill="#111214" stroke="#5A6068" stroke-width="0.9"/><text x="791" y="717.4" text-anchor="middle" class="chip" fill="#C4C9D0">G</text></g>
+<rect x="814" y="516" width="1098" height="368" rx="10" fill="#16181B" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="814" y="516" width="1098" height="34" rx="10" fill="#25292E" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="814.8" y="536" width="1096.4" height="14" fill="#25292E"/>
+  <line x1="814" y1="550" x2="1912" y2="550" stroke="#5A6068" stroke-width="1.0"/>
+  <rect x="826" y="524" width="26" height="18" rx="4" fill="#111214" stroke="#9CA3AF" stroke-width="1.0"/>
+  <text x="839" y="536.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E5E7EB">B</text>
+  <text x="862" y="537" class="sec-title">ASSIST MODE  ·  assist(packet)  →  CAUSAL DTW &amp; SELECTIVE GUIDANCE</text>
+<rect x="832" y="566" width="524" height="150" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="846" y="589" font-size="13.0" font-weight="700" fill="#E5E7EB">Online Causal Subsequence DTW</text>
+  <g><rect x="1274.4" y="575" width="71.6" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="1310.2" y="587.4" text-anchor="middle" class="chip" fill="#E5E7EB">CAUSAL DP</text></g>
+  <line x1="844" y1="598" x2="1344" y2="598" stroke="#343940" stroke-width="0.9"/>
+  <text x="846" y="616" class="body">• Strictly past-only sliding window  (W = 6–10 frames)</text>
+  <text x="846" y="632.5" class="body">• Open-start / open-end  (start or pause anywhere)</text>
+  <text x="846" y="649.0" class="body">• Transitions: stay or advance +1..+3  (pen = 0.015)</text>
+  <text x="846" y="665.5" class="body">• Local neighborhood K  →  O(W·K) per 500 ms tick</text>
+  <text x="846" y="682.0" class="body">• Global relocalization fallback after gap &gt; 1.5 s</text>
+<rect x="1374" y="566" width="520" height="150" rx="8" fill="#25292E" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="1392" y="592" font-size="12.6" font-weight="700" fill="#E5E7EB">Turn-Gated Multimodal Cost Function</text>
+<line x1="1390" y1="602" x2="1878" y2="602" stroke="#5A6068" stroke-width="0.9"/>
+<text x="1392" y="630" class="mono" font-size="12" fill="#E5E7EB">c_vis(q_t, m_j) = (1 − q_t · m_j) / 2</text>
+<text x="1392" y="656" class="mono" font-size="12" fill="#E5E7EB">c(q_t, m_j) = (1 − w_t)·c_vis + w_t·c_turn</text>
+<text x="1392" y="684" class="body">• w_t = 0.00 when straight (prevents noise hurt)</text>
+<text x="1392" y="702" class="body">• w_t ∈ (0, 0.25] only on clear turn events</text>
+<rect x="832" y="734" width="378" height="134" rx="8" fill="#1D2024" stroke="#5A6068" stroke-width="1.25"/>
+  <text x="846" y="757" font-size="13.0" font-weight="700" fill="#E5E7EB">Route State Estimator</text>
+  <g><rect x="1154.0" y="743" width="46.0" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="1177.0" y="755.4" text-anchor="middle" class="chip" fill="#E5E7EB">STATE</text></g>
+  <line x1="844" y1="766" x2="1198" y2="766" stroke="#343940" stroke-width="0.9"/>
+  <text x="846" y="784" class="body">Tracks matched (edge_id, node_j)</text>
+  <text x="846" y="800.5" class="body">Computes progress ∈ [0, 1]</text>
+  <text x="846" y="817.0" class="body">Checks heading_ok &amp; next_turn</text>
+  <text x="846" y="833.5" class="body">Measures top-2 margin &amp; span</text>
+<rect x="1228" y="734" width="666" height="134" rx="8" fill="#25292E" stroke="#D1D5DB" stroke-width="1.25"/>
+  <text x="1242" y="757" font-size="13.0" font-weight="700" fill="#E5E7EB">Evidence-Gated Decision Policy (Ordered Rules)</text>
+  <g><rect x="1812.4" y="743" width="71.6" height="18" rx="4" fill="#25292E" stroke="#9CA3AF" stroke-width="0.9"/><text x="1848.2" y="755.4" text-anchor="middle" class="chip" fill="#E5E7EB">SELECTIVE</text></g>
+  <line x1="1240" y1="766" x2="1882" y2="766" stroke="#343940" stroke-width="0.9"/>
+  <text x="1242" y="784" class="mono" font-size="10.4" fill="#E5E7EB">1. FAULT     (age &gt; 1.0 s / dead sensor)  →  STOP_SENSOR_FAULT</text>
+  <text x="1242" y="800.5" class="mono" font-size="10.4" fill="#E5E7EB">2. SAFETY    (V2 tof_mm &lt; d_stop)         →  STOP_OBSTACLE</text>
+  <text x="1242" y="817.0" class="mono" font-size="10.4" fill="#E5E7EB">3. OFF-ROUTE (sim &lt; τ_u × M frames)       →  STOP_OFF_ROUTE</text>
+  <text x="1242" y="833.5" class="mono" font-size="10.4" fill="#E5E7EB">4. UNCERTAIN (margin &lt; τ_m)               →  SLOW_DOWN_UNCERTAIN</text>
+  <text x="1242" y="850.0" class="mono" font-size="10.4" fill="#E5E7EB">5. ON-ROUTE  (lookahead + hysteresis)     →  STRAIGHT / PREP / TURN / ARRIVED</text>
+<path d="M 1374 641 L 1356 641" fill="none" stroke="#9CA3AF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 1021 716 L 1021 734" fill="none" stroke="#D1D5DB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 1210 801 L 1228 801" fill="none" stroke="#D1D5DB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 1561 884 L 1561 916" fill="none" stroke="#D1D5DB" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<rect x="48" y="916" width="1864" height="102" rx="10" fill="#16181B" stroke="#D1D5DB" stroke-width="1.6"/>
+<rect x="48" y="916" width="198" height="102" rx="10" fill="#25292E" stroke="#D1D5DB" stroke-width="1.6"/>
+<rect x="230" y="917" width="16" height="100" fill="#25292E"/>
+<line x1="246" y1="916" x2="246" y2="1018" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="147" y="954" text-anchor="middle" class="chip" fill="#8C939D">OUTPUT CONTRACT</text>
+<text x="147" y="978" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#E5E7EB">UserAction</text>
+<text x="147" y="998" text-anchor="middle" class="muted">Speakable JSON action</text>
+<text x="270" y="945" class="mono" font-size="11.2" font-weight="700" fill="#E5E7EB">{ action, spoken, priority, status, progress, confidence, route_id, edge_id, timestamp_ns, reason }</text>
+<g><rect x="270" y="960" width="135.3" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="337.65" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">CONTINUE_STRAIGHT</text></g>
+<g><rect x="418" y="960" width="107.7" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="471.85" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">PREPARE_L / R</text></g>
+<g><rect x="536" y="960" width="87.0" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="579.5" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">TURN_L / R</text></g>
+<g><rect x="634" y="960" width="93.9" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="680.95" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">TURN_AROUND</text></g>
+<g><rect x="746" y="960" width="68" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="780.0" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">ARRIVED</text></g>
+<g><rect x="826" y="960" width="149.1" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="900.55" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">SLOW_DOWN_UNCERTAIN</text></g>
+<g><rect x="992" y="960" width="114.60000000000001" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="1049.3" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">STOP_OFF_ROUTE</text></g>
+<g><rect x="1122" y="960" width="142.2" height="23" rx="4" fill="#1D2024" stroke="#5A6068" stroke-width="0.9"/><text x="1193.1" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">STOP_OBSTACLE (V2)</text></g>
+<g><rect x="1276" y="960" width="135.3" height="23" rx="4" fill="#1D2024" stroke="#9CA3AF" stroke-width="0.9"/><text x="1343.65" y="974.9" text-anchor="middle" class="chip" fill="#E5E7EB">STOP_SENSOR_FAULT</text></g>
+<text x="270" y="1003" class="muted">Consumed directly by VisionX Android TTS (3-channel arbiter → bone-conduction earphones) OR by offline evaluation runners.</text>
+<rect x="48" y="1044" width="1864" height="152" rx="10" fill="#16181B" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="48" y="1044" width="1864" height="34" rx="10" fill="#25292E" stroke="#5A6068" stroke-width="1.3"/>
+  <rect x="48.8" y="1064" width="1862.4" height="14" fill="#25292E"/>
+  <line x1="48" y1="1078" x2="1912" y2="1078" stroke="#5A6068" stroke-width="1.0"/>
+  <rect x="60" y="1052" width="26" height="18" rx="4" fill="#111214" stroke="#9CA3AF" stroke-width="1.0"/>
+  <text x="73" y="1064.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E5E7EB">EV</text>
+  <text x="96" y="1065" class="sec-title">REPRODUCIBLE RESEARCH &amp; BENCHMARKING PROTOCOL  ·  ABLATIONS A1–A5</text>
+<rect x="68" y="1092" width="248" height="88" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<line x1="80" y1="1118" x2="304" y2="1118" stroke="#343940" stroke-width="0.9"/>
+<text x="80" y="1112" font-size="11.6" font-weight="700" fill="#E5E7EB">A1 · Keyframe Graph</text>
+<text x="80" y="1139" class="body">All frames vs. adaptive</text>
+<text x="80" y="1156" class="body">nodes (KB, ms, acc)</text>
+<rect x="330" y="1092" width="248" height="88" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<line x1="342" y1="1118" x2="566" y2="1118" stroke="#343940" stroke-width="0.9"/>
+<text x="342" y="1112" font-size="11.6" font-weight="700" fill="#E5E7EB">A2 · Turn-Gated IMU</text>
+<text x="342" y="1139" class="body">Visual-only vs. always-on</text>
+<text x="342" y="1156" class="body">vs. turn-gated cost</text>
+<rect x="592" y="1092" width="248" height="88" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<line x1="604" y1="1118" x2="828" y2="1118" stroke="#343940" stroke-width="0.9"/>
+<text x="604" y="1112" font-size="11.6" font-weight="700" fill="#E5E7EB">A3 · Abstention</text>
+<text x="604" y="1139" class="body">Forced-choice vs. selective</text>
+<text x="604" y="1156" class="body">risk / coverage curves</text>
+<rect x="854" y="1092" width="248" height="88" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<line x1="866" y1="1118" x2="1090" y2="1118" stroke="#343940" stroke-width="0.9"/>
+<text x="866" y="1112" font-size="11.6" font-weight="700" fill="#E5E7EB">A4 · Robustness</text>
+<text x="866" y="1139" class="body">New day, lighting, speed,</text>
+<text x="866" y="1156" class="body">crowds &amp; off-route lures</text>
+<rect x="1116" y="1092" width="248" height="88" rx="7" fill="#1D2024" stroke="#5A6068" stroke-width="1.1"/>
+<line x1="1128" y1="1118" x2="1352" y2="1118" stroke="#343940" stroke-width="0.9"/>
+<text x="1128" y="1112" font-size="11.6" font-weight="700" fill="#E5E7EB">A5 · Edge Parity</text>
+<text x="1128" y="1139" class="body">Python desktop vs. Android</text>
+<text x="1128" y="1156" class="body">FP16 (&lt;1e-4, p95 &lt;500 ms)</text>
+<rect x="1382" y="1092" width="510" height="88" rx="7" fill="#25292E" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="1398" y="1114" font-size="11.8" font-weight="700" fill="#E5E7EB">Full Session Evidence Log (Every Run)</text>
+<text x="1398" y="1137" class="body">• Raw JPEG + raw/cal IMU CSV + pi_monotonic_ns + ground-truth tags</text>
+<text x="1398" y="1156" class="body">• Enrollment &amp; query embeddings (.npz) + model SHA-256 + UserAction JSONL</text>
+<text x="48" y="1228" class="foot">Metrics: Selective Risk · Coverage · Wrong-Turn Rate · Unknown False-Accept · AUROC · Reacquisition Latency · Memory (KB) · p95 (&lt;500 ms)</text>
+<text x="1912" y="1228" text-anchor="end" class="foot">VXN-RAMNet Independent Research Prototype  ·  Monochrome Technical Specification  ·  Plugs into VisionX</text>
+</svg>

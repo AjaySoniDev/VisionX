@@ -42,6 +42,8 @@ A rigid central electronics pouch mounted on a hook-and-loop (Velcro) waist belt
 ---
 
 ## Diagrams & Reference Photos (`diagrams/`)
+- `VisionX_V1_Deep_Architecture_DarkMono.svg` / `.png` — Complete monochrome VisionX V1 end-to-end architecture (Belt + Pi AP + Android + VXN-RAMNet + Bone-Conduction Audio + V2 ToF slot)
+- `VXN-RAMNet_Research_Architecture_DarkMono.svg` / `.png` — Standalone monochrome VXN-RAMNet research prototype & `SensorPacket → UserAction` core architecture
 - `belt_layout_v1.jpg` — Final v1 belt wiring & mechanical layout
 - `architecture.png/.svg/.dot` — Checkpoint 04/05 Pi ↔ Laptop pipeline
 - `evidence_flow.png/.svg/.dot` — Evidence provenance flow
