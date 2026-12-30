@@ -1,0 +1,16 @@
+{
+  "reference_deg": 90.0,
+  "reference_method": "nominal right-angle support",
+  "pivot": "long edge",
+  "actual_movement_start_s": null,
+  "actual_movement_end_s": null,
+  "physical_observations": "",
+  "start_window_s": [
+    2,
+    7
+  ],
+  "end_window_s": [
+    21,
+    26
+  ]
+}

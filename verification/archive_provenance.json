@@ -1,0 +1,427 @@
+[
+  {
+    "source": "conversation/All(1).zip",
+    "sha256": "f9d30322a238b2fc26781fc3bfbcb982705dcf309711d855dcc4081063a491e2",
+    "canonical_archive": "All.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_02_Final(2).zip",
+    "sha256": "00044f476b6ff841e6ede477abd3b75b4120f62b8d8cad47561e4ddc1082a238",
+    "canonical_archive": "VisionX_Checkpoint_02_Final.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_03_2026-12-02(1).zip",
+    "sha256": "e799689ccee3cf8f263034b8ca88eb64eeb637e003c03e666a15d51f9f6b27b8",
+    "canonical_archive": "VisionX_Checkpoint_03_2026-12-02.zip"
+  },
+  {
+    "source": "all/VisionX_RETURN_journey_20261202T162556_962774Z.zip",
+    "sha256": "fd2359a67a4bc75ec41abc6e90eae82d09502e5f6b4cdd5086f57f5915986f7a",
+    "canonical_archive": "VisionX_RETURN_journey_20261202T162556_962774Z.zip"
+  },
+  {
+    "source": "all/VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip",
+    "sha256": "d4cd16cafdcf3ce05a10b63bb3d5c3cddfbec7427b0454a9f1a77de6beef1622",
+    "canonical_archive": "VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip"
+  },
+  {
+    "source": "all/VisionX_DTW_results_20261202T165230_813440Z.zip",
+    "sha256": "9d85dd3816e7679bae9cf88fd65b69fbf017200feaecd5a40b8c53fcbf504a31",
+    "canonical_archive": "VisionX_DTW_results_20261202T165230_813440Z.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T162123_909096Z.zip",
+    "sha256": "0beee0080aacf23db778cd55ba3ac1b6335a947565de2959dd207482108b5688",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T162123_909096Z.zip"
+  },
+  {
+    "source": "all/VisionX_Integrated_run_20261202T161712_385135Z.zip",
+    "sha256": "b22530c149298502ed7e9af8ba60336cb6c29fd95805bd50672c600fee979fff",
+    "canonical_archive": "VisionX_Integrated_run_20261202T161712_385135Z.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T160649_680751Z.zip",
+    "sha256": "df1e2d4e0b3b20c28e530081b961522f176134f6efdf30da41ec1cef00f7461a",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T160649_680751Z.zip"
+  },
+  {
+    "source": "all/VisionX_Integrated_Prototype.zip",
+    "sha256": "5db19befdaea78a7bd6ac7da1cf0969e4eb45afc2073fe16eadf65f5dfb237d0",
+    "canonical_archive": "VisionX_Integrated_Prototype.zip"
+  },
+  {
+    "source": "all/VisionX_RETURN_journey_20261202T162617_966677Z.zip",
+    "sha256": "7810d6d953685fe6358adc8af7ce8d7934e134766ae8105ea00fa6025b71aaa6",
+    "canonical_archive": "VisionX_RETURN_journey_20261202T162617_966677Z.zip"
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live.zip",
+    "sha256": "ffe8183e444ec96ae24a0cf4bb3a7bd14560fb977fb601d43a274a7d158221fa",
+    "canonical_archive": "VisionX_Phase_4_3_Live.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T161228_694021Z.zip",
+    "sha256": "de4acdba7bd3a9b9230542d6313750ae400ead2973a8d2a70736a63e5397b466",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T161228_694021Z.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T161713_322505Z.zip",
+    "sha256": "1cc7c47a8f1949696f0923d161734fb3af0387b1dd26fb759aa697dc0276fd8e",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T161713_322505Z.zip"
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW.zip",
+    "sha256": "e2568e167ca78d9449eb6a72ffc86e483abec600375a6006801ed4bd4e499422",
+    "canonical_archive": "VisionX_Phase_4_2_DTW.zip"
+  },
+  {
+    "source": "all/VisionX_Journey_Recorder/VisionX_Journey_Recorder/journeys/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Linear_journey_20261202T101711_684059Z.zip",
+    "sha256": "6523317bbe46934f1569d688ca96d3a1feffdadb216bef71c9a725b95d794057",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101711_684059Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_2026-11-28(1).zip",
+    "sha256": "4f270ac70976e84a9e93c37f1d6b323203e40f3fdbd136e7d44eee80c2993d0d",
+    "canonical_archive": "VisionX_Checkpoint_2026-11-28(1).zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_02_Visual_Inertial_Foundation.zip",
+    "sha256": "996270c5768db4d5180b5f62d4ba9ef7a10c6b1f681893a6af2a242d3f79c528",
+    "canonical_archive": "VisionX_Checkpoint_02_Visual_Inertial_Foundation.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_6_Motion_Segmentation.zip",
+    "sha256": "e25291d10f30f67f9119269adb10680f3df429e8537b2c910591d61cccc89ef5",
+    "canonical_archive": "VisionX_Phase_3_6_Motion_Segmentation.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_5_Linear_Motion.zip",
+    "sha256": "023622a89b805f8f69993fdfaf6013ff29af97ca260370744106c7dcadf8453f",
+    "canonical_archive": "VisionX_Phase_3_5_Linear_Motion.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_02_Final(1).zip",
+    "sha256": "00044f476b6ff841e6ede477abd3b75b4120f62b8d8cad47561e4ddc1082a238",
+    "canonical_archive": "VisionX_Checkpoint_02_Final.zip"
+  },
+  {
+    "source": "conversation/VisionX_Linear_journey_20261202T101355_222812Z.zip",
+    "sha256": "6e72ac824839b4eb279c48f3d12f2bd39dff562c1cbd4620a4ea648857acfb1a",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101355_222812Z.zip"
+  },
+  {
+    "source": "conversation/journey_20261202T091134_207889Z.zip",
+    "sha256": "17e8ceb6b5bd061e4e2e0bbd9a3aeddc2f7e66ef70b0845c1f9cd694198184e4",
+    "canonical_archive": "journey_20261202T091134_207889Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_Offline_Analysis.zip",
+    "sha256": "4b44c905f886592e72c10ce7179e1436923be6ff3daeeaa9149f2f26a7bf0351",
+    "canonical_archive": "VisionX_Phase_3_Offline_Analysis.zip"
+  },
+  {
+    "source": "conversation/VisionX_Linear_journey_20261202T101924_181345Z.zip",
+    "sha256": "3794507155511ea02c0849e6fb52eed1f29c927114204cf9ea13ef9711e5ea03",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101924_181345Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Journey_Recorder.zip",
+    "sha256": "b12ce83c22a591088d4aa0d12b1fba599ac7ca173fa5e292950e21f71cd012b3",
+    "canonical_archive": "VisionX_Journey_Recorder.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_2_Rotation_Validation.zip",
+    "sha256": "11cd57b4c32ca1e7b270686bdd44d774cb579dec2b2eac1e99c7391b46e519d3",
+    "canonical_archive": "VisionX_Phase_3_2_Rotation_Validation.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_03_2026-12-02.zip",
+    "sha256": "e799689ccee3cf8f263034b8ca88eb64eeb637e003c03e666a15d51f9f6b27b8",
+    "canonical_archive": "VisionX_Checkpoint_03_2026-12-02.zip"
+  },
+  {
+    "source": "all/VisionX_RETURN_journey_20261202T162556_962774Z.zip",
+    "sha256": "fd2359a67a4bc75ec41abc6e90eae82d09502e5f6b4cdd5086f57f5915986f7a",
+    "canonical_archive": "VisionX_RETURN_journey_20261202T162556_962774Z.zip"
+  },
+  {
+    "source": "all/VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip",
+    "sha256": "d4cd16cafdcf3ce05a10b63bb3d5c3cddfbec7427b0454a9f1a77de6beef1622",
+    "canonical_archive": "VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip"
+  },
+  {
+    "source": "all/VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z - Copy.zip",
+    "sha256": "d4cd16cafdcf3ce05a10b63bb3d5c3cddfbec7427b0454a9f1a77de6beef1622",
+    "canonical_archive": "VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip"
+  },
+  {
+    "source": "all/VisionX_DTW_results_20261202T165230_813440Z.zip",
+    "sha256": "9d85dd3816e7679bae9cf88fd65b69fbf017200feaecd5a40b8c53fcbf504a31",
+    "canonical_archive": "VisionX_DTW_results_20261202T165230_813440Z.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T162123_909096Z.zip",
+    "sha256": "0beee0080aacf23db778cd55ba3ac1b6335a947565de2959dd207482108b5688",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T162123_909096Z.zip"
+  },
+  {
+    "source": "all/VisionX_Integrated_run_20261202T161712_385135Z.zip",
+    "sha256": "b22530c149298502ed7e9af8ba60336cb6c29fd95805bd50672c600fee979fff",
+    "canonical_archive": "VisionX_Integrated_run_20261202T161712_385135Z.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T160649_680751Z.zip",
+    "sha256": "df1e2d4e0b3b20c28e530081b961522f176134f6efdf30da41ec1cef00f7461a",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T160649_680751Z.zip"
+  },
+  {
+    "source": "all/VisionX_Integrated_Prototype.zip",
+    "sha256": "5db19befdaea78a7bd6ac7da1cf0969e4eb45afc2073fe16eadf65f5dfb237d0",
+    "canonical_archive": "VisionX_Integrated_Prototype.zip"
+  },
+  {
+    "source": "all/VisionX_RETURN_journey_20261202T162617_966677Z.zip",
+    "sha256": "7810d6d953685fe6358adc8af7ce8d7934e134766ae8105ea00fa6025b71aaa6",
+    "canonical_archive": "VisionX_RETURN_journey_20261202T162617_966677Z.zip"
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live.zip",
+    "sha256": "ffe8183e444ec96ae24a0cf4bb3a7bd14560fb977fb601d43a274a7d158221fa",
+    "canonical_archive": "VisionX_Phase_4_3_Live.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T161228_694021Z.zip",
+    "sha256": "de4acdba7bd3a9b9230542d6313750ae400ead2973a8d2a70736a63e5397b466",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T161228_694021Z.zip"
+  },
+  {
+    "source": "all/VisionX_OUTBOUND_journey_20261202T161713_322505Z.zip",
+    "sha256": "1cc7c47a8f1949696f0923d161734fb3af0387b1dd26fb759aa697dc0276fd8e",
+    "canonical_archive": "VisionX_OUTBOUND_journey_20261202T161713_322505Z.zip"
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW.zip",
+    "sha256": "e2568e167ca78d9449eb6a72ffc86e483abec600375a6006801ed4bd4e499422",
+    "canonical_archive": "VisionX_Phase_4_2_DTW.zip"
+  },
+  {
+    "source": "all/VisionX_Journey_Recorder/VisionX_Journey_Recorder/journeys/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Linear_journey_20261202T101711_684059Z.zip",
+    "sha256": "6523317bbe46934f1569d688ca96d3a1feffdadb216bef71c9a725b95d794057",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101711_684059Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_2026-11-28(1).zip",
+    "sha256": "4f270ac70976e84a9e93c37f1d6b323203e40f3fdbd136e7d44eee80c2993d0d",
+    "canonical_archive": "VisionX_Checkpoint_2026-11-28(1).zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_02_Visual_Inertial_Foundation.zip",
+    "sha256": "996270c5768db4d5180b5f62d4ba9ef7a10c6b1f681893a6af2a242d3f79c528",
+    "canonical_archive": "VisionX_Checkpoint_02_Visual_Inertial_Foundation.zip"
+  },
+  {
+    "source": "conversation/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip",
+    "sha256": "d4cd16cafdcf3ce05a10b63bb3d5c3cddfbec7427b0454a9f1a77de6beef1622",
+    "canonical_archive": "VisionX_Live_run_20261202T171338_330233Z_20261202T171719_200484Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_6_Motion_Segmentation.zip",
+    "sha256": "e25291d10f30f67f9119269adb10680f3df429e8537b2c910591d61cccc89ef5",
+    "canonical_archive": "VisionX_Phase_3_6_Motion_Segmentation.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_5_Linear_Motion.zip",
+    "sha256": "023622a89b805f8f69993fdfaf6013ff29af97ca260370744106c7dcadf8453f",
+    "canonical_archive": "VisionX_Phase_3_5_Linear_Motion.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_02_Final(1).zip",
+    "sha256": "00044f476b6ff841e6ede477abd3b75b4120f62b8d8cad47561e4ddc1082a238",
+    "canonical_archive": "VisionX_Checkpoint_02_Final.zip"
+  },
+  {
+    "source": "conversation/VisionX_Linear_journey_20261202T101355_222812Z.zip",
+    "sha256": "6e72ac824839b4eb279c48f3d12f2bd39dff562c1cbd4620a4ea648857acfb1a",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101355_222812Z.zip"
+  },
+  {
+    "source": "conversation/journey_20261202T091134_207889Z.zip",
+    "sha256": "17e8ceb6b5bd061e4e2e0bbd9a3aeddc2f7e66ef70b0845c1f9cd694198184e4",
+    "canonical_archive": "journey_20261202T091134_207889Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_DTW_results_20261202T165230_813440Z.zip",
+    "sha256": "9d85dd3816e7679bae9cf88fd65b69fbf017200feaecd5a40b8c53fcbf504a31",
+    "canonical_archive": "VisionX_DTW_results_20261202T165230_813440Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_Offline_Analysis.zip",
+    "sha256": "4b44c905f886592e72c10ce7179e1436923be6ff3daeeaa9149f2f26a7bf0351",
+    "canonical_archive": "VisionX_Phase_3_Offline_Analysis.zip"
+  },
+  {
+    "source": "conversation/VisionX_Linear_journey_20261202T101924_181345Z.zip",
+    "sha256": "3794507155511ea02c0849e6fb52eed1f29c927114204cf9ea13ef9711e5ea03",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101924_181345Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Journey_Recorder.zip",
+    "sha256": "b12ce83c22a591088d4aa0d12b1fba599ac7ca173fa5e292950e21f71cd012b3",
+    "canonical_archive": "VisionX_Journey_Recorder.zip"
+  },
+  {
+    "source": "conversation/VisionX_Integrated_run_20261202T161712_385135Z.zip",
+    "sha256": "b22530c149298502ed7e9af8ba60336cb6c29fd95805bd50672c600fee979fff",
+    "canonical_archive": "VisionX_Integrated_run_20261202T161712_385135Z.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_3_2_Rotation_Validation.zip",
+    "sha256": "11cd57b4c32ca1e7b270686bdd44d774cb579dec2b2eac1e99c7391b46e519d3",
+    "canonical_archive": "VisionX_Phase_3_2_Rotation_Validation.zip"
+  },
+  {
+    "source": "conversation/VisionX_Integrated_Prototype.zip",
+    "sha256": "5db19befdaea78a7bd6ac7da1cf0969e4eb45afc2073fe16eadf65f5dfb237d0",
+    "canonical_archive": "VisionX_Integrated_Prototype.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_4_3_Live.zip",
+    "sha256": "ffe8183e444ec96ae24a0cf4bb3a7bd14560fb977fb601d43a274a7d158221fa",
+    "canonical_archive": "VisionX_Phase_4_3_Live.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_03_2026-12-02.zip",
+    "sha256": "e799689ccee3cf8f263034b8ca88eb64eeb637e003c03e666a15d51f9f6b27b8",
+    "canonical_archive": "VisionX_Checkpoint_03_2026-12-02.zip"
+  },
+  {
+    "source": "conversation/VisionX_Phase_4_2_DTW.zip",
+    "sha256": "e2568e167ca78d9449eb6a72ffc86e483abec600375a6006801ed4bd4e499422",
+    "canonical_archive": "VisionX_Phase_4_2_DTW.zip"
+  },
+  {
+    "source": "conversation/VisionX_Checkpoint_02_Final.zip",
+    "sha256": "00044f476b6ff841e6ede477abd3b75b4120f62b8d8cad47561e4ddc1082a238",
+    "canonical_archive": "VisionX_Checkpoint_02_Final.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_02_Visual_Inertial_Foundation_996270c5/VisionX_Checkpoint_02_Visual_Inertial_Foundation/07_Original_Archives/VisionX_Checkpoint_2026-11-28(1).zip",
+    "sha256": "4f270ac70976e84a9e93c37f1d6b323203e40f3fdbd136e7d44eee80c2993d0d",
+    "canonical_archive": "VisionX_Checkpoint_2026-11-28(1).zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_02_Visual_Inertial_Foundation_996270c5/VisionX_Checkpoint_02_Visual_Inertial_Foundation/07_Original_Archives/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_02_Visual_Inertial_Foundation_996270c5/VisionX_Checkpoint_02_Visual_Inertial_Foundation/07_Original_Archives/VisionX_Journey_Recorder.zip",
+    "sha256": "b12ce83c22a591088d4aa0d12b1fba599ac7ca173fa5e292950e21f71cd012b3",
+    "canonical_archive": "VisionX_Journey_Recorder.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_02_Final(1)_00044f47/VisionX_Checkpoint_02_Final/07_Original_Archives/VisionX_Checkpoint_2026-11-28(1).zip",
+    "sha256": "4f270ac70976e84a9e93c37f1d6b323203e40f3fdbd136e7d44eee80c2993d0d",
+    "canonical_archive": "VisionX_Checkpoint_2026-11-28(1).zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_02_Final(1)_00044f47/VisionX_Checkpoint_02_Final/07_Original_Archives/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_02_Final(1)_00044f47/VisionX_Checkpoint_02_Final/07_Original_Archives/VisionX_Journey_Recorder.zip",
+    "sha256": "b12ce83c22a591088d4aa0d12b1fba599ac7ca173fa5e292950e21f71cd012b3",
+    "canonical_archive": "VisionX_Journey_Recorder.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Checkpoint_2026-11-28(1).zip",
+    "sha256": "4f270ac70976e84a9e93c37f1d6b323203e40f3fdbd136e7d44eee80c2993d0d",
+    "canonical_archive": "VisionX_Checkpoint_2026-11-28(1).zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Checkpoint_02_Visual_Inertial_Foundation.zip",
+    "sha256": "996270c5768db4d5180b5f62d4ba9ef7a10c6b1f681893a6af2a242d3f79c528",
+    "canonical_archive": "VisionX_Checkpoint_02_Visual_Inertial_Foundation.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Phase_3_5_Linear_Motion.zip",
+    "sha256": "023622a89b805f8f69993fdfaf6013ff29af97ca260370744106c7dcadf8453f",
+    "canonical_archive": "VisionX_Phase_3_5_Linear_Motion.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Phase_3_Offline_Analysis.zip",
+    "sha256": "4b44c905f886592e72c10ce7179e1436923be6ff3daeeaa9149f2f26a7bf0351",
+    "canonical_archive": "VisionX_Phase_3_Offline_Analysis.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Journey_Recorder.zip",
+    "sha256": "b12ce83c22a591088d4aa0d12b1fba599ac7ca173fa5e292950e21f71cd012b3",
+    "canonical_archive": "VisionX_Journey_Recorder.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Phase_3_2_Rotation_Validation.zip",
+    "sha256": "11cd57b4c32ca1e7b270686bdd44d774cb579dec2b2eac1e99c7391b46e519d3",
+    "canonical_archive": "VisionX_Phase_3_2_Rotation_Validation.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/07_Historical_Packages/VisionX_Checkpoint_02_Final.zip",
+    "sha256": "00044f476b6ff841e6ede477abd3b75b4120f62b8d8cad47561e4ddc1082a238",
+    "canonical_archive": "VisionX_Checkpoint_02_Final.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/08_Previous_Checkpoint/VisionX_Checkpoint_02_Final/07_Original_Archives/VisionX_Checkpoint_2026-11-28(1).zip",
+    "sha256": "4f270ac70976e84a9e93c37f1d6b323203e40f3fdbd136e7d44eee80c2993d0d",
+    "canonical_archive": "VisionX_Checkpoint_2026-11-28(1).zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/08_Previous_Checkpoint/VisionX_Checkpoint_02_Final/07_Original_Archives/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/08_Previous_Checkpoint/VisionX_Checkpoint_02_Final/07_Original_Archives/VisionX_Journey_Recorder.zip",
+    "sha256": "b12ce83c22a591088d4aa0d12b1fba599ac7ca173fa5e292950e21f71cd012b3",
+    "canonical_archive": "VisionX_Journey_Recorder.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Raw_Archives/VisionX_Linear_journey_20261202T101711_684059Z.zip",
+    "sha256": "6523317bbe46934f1569d688ca96d3a1feffdadb216bef71c9a725b95d794057",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101711_684059Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Raw_Archives/journey_20261201T184225_692843Z.zip",
+    "sha256": "4851761903886c72a0b78b9aefcc810e360cab0128124cc8f5b8200279902f69",
+    "canonical_archive": "journey_20261201T184225_692843Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Raw_Archives/VisionX_Linear_journey_20261202T101355_222812Z.zip",
+    "sha256": "6e72ac824839b4eb279c48f3d12f2bd39dff562c1cbd4620a4ea648857acfb1a",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101355_222812Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Raw_Archives/journey_20261202T091134_207889Z.zip",
+    "sha256": "17e8ceb6b5bd061e4e2e0bbd9a3aeddc2f7e66ef70b0845c1f9cd694198184e4",
+    "canonical_archive": "journey_20261202T091134_207889Z.zip"
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Raw_Archives/VisionX_Linear_journey_20261202T101924_181345Z.zip",
+    "sha256": "3794507155511ea02c0849e6fb52eed1f29c927114204cf9ea13ef9711e5ea03",
+    "canonical_archive": "VisionX_Linear_journey_20261202T101924_181345Z.zip"
+  }
+]

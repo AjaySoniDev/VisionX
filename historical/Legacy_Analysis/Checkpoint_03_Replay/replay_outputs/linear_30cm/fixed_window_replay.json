@@ -1,0 +1,126 @@
+{
+  "orientation": {
+    "sample_count": 3000,
+    "duration_s": 29.989946902000003,
+    "median_poll_hz": 100.0153423535183,
+    "max_interval_ms": 15.202234000000203,
+    "initial_reference_s": 3.0,
+    "residual_gyro_bias_rad_s": [
+      0.0011185265298966163,
+      0.0034443550098357386,
+      -0.0013599875966670706
+    ],
+    "measured_rest_gravity_m_s2": 9.79533883884623,
+    "quiet_candidate_intervals_s": [
+      [
+        0.0,
+        2.4501982780000002
+      ],
+      [
+        2.97995279,
+        6.260087564
+      ],
+      [
+        8.359952581,
+        29.989946902000003
+      ]
+    ],
+    "quiet_linear_rms_before_m_s2": 0.03969982443956203,
+    "quiet_linear_rms_after_m_s2": 0.01818241692176039,
+    "maximum_relative_rotation_deg": 4.774118396182727,
+    "distance_estimates": [],
+    "warning": "Quiet IMU is not proof of zero velocity; yaw unobservable; rest tilt anchors are offline assumptions. No distance accuracy claim."
+  },
+  "endpoint_rest_checks": [
+    {
+      "window_s": [
+        7.0,
+        9.6
+      ],
+      "samples": 261,
+      "gyro_rms_rad_s": 0.21695316892682165,
+      "accel_variation_rms_m_s2": 0.43423096835687003,
+      "gravity_m_s2": 9.796025544887666,
+      "linear_residual_rms_m_s2": 0.44078258907580736,
+      "screening": "RECHECK"
+    },
+    {
+      "window_s": [
+        13.4,
+        17.0
+      ],
+      "samples": 359,
+      "gyro_rms_rad_s": 0.0022678720642003163,
+      "accel_variation_rms_m_s2": 0.015634795446231853,
+      "gravity_m_s2": 9.800097136075653,
+      "linear_residual_rms_m_s2": 0.017201251738042104,
+      "screening": "PASS"
+    }
+  ],
+  "physical_rest_confirmed": true,
+  "endpoint_screening": "RECHECK",
+  "estimates_usable_for_preliminary_comparison": false,
+  "primary": {
+    "window_s": [
+      9.0,
+      14.0
+    ],
+    "net_displacement_cm": 1.849203348372062,
+    "horizontal_displacement_cm": 1.471831147328829,
+    "vertical_displacement_cm": -1.1194936790277774,
+    "path_cm": 1.9216530471268742,
+    "uncorrected_endpoint_speed_m_s": 0.05092415402564384,
+    "applied_constant_bias_m_s2": [
+      0.008994171509094021,
+      -0.004504108961696282,
+      0.0015964522715285103
+    ],
+    "peak_corrected_speed_m_s": 0.005667776655678661
+  },
+  "window_sensitivity": [
+    {
+      "window_s": [
+        9.5,
+        13.5
+      ],
+      "net_displacement_cm": 1.0717344761919385,
+      "horizontal_displacement_cm": 0.7489134497107428,
+      "vertical_displacement_cm": -0.7666442671153053,
+      "path_cm": 1.1544209014902114,
+      "uncorrected_endpoint_speed_m_s": 0.04254122346120845,
+      "applied_constant_bias_m_s2": [
+        0.009467428917548027,
+        -0.004642570148009472,
+        0.0013871059658570471
+      ],
+      "peak_corrected_speed_m_s": 0.0040657305625681345
+    },
+    {
+      "window_s": [
+        8.5,
+        14.5
+      ],
+      "net_displacement_cm": 3.2874993225498543,
+      "horizontal_displacement_cm": 2.8601059370383166,
+      "vertical_displacement_cm": -1.620939796748764,
+      "path_cm": 3.3926993664678493,
+      "uncorrected_endpoint_speed_m_s": 0.05780184387726395,
+      "applied_constant_bias_m_s2": [
+        0.008399561728610555,
+        -0.004424844202646807,
+        0.0016355881663444218
+      ],
+      "peak_corrected_speed_m_s": 0.008505488260564147
+    }
+  ],
+  "net_estimate_range_cm": [
+    1.0717344761919385,
+    3.2874993225498543
+  ],
+  "net_estimate_spread_cm": 2.215764846357916,
+  "max_relative_rotation_during_trial_deg": 0.07452305885875536,
+  "reference_cm": 30.0,
+  "limitations": "Offline gravity anchors; quiet does not establish zero velocity; physical timing must confirm rest. Fixed windows, no automatic motion segmentation. Endpoint correction forces zero final velocity, not proof of accuracy. Estimates are not navigation accuracy.",
+  "nominal_net_absolute_error_cm": 28.15079665162794,
+  "nominal_net_percentage_error": 93.8359888387598
+}

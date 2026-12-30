@@ -1,0 +1,68 @@
+{
+  "journey": "journey_20261202T171405_259164Z",
+  "direction": "OUTBOUND",
+  "summary": {
+    "protocol": "visionx-2",
+    "host": "pi-zero.local",
+    "port": 8766,
+    "requested_seconds": 40,
+    "clock": "pi_monotonic_ns",
+    "camera_timestamp": "JPEG extraction, not exposure",
+    "imu_timestamp": "host read completion, not hardware sample time",
+    "status": "failed",
+    "units": "m/s^2, rad/s",
+    "calibration": "(acc-bias)*scale; gyro-bias; raw SI preserved",
+    "started_utc": "2026-12-02T17:14:05.265365+00:00",
+    "reason": "OSError(10051, 'A socket operation was attempted to an unreachable network', None, 10051, None)",
+    "imu_samples": 0,
+    "camera_frames": 0,
+    "packets": 0,
+    "missing_imu_ids": 0,
+    "imu_read_errors": 0,
+    "imu_hz": null,
+    "camera_fps": null,
+    "imu_max_interval_ms": null,
+    "imu_mean_interval_ms": null,
+    "intervals_above_20ms": 0,
+    "mean_abs_alignment_ms": null,
+    "max_abs_alignment_ms": null,
+    "unbracketed_frames": 0,
+    "preview_errors": 0,
+    "host_elapsed_s": 2.4210000000020955,
+    "screening": "RECHECK"
+  },
+  "inference_dropped_frames": 0,
+  "schedule": [
+    [
+      0,
+      8,
+      "HOLD",
+      "Remain still at A"
+    ],
+    [
+      8,
+      13,
+      "MOVE",
+      "Slide A to B"
+    ],
+    [
+      13,
+      22,
+      "HOLD",
+      "Remain still at B"
+    ],
+    [
+      22,
+      27,
+      "MOVE",
+      "Slide B to C"
+    ],
+    [
+      27,
+      40,
+      "HOLD",
+      "Remain still at C"
+    ]
+  ],
+  "limitations": "Scheduled holds are not physical rest proof; host receive timestamps differ from Pi extraction timestamps."
+}

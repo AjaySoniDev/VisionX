@@ -1,0 +1,2 @@
+bmi270==0.4.3
+# python3-smbus and camera utilities supplied by Raspberry Pi OS; see recovery guide.

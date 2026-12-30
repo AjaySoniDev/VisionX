@@ -1,0 +1,69 @@
+{
+  "journey": "journey_20261202T171628_257081Z",
+  "direction": "RETURN",
+  "summary": {
+    "protocol": "visionx-2",
+    "host": "pi-zero.local",
+    "port": 8766,
+    "requested_seconds": 40,
+    "clock": "pi_monotonic_ns",
+    "camera_timestamp": "JPEG extraction, not exposure",
+    "imu_timestamp": "host read completion, not hardware sample time",
+    "status": "completed",
+    "units": "m/s^2, rad/s",
+    "calibration": "(acc-bias)*scale; gyro-bias; raw SI preserved",
+    "started_utc": "2026-12-02T17:16:28.257081+00:00",
+    "session": "9d4cf3cf24344a5da62497fa00e3571a",
+    "reason": null,
+    "imu_samples": 4000,
+    "camera_frames": 80,
+    "packets": 80,
+    "missing_imu_ids": 0,
+    "imu_read_errors": 0,
+    "imu_hz": 99.99994389600548,
+    "camera_fps": 1.9950993478187542,
+    "imu_max_interval_ms": 13.355282,
+    "imu_mean_interval_ms": 10.000005610402601,
+    "intervals_above_20ms": 0,
+    "mean_abs_alignment_ms": 3.27325035,
+    "max_abs_alignment_ms": 4.901013,
+    "unbracketed_frames": 0,
+    "preview_errors": 0,
+    "host_elapsed_s": 40.15600000000268,
+    "screening": "PASS"
+  },
+  "inference_dropped_frames": 0,
+  "schedule": [
+    [
+      0,
+      8,
+      "HOLD",
+      "Remain still at C"
+    ],
+    [
+      8,
+      13,
+      "MOVE",
+      "Slide C to B"
+    ],
+    [
+      13,
+      22,
+      "HOLD",
+      "Remain still at B"
+    ],
+    [
+      22,
+      27,
+      "MOVE",
+      "Slide B to A"
+    ],
+    [
+      27,
+      40,
+      "HOLD",
+      "Remain still at A"
+    ]
+  ],
+  "limitations": "Scheduled holds are not physical rest proof; host receive timestamps differ from Pi extraction timestamps."
+}

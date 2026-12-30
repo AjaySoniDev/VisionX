@@ -1,0 +1,218 @@
+{
+  "waypoint": {
+    "similarity_matrix": [
+      [
+        0.4388580620288849,
+        0.4988710284233093,
+        0.9178470373153687
+      ],
+      [
+        0.48431918025016785,
+        0.8105902671813965,
+        0.5439872741699219
+      ],
+      [
+        0.5682570934295654,
+        0.30122196674346924,
+        0.37809619307518005
+      ]
+    ],
+    "max_abs_difference": 1.1920928955078125e-07,
+    "accepted_correct": 3
+  },
+  "offline": {
+    "max_cosine_error": 1.5497207641601562e-06,
+    "methods": {
+      "nearest": {
+        "query_frames": 80,
+        "visual_floor": 0.45,
+        "above_visual_floor": 80,
+        "annotated_query_frames": 40,
+        "correct_annotated_frames": 39,
+        "unaccepted_annotated_frames": 0,
+        "unlabelled_reference_matches": 1,
+        "mean_visual_similarity": 0.7456263899803162,
+        "reverse_index_violations": 12,
+        "per_stop": {
+          "C": {
+            "frames": 14,
+            "correct_and_above_floor": 14
+          },
+          "B": {
+            "frames": 12,
+            "correct_and_above_floor": 11
+          },
+          "A": {
+            "frames": 14,
+            "correct_and_above_floor": 14
+          }
+        },
+        "index_mapping_equal": true
+      },
+      "visual_dtw": {
+        "query_frames": 80,
+        "visual_floor": 0.45,
+        "above_visual_floor": 77,
+        "annotated_query_frames": 40,
+        "correct_annotated_frames": 31,
+        "unaccepted_annotated_frames": 0,
+        "unlabelled_reference_matches": 9,
+        "mean_visual_similarity": 0.71099853515625,
+        "reverse_index_violations": 0,
+        "per_stop": {
+          "C": {
+            "frames": 14,
+            "correct_and_above_floor": 9
+          },
+          "B": {
+            "frames": 12,
+            "correct_and_above_floor": 8
+          },
+          "A": {
+            "frames": 14,
+            "correct_and_above_floor": 14
+          }
+        },
+        "index_mapping_equal": true
+      },
+      "imu_dtw": {
+        "query_frames": 80,
+        "visual_floor": 0.45,
+        "above_visual_floor": 77,
+        "annotated_query_frames": 40,
+        "correct_annotated_frames": 31,
+        "unaccepted_annotated_frames": 0,
+        "unlabelled_reference_matches": 9,
+        "mean_visual_similarity": 0.7108643651008606,
+        "reverse_index_violations": 0,
+        "per_stop": {
+          "C": {
+            "frames": 14,
+            "correct_and_above_floor": 9
+          },
+          "B": {
+            "frames": 12,
+            "correct_and_above_floor": 8
+          },
+          "A": {
+            "frames": 14,
+            "correct_and_above_floor": 14
+          }
+        },
+        "index_mapping_equal": true
+      }
+    }
+  },
+  "online_archived_replay": {
+    "backend": "efficientnet_b0",
+    "frames": 80,
+    "reference_frames": 80,
+    "valid_causal_windows": [
+      79,
+      79
+    ],
+    "methods": {
+      "visual_online": {
+        "states": {
+          "UNCERTAIN": 29,
+          "MATCHED": 51
+        },
+        "annotated_frames": 40,
+        "accepted_annotated_frames": 28,
+        "correct_annotated_frames": 15,
+        "imu_weighted_current_candidates": 0,
+        "matcher_seconds": 0.03285988500010717
+      },
+      "imu_online": {
+        "states": {
+          "UNCERTAIN": 28,
+          "MATCHED": 52
+        },
+        "annotated_frames": 40,
+        "accepted_annotated_frames": 29,
+        "correct_annotated_frames": 16,
+        "imu_weighted_current_candidates": 12,
+        "matcher_seconds": 0.03889536099995894
+      }
+    },
+    "limitations": [
+      "Replay uses archived learned embeddings; no future query frames used by matcher.",
+      "No independent ground truth, no forced end, abstentions counted separately.",
+      "Activity features are speed dependent; not metric pose.",
+      "Thresholds are preliminary and require fresh tests."
+    ]
+  },
+  "live_reference": {
+    "shape": [
+      80,
+      1280
+    ],
+    "valid_causal_windows": 79,
+    "max_imu_feature_error": 0.0,
+    "max_norm_error": 1.1920928955078125e-07
+  },
+  "live": {
+    "frames": 80,
+    "inference_ms": {
+      "mean": 94.24400750031054,
+      "p95": 112.16340000682975,
+      "max": 139.97530000051484,
+      "min": 70.70569999632426
+    },
+    "methods": {
+      "visual_only": {
+        "states": {
+          "UNCERTAIN": 6,
+          "MATCHED": 74
+        },
+        "schedule_hold_frames": 60,
+        "schedule_consistent_matches": 58,
+        "per_hold": {
+          "C": {
+            "scheduled_frames": 16,
+            "matching": 14
+          },
+          "B": {
+            "scheduled_frames": 18,
+            "matching": 18
+          },
+          "A": {
+            "scheduled_frames": 26,
+            "matching": 26
+          }
+        },
+        "current_imu_weighted": 0,
+        "history_imu_weighted": 0
+      },
+      "visual_imu": {
+        "states": {
+          "UNCERTAIN": 6,
+          "MATCHED": 74
+        },
+        "schedule_hold_frames": 60,
+        "schedule_consistent_matches": 57,
+        "per_hold": {
+          "C": {
+            "scheduled_frames": 16,
+            "matching": 13
+          },
+          "B": {
+            "scheduled_frames": 18,
+            "matching": 18
+          },
+          "A": {
+            "scheduled_frames": 26,
+            "matching": 26
+          }
+        },
+        "current_imu_weighted": 15,
+        "history_imu_weighted": 30
+      }
+    },
+    "candidate_mapping_changes": 10,
+    "acceptance_decision_changes": 4,
+    "limitation": "Schedule intervals use Pi frame-relative time as approximate proxy for host schedule; not physical truth. Return embedding arrays not saved in live archive; these metrics audit logged decisions, not a fresh live inference replay.",
+    "dropped_inference_frames": 0,
+    "reference_sha256": "3453659dd3514ec14552727908ee52fbf7e7b50af851989104936bb2d516e2f4"
+  }
+}

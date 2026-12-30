@@ -1,0 +1,207 @@
+[
+  {
+    "reference_cm": 0.0,
+    "journey": "journey_20261202T101355_222812Z",
+    "fixed_cm": 2.9959369262677136,
+    "fixed_replay_difference_cm": 0.0,
+    "fixed_screening": "PASS",
+    "quiet_intervals": [
+      [
+        0.0,
+        29.989882439000002
+      ]
+    ],
+    "gravity_residual_before": 0.08084957309755694,
+    "gravity_residual_after": 0.058110809673784805,
+    "stationary_duration_sensitivity": [
+      {
+        "duration_s": 2,
+        "window_s": [
+          10.5,
+          12.5
+        ],
+        "net_cm": 0.3229783817280596,
+        "path_cm": 0.3600714841168918,
+        "vertical_cm": -0.06922370742247372,
+        "peak_speed_m_s": 0.0026632999328565035,
+        "raw_end_speed_m_s": 0.07680842790034521
+      },
+      {
+        "duration_s": 3,
+        "window_s": [
+          10.0,
+          13.0
+        ],
+        "net_cm": 0.8893466807686583,
+        "path_cm": 0.9194252693502984,
+        "vertical_cm": -0.20229440519573547,
+        "peak_speed_m_s": 0.004880304241472218,
+        "raw_end_speed_m_s": 0.11516357548614187
+      },
+      {
+        "duration_s": 4,
+        "window_s": [
+          9.5,
+          13.5
+        ],
+        "net_cm": 1.5397147025519962,
+        "path_cm": 1.6065770260549057,
+        "vertical_cm": -0.06930056372423454,
+        "peak_speed_m_s": 0.006742437266368776,
+        "raw_end_speed_m_s": 0.1527697371949715
+      },
+      {
+        "duration_s": 5,
+        "window_s": [
+          9.0,
+          14.0
+        ],
+        "net_cm": 2.9959369262677105,
+        "path_cm": 3.0574071024392064,
+        "vertical_cm": 0.1301423385864851,
+        "peak_speed_m_s": 0.009955412693462316,
+        "raw_end_speed_m_s": 0.19043318763789052
+      },
+      {
+        "duration_s": 6,
+        "window_s": [
+          8.5,
+          14.5
+        ],
+        "net_cm": 4.966296603857359,
+        "path_cm": 5.021889311557145,
+        "vertical_cm": 0.07571363858857583,
+        "peak_speed_m_s": 0.013514532616194718,
+        "raw_end_speed_m_s": 0.2281248567417105
+      }
+    ]
+  },
+  {
+    "reference_cm": 30.0,
+    "journey": "journey_20261202T101711_684059Z",
+    "fixed_cm": 1.849203348372062,
+    "fixed_replay_difference_cm": 9.992007221626409e-15,
+    "fixed_screening": "RECHECK",
+    "quiet_intervals": [
+      [
+        0.0,
+        2.4501982780000002
+      ],
+      [
+        2.97995279,
+        6.260087564
+      ],
+      [
+        8.359952581,
+        29.989946902000003
+      ]
+    ],
+    "gravity_residual_before": 0.03969982443956203,
+    "gravity_residual_after": 0.01818241692176039,
+    "candidate_activity_s": [
+      6.269991763,
+      8.349958175000001
+    ],
+    "exploratory_padding": [
+      {
+        "padding_s": 0.25,
+        "window_s": [
+          6.019991763,
+          8.599958175000001
+        ],
+        "net_cm": 29.30251970165732,
+        "path_cm": 30.220640094437616,
+        "vertical_cm": 0.1909197367920947,
+        "peak_speed_m_s": 0.3475513514516888,
+        "raw_end_speed_m_s": 0.034885409999725774
+      },
+      {
+        "padding_s": 0.5,
+        "window_s": [
+          5.769991763,
+          8.849958175000001
+        ],
+        "net_cm": 29.008236649049767,
+        "path_cm": 30.49124655193816,
+        "vertical_cm": 0.20065921782083695,
+        "peak_speed_m_s": 0.3463536590229893,
+        "raw_end_speed_m_s": 0.034746248805321685
+      },
+      {
+        "padding_s": 1.0,
+        "window_s": [
+          5.269991763,
+          9.349958175000001
+        ],
+        "net_cm": 28.471752337664636,
+        "path_cm": 31.2990587781647,
+        "vertical_cm": 0.07916172355903175,
+        "peak_speed_m_s": 0.3444965312930374,
+        "raw_end_speed_m_s": 0.03413380295034681
+      }
+    ],
+    "warning": "Retrospective largest interior nonquiet gap; not verified zero velocity, not suitable for unseen data without validation. Reference not used in selection or integration. Exact sample boundaries can differ slightly from prior rounded-window estimates."
+  },
+  {
+    "reference_cm": 50.0,
+    "journey": "journey_20261202T101924_181345Z",
+    "fixed_cm": 30.122941827437334,
+    "fixed_replay_difference_cm": 0.0,
+    "fixed_screening": "RECHECK",
+    "quiet_intervals": [
+      [
+        0.0,
+        6.489848826
+      ],
+      [
+        10.130084126,
+        29.989885477
+      ]
+    ],
+    "gravity_residual_before": 0.029450478474192875,
+    "gravity_residual_after": 0.025525877998723082,
+    "candidate_activity_s": [
+      6.505161891,
+      10.119894268000001
+    ],
+    "exploratory_padding": [
+      {
+        "padding_s": 0.25,
+        "window_s": [
+          6.255161891,
+          10.369894268000001
+        ],
+        "net_cm": 48.572309411826595,
+        "path_cm": 50.25028637340208,
+        "vertical_cm": -0.3912999133392068,
+        "peak_speed_m_s": 0.3452295082410603,
+        "raw_end_speed_m_s": 0.07962750112835464
+      },
+      {
+        "padding_s": 0.5,
+        "window_s": [
+          6.005161891,
+          10.619894268000001
+        ],
+        "net_cm": 48.05306945642289,
+        "path_cm": 50.674648032830326,
+        "vertical_cm": -0.5636660062170216,
+        "peak_speed_m_s": 0.3433254433659531,
+        "raw_end_speed_m_s": 0.08667103859946963
+      },
+      {
+        "padding_s": 1.0,
+        "window_s": [
+          5.505161891,
+          11.119894268000001
+        ],
+        "net_cm": 45.67421842932273,
+        "path_cm": 51.97886773285181,
+        "vertical_cm": -0.8643133859101174,
+        "peak_speed_m_s": 0.33726725258913515,
+        "raw_end_speed_m_s": 0.10264820238585742
+      }
+    ],
+    "warning": "Retrospective largest interior nonquiet gap; not verified zero velocity, not suitable for unseen data without validation. Reference not used in selection or integration. Exact sample boundaries can differ slightly from prior rounded-window estimates."
+  }
+]

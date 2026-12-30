@@ -1,0 +1,6 @@
+{"host_monotonic_s": 96233.406, "elapsed_host_s": 0.062000000005355105, "planned_start": 0, "planned_end": 8, "instruction": "HOLD", "detail": "Remain still at C"}
+{"host_monotonic_s": 96241.421, "elapsed_host_s": 8.093000000008033, "planned_start": 8, "planned_end": 13, "instruction": "MOVE", "detail": "Slide C to B"}
+{"host_monotonic_s": 96246.468, "elapsed_host_s": 13.139999999999418, "planned_start": 13, "planned_end": 22, "instruction": "HOLD", "detail": "Remain still at B"}
+{"host_monotonic_s": 96255.328, "elapsed_host_s": 22.0, "planned_start": 22, "planned_end": 27, "instruction": "MOVE", "detail": "Slide B to A"}
+{"host_monotonic_s": 96260.359, "elapsed_host_s": 27.031000000002678, "planned_start": 27, "planned_end": 40, "instruction": "HOLD", "detail": "Remain still at A"}
+{"host_monotonic_s": 96273.421, "elapsed_host_s": 40.09300000000803, "planned_start": 40, "planned_end": 40, "instruction": "FINISH", "detail": "Keep still until saving finishes"}

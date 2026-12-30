@@ -1,0 +1,214 @@
+[
+  {
+    "file": "VisionX_Journey_Recorder_07ad9efaca.ipynb",
+    "source": "all/VisionX_Journey_Recorder/VisionX_Journey_Recorder/VisionX_Journey_Recorder.ipynb",
+    "cells": 12,
+    "executed_cells": 7,
+    "outputs": 11,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "07ad9efaca580c99b851e0f3709be023c63ee1e271516cbda5eb8c67a9bc9c98"
+  },
+  {
+    "file": "VisionX_Journey_Recorder_ff285542ac.ipynb",
+    "source": "all/VisionX_Journey_Recorder/VisionX_Journey_Recorder/.ipynb_checkpoints/VisionX_Journey_Recorder-checkpoint.ipynb",
+    "cells": 12,
+    "executed_cells": 7,
+    "outputs": 11,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "ff285542ac2f63be4d1e35427b0bc7ee178bfef855bbf0cb081f675847182b57"
+  },
+  {
+    "file": "VisionX_DTW_9b550fe3da.ipynb",
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/VisionX_DTW.ipynb",
+    "cells": 11,
+    "executed_cells": 5,
+    "outputs": 6,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "9b550fe3dabb0b3e8ed827d27252868072e722349c8a9c73543d22fdaf463b41"
+  },
+  {
+    "file": "VisionX_DTW_242500c02b.ipynb",
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/.ipynb_checkpoints/VisionX_DTW-checkpoint.ipynb",
+    "cells": 10,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "242500c02be6c343b4304a8aaf5c022650b3115ea5771f9fa43bc475bda599bc"
+  },
+  {
+    "file": "VisionX_DTW_76e6dc6afe.ipynb",
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/dtw_runs/run_20261202T165230_813440Z/source/VisionX_DTW.ipynb",
+    "cells": 10,
+    "executed_cells": 2,
+    "outputs": 2,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "76e6dc6afeb23a541cfd038d5c9f41e3214e8719ec60b0c8fbc502578901092a"
+  },
+  {
+    "file": "VisionX_Live_5a4225634d.ipynb",
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/VisionX_Live.ipynb",
+    "cells": 7,
+    "executed_cells": 3,
+    "outputs": 3,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "5a4225634d152b53cfca8a5347c0e0c7ccec260bd67b3623b7250fe8bafb80b2"
+  },
+  {
+    "file": "VisionX_Live_84381d717b.ipynb",
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/live_runs/run_20261202T171338_330233Z/source/VisionX_Live.ipynb",
+    "cells": 6,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "84381d717b8f50139fd98da494dddda80a64765d2b65662cd0e46de6f4dc5d69"
+  },
+  {
+    "file": "VisionX_Integrated-Copy1_413f0b0cda.ipynb",
+    "source": "all/VisionX_Integrated_Prototype/VisionX_Integrated_Prototype/VisionX_Integrated-Copy1.ipynb",
+    "cells": 18,
+    "executed_cells": 9,
+    "outputs": 15,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "413f0b0cdad7ce4e93eaef0e23209be0882638929c960e4be852a7a2dafcf410"
+  },
+  {
+    "file": "VisionX_Integrated_249a57b020.ipynb",
+    "source": "all/VisionX_Integrated_Prototype/VisionX_Integrated_Prototype/prototype_runs/run_20261202T161712_385135Z/source/VisionX_Integrated.ipynb",
+    "cells": 17,
+    "executed_cells": 5,
+    "outputs": 8,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "249a57b0208b3a5f8a98a87e0edcc0e6a692aac7b24eed166961977cf460eb61"
+  },
+  {
+    "file": "VisionX_Final_Receiver_8510bbca6f.ipynb",
+    "source": "all/VisionX_Checkpoint_2026-11-28/VisionX_Checkpoint_2026-11-28/VisionX_Final_Receiver.ipynb",
+    "cells": 11,
+    "executed_cells": 5,
+    "outputs": 5,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "8510bbca6f3b5e245981afcf07dba07badf5e0165004c73914d1609b11a3187f"
+  },
+  {
+    "file": "VisionX_Final_Receiver_fa8fa2c729.ipynb",
+    "source": "all/VisionX_Checkpoint_2026-11-28/VisionX_Checkpoint_2026-11-28/.ipynb_checkpoints/VisionX_Final_Receiver-checkpoint.ipynb",
+    "cells": 10,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "fa8fa2c7299263b3475680fa956bc5c616b2594cc59b63111f4c76b5920dfcf0"
+  },
+  {
+    "file": "VisionX_Adaptive_Motion_9e752af74c.ipynb",
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/VisionX_Adaptive_Motion.ipynb",
+    "cells": 15,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "9e752af74cad0858f5ac71d5d85d3d7d651c2cbd9ee00eed870f45ed81c9c0cb"
+  },
+  {
+    "file": "VisionX_Orientation_Analysis_98c4d97ec1.ipynb",
+    "source": "expanded/VisionX_Phase_3_2_Rotation_Validation_11cd57b4/VisionX_Phase_3_2_Rotation_Validation/VisionX_Orientation_Analysis.ipynb",
+    "cells": 7,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "98c4d97ec161408bffd9238e06517d680693d7b645679ee17fcd8ae14faa4354"
+  },
+  {
+    "file": "VisionX_Journey_Recorder_bf9d7e4e2c.ipynb",
+    "source": "expanded/VisionX_Phase_3_2_Rotation_Validation_11cd57b4/VisionX_Phase_3_2_Rotation_Validation/VisionX_Journey_Recorder.ipynb",
+    "cells": 14,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "bf9d7e4e2cd75a13e7bfbf800ac2bfe090455612a87df753e9482fde99950561"
+  },
+  {
+    "file": "VisionX_Linear_Motion_81d097c02b.ipynb",
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/03_Laptop_Current/VisionX_Linear_Motion.ipynb",
+    "cells": 15,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "81d097c02bf2111769bef94c869415477fadc5237414b50bf47657a6e5bd67fb"
+  },
+  {
+    "file": "VisionX_Journey_Recorder_6104ece304.ipynb",
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/08_Previous_Checkpoint/VisionX_Checkpoint_02_Final/03_Laptop_and_Jupyter/Journey_Recorder/VisionX_Journey_Recorder.ipynb",
+    "cells": 11,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "6104ece304d7a285485c38b1486d9e1161f5a2d2ef1a218ee9d89800c68dbeb9"
+  },
+  {
+    "file": "VisionX_Journey_Recorder (2)_a711fa1019.ipynb",
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Executed_Notebooks/VisionX_Journey_Recorder (2).ipynb",
+    "cells": 16,
+    "executed_cells": 10,
+    "outputs": 14,
+    "errors": [
+      {
+        "cell": 12,
+        "name": "ValueError",
+        "value": "No usable initial quiet block"
+      }
+    ],
+    "syntax_issues": [],
+    "sha256": "a711fa10196f115d192c753943ddf86f8e3760b838b9ef3246e73abfe61cf96b"
+  },
+  {
+    "file": "VisionX_Journey_Recorder (1)_ef0d41661d.ipynb",
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Executed_Notebooks/VisionX_Journey_Recorder (1).ipynb",
+    "cells": 16,
+    "executed_cells": 10,
+    "outputs": 14,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "ef0d41661dc040de706df32dbd064df69a0481a76f83c8e8a64d541a7a19f67e"
+  },
+  {
+    "file": "VisionX_Journey_Recorder (3)_1c20190cb1.ipynb",
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/04_Experimental_Evidence/Executed_Notebooks/VisionX_Journey_Recorder (3).ipynb",
+    "cells": 16,
+    "executed_cells": 9,
+    "outputs": 12,
+    "errors": [
+      {
+        "cell": 12,
+        "name": "ValueError",
+        "value": "Endpoint windows are not sufficiently quiet; inspect actual timing and repeat if necessary."
+      }
+    ],
+    "syntax_issues": [],
+    "sha256": "1c20190cb1bf58db15a953ca32f5f147bbd5f06162c1cfdedd915a2a65ce3673"
+  },
+  {
+    "file": "VisionX_Integrated_ebdeede119.ipynb",
+    "source": "expanded/VisionX_Integrated_Prototype_5db19bef/VisionX_Integrated_Prototype/VisionX_Integrated.ipynb",
+    "cells": 17,
+    "executed_cells": 0,
+    "outputs": 0,
+    "errors": [],
+    "syntax_issues": [],
+    "sha256": "ebdeede119bca264fdcf29ee9420bed0f9fcabb9a8ea0c440c19d6d1c52a615d"
+  }
+]

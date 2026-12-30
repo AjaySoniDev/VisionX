@@ -1,0 +1,125 @@
+CELL 3
+<PIL.Image.Image image mode=RGB size=640x480>
+
+CELL 3
+{
+  "protocol": "visionx-2",
+  "host": "pi-zero.local",
+  "port": 8766,
+  "requested_seconds": 30,
+  "clock": "pi_monotonic_ns",
+  "camera_timestamp": "JPEG extraction, not exposure",
+  "imu_timestamp": "host read completion, not hardware sample time",
+  "status": "completed",
+  "units": "m/s^2, rad/s",
+  "calibration": "(acc-bias)*scale; gyro-bias; raw SI preserved",
+  "started_utc": "2026-12-01T18:42:25.695263+00:00",
+  "session": "65a4d75d8ea14ce195ce012c1aed9bc4",
+  "reason": null,
+  "imu_samples": 3000,
+  "camera_frames": 60,
+  "packets": 60,
+  "missing_imu_ids": 0,
+  "imu_read_errors": 0,
+  "imu_hz": 100.00036108833285,
+  "camera_fps": 2.0068709796852406,
+  "imu_max_interval_ms": 10.337556,
+  "imu_mean_interval_ms": 9.9999638912971,
+  "intervals_above_20ms": 0,
+  "mean_abs_alignment_ms": 2.499357116666667,
+  "max_abs_alignment_ms": 4.54321,
+  "unbracketed_frames": 0,
+  "preview_errors": 0,
+  "host_elapsed_s": 30.156999999999243,
+  "screening": "PASS"
+}
+Saved: C:\Users\progr\Downloads\VisionX_Journey_Recorder\VisionX_Journey_Recorder\journeys\journey_20261201T184225_692843Z
+
+
+CELL 5
+protocol                                                      visionx-2
+host                                                      pi-zero.local
+port                                                               8766
+requested_seconds                                                    60
+clock                                                   pi_monotonic_ns
+camera_timestamp                          JPEG extraction, not exposure
+imu_timestamp            host read completion, not hardware sample time
+status                                                        completed
+units                                                      m/s^2, rad/s
+calibration               (acc-bias)*scale; gyro-bias; raw SI preserved
+started_utc                            2026-12-01T18:24:57.439443+00:00
+session                                3aae824dd8a64daaa7cd9cd5b4fe1627
+reason                                                             None
+imu_samples                                                        6000
+camera_frames                                                       120
+packets                                                             120
+missing_imu_ids                                                       0
+imu_read_errors                                                       0
+imu_hz                                                       100.000202
+camera_fps                                                      1.99702
+imu_max_interval_ms                                           13.414883
+imu_mean_interval_ms                                            9.99998
+intervals_above_20ms                                                  0
+mean_abs_alignment_ms                                          2.288864
+max_abs_alignment_ms                                           4.938575
+unbracketed_frames                                                    0
+preview_errors                                                        0
+host_elapsed_s                                                   60.047
+screening                                                          PASS
+dtype: object
+
+CELL 5
+   sample_id         pi_ns    ax_raw    ay_raw    az_raw    gx_raw    gy_raw  \
+0       1415  270376640991  1.067814 -9.780314 -0.241814  0.007457  0.005326   
+1       1416  270386560369  1.077391 -9.809044 -0.239420 -0.004261  0.011718   
+2       1417  270396526823  1.046266 -9.742007 -0.196325  0.001065 -0.009587   
+3       1418  270406522751  1.084573 -9.787496 -0.234632  0.010653  0.006392   
+4       1419  270416528573  1.094150 -9.804256 -0.241814 -0.002131  0.013848   
+
+     gz_raw        ax        ay        az        gx        gy        gz  
+0  0.001065  1.031084 -9.732737 -0.308870  0.005326  0.005326  0.001065  
+1 -0.012783  1.040642 -9.761441 -0.306478 -0.006392  0.011718 -0.012783  
+2  0.009587  1.009578 -9.694465 -0.263422 -0.001065 -0.009587  0.009587  
+3  0.002131  1.047811 -9.739913 -0.301694  0.008522  0.006392  0.002131  
+4 -0.013848  1.057369 -9.756657 -0.308870 -0.004261  0.013848 -0.013848  
+
+CELL 5
+   frame_id   frame_pi_ns  nearest_imu_id  nearest_imu_pi_ns  \
+0        60  270747199693            1452       270746720865   
+1        63  271347074114            1512       271346684280   
+2        65  271747001372            1552       271746668457   
+3        68  272347020690            1612       272346678348   
+4        70  272746635738            1652       272747006721   
+
+   imu_minus_frame_ms  bracketed  
+0           -0.478828       True  
+1           -0.389834       True  
+2           -0.332915       True  
+3           -0.342342       True  
+4            0.370983       True  
+
+CELL 5
+Saved images: 120 / 120
+
+
+CELL 6
+<Figure size 1200x400 with 1 Axes>
+
+CELL 7
+<Figure size 1200x400 with 1 Axes>
+
+CELL 9
+<PIL.JpegImagePlugin.JpegImageFile image mode=RGB size=640x480>
+
+CELL 9
+   frame_id   frame_pi_ns  nearest_imu_id  nearest_imu_pi_ns  \
+0        60  270747199693            1452       270746720865   
+
+   imu_minus_frame_ms  bracketed  
+0           -0.478828       True  
+
+CELL 10
+Journey directory: C:\Users\progr\Downloads\VisionX_Journey_Recorder\VisionX_Journey_Recorder\journeys\journey_20261201T182457_437218Z
+Transport screening: PASS
+Mean absolute software alignment (ms): 2.2888644333333334
+Unbracketed frames: 0

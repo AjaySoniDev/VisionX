@@ -1,0 +1,74 @@
+[
+  {
+    "suite": "test_adaptive_motion.py",
+    "group": "02_Runtime/Laptop",
+    "exit_code": 0,
+    "stdout": "PASS: stationary control, no fabricated zero-distance estimate\nPASS: 30 cm at 6s, no fixed movement window\nPASS: 50 cm at 16s, no fixed movement window\nPASS: quiet endpoints alone are insufficient\nPASS: multiple events retained, net vs path separated\nPASS: unbracketed motion not integrated as complete journey\nPASS: missing IMU sample rejected\nPASS: reference distance does not influence segmentation or integration\n",
+    "stderr": "",
+    "pass_lines": 8
+  },
+  {
+    "suite": "test_online.py",
+    "group": "02_Runtime/Laptop",
+    "exit_code": 0,
+    "stdout": "PASS: open-start middle-route recognition, no forced endpoint\nPASS: unrelated visual evidence rejected\nPASS: invalid image rejected\nPASS: invalid IMU exact visual-only fallback\nPASS: bounded active IMU contribution\nPASS: gap resets sequence context\nPASS: causal IMU window ignores future samples\nPASS: guided schedule boundaries and reverse instructions\nPASS: repeated indistinguishable route rejected as ambiguous\n",
+    "stderr": "",
+    "pass_lines": 9
+  },
+  {
+    "suite": "test_recorder_hooks.py",
+    "group": "02_Runtime/Laptop",
+    "exit_code": 0,
+    "stdout": "PASS: simulated protocol, live packet hooks, stop and preserve partial raw data\n",
+    "stderr": "",
+    "pass_lines": 1
+  },
+  {
+    "suite": "test_route_memory.py",
+    "group": "02_Runtime/Laptop",
+    "exit_code": 0,
+    "stdout": "PASS: route memory, keyframes, embeddings and two conditional IMU edges\nPASS: separate synthetic return C -> B -> A, two IMU prior uses\nPASS: ordered backtracking suggestions\nPASS: missing IMU distances cause explicit visual-only fallback\nPASS: ambiguous visual evidence rejected\nPASS: dark images rejected\nPASS: same journey cannot be used as independent return\n",
+    "stderr": "",
+    "pass_lines": 7
+  },
+  {
+    "suite": "test_sequence_dtw.py",
+    "group": "02_Runtime/Laptop",
+    "exit_code": 0,
+    "stdout": "PASS: unequal-length reverse route with repeated observations\nPASS: monotone path and closed endpoint constraints\nPASS: quiet activity windows do not add IMU cost\nPASS: invalid IMU windows give exact visual-only fallback\nPASS: valid activity contributes bounded matching cost\nPASS: impossible alignment band rejected\nPASS: nonfinite cost rejected\nPASS: forced path with low visual support is flagged\n",
+    "stderr": "",
+    "pass_lines": 8
+  },
+  {
+    "suite": "test_linear_motion.py",
+    "group": "05_Historical/Legacy_Analysis/Phase_3_5",
+    "exit_code": 0,
+    "stdout": "PASS: ideal 0 cm rest-to-rest experiment\nPASS: ideal 30 cm rest-to-rest experiment\nPASS: ideal 50 cm rest-to-rest experiment\nPASS: moving endpoint rejected for comparison\nPASS: physical rest confirmation required\nPASS: sample gap rejected\n",
+    "stderr": "",
+    "pass_lines": 6
+  },
+  {
+    "suite": "test_orientation.py",
+    "group": "05_Historical/Legacy_Analysis/Phase_3_5",
+    "exit_code": 0,
+    "stdout": "PASS: stationary arbitrary tilt and bias\nPASS: controlled 30-degree rotation without translation\nPASS: ideal 0.5 m translation with explicitly known endpoints\nPASS: missing sample rejection\nPASS: antiparallel gravity alignment\n",
+    "stderr": "",
+    "pass_lines": 5
+  },
+  {
+    "suite": "test_rotation.py",
+    "group": "05_Historical/Legacy_Analysis/Phase_3_5",
+    "exit_code": 0,
+    "stdout": "PASS: known 90-degree synthetic tilt\nPASS: incorrect angle flagged\nPASS: nonquiet endpoint rejected\nPASS: failed transport rejected\n",
+    "stderr": "",
+    "pass_lines": 4
+  },
+  {
+    "suite": "test_yaw.py",
+    "group": "05_Historical/Legacy_Analysis/Phase_3_5",
+    "exit_code": 0,
+    "stdout": "PASS: synthetic yaw 90 degrees\nPASS: synthetic yaw -90 degrees\nPASS: synthetic yaw 180 degrees\nPASS: vertical tilt rejected as pure yaw\n",
+    "stderr": "",
+    "pass_lines": 4
+  }
+]

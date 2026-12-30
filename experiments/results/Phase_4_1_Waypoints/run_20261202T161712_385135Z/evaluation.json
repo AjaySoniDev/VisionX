@@ -1,0 +1,43 @@
+{
+  "rows": [
+    {
+      "query": "Q1",
+      "observed_waypoint": "C",
+      "visual_best": "C",
+      "fused_best": "C",
+      "accepted": "C",
+      "visual_correct": true,
+      "fused_correct": true,
+      "accepted_correct": true,
+      "imu_prior_used": false
+    },
+    {
+      "query": "Q2",
+      "observed_waypoint": "B",
+      "visual_best": "B",
+      "fused_best": "B",
+      "accepted": "B",
+      "visual_correct": true,
+      "fused_correct": true,
+      "accepted_correct": true,
+      "imu_prior_used": false
+    },
+    {
+      "query": "Q3",
+      "observed_waypoint": "A",
+      "visual_best": "A",
+      "fused_best": "A",
+      "accepted": "A",
+      "visual_correct": true,
+      "fused_correct": true,
+      "accepted_correct": true,
+      "imu_prior_used": false
+    }
+  ],
+  "visual_top1_correct": 3,
+  "fused_top1_correct": 3,
+  "accepted_correct": 3,
+  "query_count": 3,
+  "imu_prior_uses": 0,
+  "limitation": "Tiny controlled demonstration, not general accuracy validation."
+}

@@ -1,0 +1,22 @@
+# Limitations, research interpretation and next work
+
+## What is demonstrated
+Live synchronized acquisition at nominal 100 Hz/2 FPS, pretrained embedding computation and continuous visual reference memory, causal sequence alignment with explicit uncertain state, and a real controlled same-heading outward/return trial. IMU feature weighting changes some decisions. This is sufficient as an end-to-end experimental prototype, not robust real-world navigation.
+
+## What is not demonstrated
+- No independent metric position accuracy, long-route drift bound or reliable arbitrary terrain navigation. The nominal 95% score is schedule consistency, not accuracy; 92.5% is acceptance, not correctness. Visual-only scored slightly higher than fused on this trial. Do not claim fusion increases accuracy.
+- DTW zero reversal errors in closed-end alignment are enforced; causal matcher allows relocalization across bounded history. No guarantee of correct progress, arrival or safe guidance. Off-route/unknown physical negatives and arbitrary starting locations remain unvalidated; 0 unknown in a known route is not evidence of rejection reliability.
+- Gravity does not determine absolute yaw. IMU activity and quiet windows are speed-dependent and constant velocity can look like rest. No absolute heading, pose/scale, camera-IMU extrinsics or hardware exposure timestamp calibration.
+- Same heading only. Actual wearer returning while facing the opposite direction is unsolved. Need viewpoint-robust route retrieval and tests with turns, variable pace, appearance and lighting changes, occlusion and unseen routes.
+- Historical blind-tilt and pure/mixed yaw raw captures still missing; reported JSON/notebooks preserved. Original 60 s stationary capture recovered. Exact prior 48.2 cm calculation not reproducible. Phase 3.5 executed notebooks not supplied; saved outputs preserved. Live return embeddings and exact weights/hash not stored. Full live Pi environment, true ground truth, physical observation times and actual Windows ARM CPU execution details beyond archived environment missing.
+- Source audit parses all distinct Python and notebook versions, all images and supported structured files; it is not a formal line-by-line security proof, complete correctness proof or new real-hardware test. Some data includes personal paths and camera scenes; inspect before public sharing. No package secrets intentionally added; original sources left unchanged for provenance.
+
+## High-value next stage (avoid redundant isolated experiments)
+1. Log complete live inference artifacts (query embeddings, causal features and validity, quality, backend/weights fingerprint, reference identity, per-frame timing and decisions). Add independent physical marker/timing ground truth. Preserve visual-only ablation. Fix evidence capture before altering thresholds.
+2. Run integrated repeatable experiments with different start times, speeds, dwell lengths, starting points, lighting and off-route distractors. Compare nearest, visual online and fused online on identical observations. Measure coverage, precision of accepted matches, false acceptance, abstention, reacquisition, sequence consistency, latency, memory and physical distance errors where ground truth exists.
+3. Improve reliability-weighted DTW: calibrate thresholds on training/development routes, freeze parameters before held-out routes. Avoid speed-magnitude penalties when motion evidence is ambiguous. Compare direction-aware rotation features after extrinsic calibration and optional visual geometry.
+4. Implement opposite-heading recognition (multi-view memory or viewpoint-robust place recognition) and actual turn cases. Keep same-heading baseline unchanged for comparison. Bound route memory/compute via adaptive keyframes and candidate indexing.
+5. Transfer to wearable mount only after safe controlled tests; leave human guidance separate from experimental estimates. No obstacle avoidance, autonomy or safety-critical use at this stage.
+
+## Research claim guidance
+Sequence matching and visual place recognition are established. Project-specific engineering contribution is low-power acquisition + continuous learned memory + cautious causal multimodal alignment, demonstrated at tabletop scale. Novelty requires literature comparison, meaningful baselines and held-out repeated experiments; do not claim a new state of the art or general GPS replacement from this data alone.

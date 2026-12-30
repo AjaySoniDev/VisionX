@@ -1,0 +1,217 @@
+{
+  "status": "RECHECK_MULTIPLE_EVENTS",
+  "orientation": {
+    "sample_count": 4000,
+    "duration_s": 39.991328194000005,
+    "median_poll_hz": 100.01112123668001,
+    "max_interval_ms": 12.722154999998736,
+    "initial_reference_s": 3.0,
+    "residual_gyro_bias_rad_s": [
+      0.00030182379560567216,
+      0.00032313021226294006,
+      -0.0009764923996956939
+    ],
+    "measured_rest_gravity_m_s2": 9.80783792942102,
+    "quiet_candidate_intervals_s": [
+      [
+        0.0,
+        8.649837092
+      ],
+      [
+        14.479827459000001,
+        22.319831758000003
+      ],
+      [
+        29.689909902,
+        39.991328194000005
+      ]
+    ],
+    "quiet_linear_rms_before_m_s2": 0.1273075501083744,
+    "quiet_linear_rms_after_m_s2": 0.024297016882513237,
+    "maximum_relative_rotation_deg": 20.175676251378146,
+    "distance_estimates": [],
+    "warning": "Quiet IMU is not proof of zero velocity; yaw unobservable; rest tilt anchors are offline assumptions. No distance accuracy claim."
+  },
+  "physical_rest_intervals_s": [],
+  "stationary_control": false,
+  "segments": [
+    {
+      "activity_s": [
+        8.659828949000001,
+        14.46983456
+      ],
+      "duration_s": 5.810005610999999,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            8.409828949000001,
+            14.71983456
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 20.090680503417214,
+          "vector_cm": [
+            7.71181742888898,
+            -18.546609623094586,
+            -0.4319566209793826
+          ],
+          "path_cm": 20.660566638271682,
+          "peak_speed_m_s": 0.0767553067104367,
+          "uncorrected_endpoint_speed_m_s": 0.0296222703488706,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            8.159828949000001,
+            14.96983456
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 19.18132392036231,
+          "vector_cm": [
+            7.569769186929108,
+            -17.615607996642645,
+            -0.5586919572551862
+          ],
+          "path_cm": 20.184585758055597,
+          "peak_speed_m_s": 0.07529366986698387,
+          "uncorrected_endpoint_speed_m_s": 0.030510337918525424,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            7.909828949000001,
+            15.21983456
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 17.582551190643457,
+          "vector_cm": [
+            7.175221991554465,
+            -16.041789057643612,
+            -0.5685943840529077
+          ],
+          "path_cm": 19.555558969241215,
+          "peak_speed_m_s": 0.07319694387420199,
+          "uncorrected_endpoint_speed_m_s": 0.03113182304499057,
+          "physical_endpoints_confirmed": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          8.159828949000001,
+          14.96983456
+        ],
+        "endpoint_candidates_pass": true,
+        "net_cm": 19.18132392036231,
+        "vector_cm": [
+          7.569769186929108,
+          -17.615607996642645,
+          -0.5586919572551862
+        ],
+        "path_cm": 20.184585758055597,
+        "peak_speed_m_s": 0.07529366986698387,
+        "uncorrected_endpoint_speed_m_s": 0.030510337918525424,
+        "physical_endpoints_confirmed": false
+      },
+      "padding_spread_cm": 2.5081293127737574,
+      "screening": "CONDITIONAL_ESTIMATE"
+    },
+    {
+      "activity_s": [
+        22.329832365,
+        29.679913681000002
+      ],
+      "duration_s": 7.350081316000001,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            22.079832365,
+            29.929913681000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 21.271953680301753,
+          "vector_cm": [
+            1.4731487733796913,
+            -21.219757209279376,
+            0.21851784281673187
+          ],
+          "path_cm": 30.5140258761168,
+          "peak_speed_m_s": 0.1601704971781448,
+          "uncorrected_endpoint_speed_m_s": 0.03743463780921125,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            21.829832365,
+            30.179913681000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 21.074996771361135,
+          "vector_cm": [
+            0.7993811938777357,
+            -21.059806250273006,
+            -0.03223849746739227
+          ],
+          "path_cm": 30.74801034837882,
+          "peak_speed_m_s": 0.15983619906995786,
+          "uncorrected_endpoint_speed_m_s": 0.03975833588837645,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            21.579832365,
+            30.429913681000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 20.62149098378342,
+          "vector_cm": [
+            0.26245385461312026,
+            -20.603001889623915,
+            -0.8326592968393932
+          ],
+          "path_cm": 31.19012663637261,
+          "peak_speed_m_s": 0.15959894983395015,
+          "uncorrected_endpoint_speed_m_s": 0.042639948285118336,
+          "physical_endpoints_confirmed": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          21.829832365,
+          30.179913681000002
+        ],
+        "endpoint_candidates_pass": true,
+        "net_cm": 21.074996771361135,
+        "vector_cm": [
+          0.7993811938777357,
+          -21.059806250273006,
+          -0.03223849746739227
+        ],
+        "path_cm": 30.74801034837882,
+        "peak_speed_m_s": 0.15983619906995786,
+        "uncorrected_endpoint_speed_m_s": 0.03975833588837645,
+        "physical_endpoints_confirmed": false
+      },
+      "padding_spread_cm": 0.650462696518332,
+      "screening": "CONDITIONAL_ESTIMATE"
+    }
+  ],
+  "segment_count": 2,
+  "conditional_net_cm": 39.57498634326238,
+  "conditional_vector_cm": [
+    8.369150380806843,
+    -38.67541424691565,
+    -0.5909304547225784
+  ],
+  "conditional_path_cm": 50.93259610643442,
+  "all_candidate_endpoints_physically_confirmed": false,
+  "reference_cm": null,
+  "nominal_absolute_error_cm": null,
+  "limitations": "Offline noncausal orientation and rest-to-rest endpoint correction. Quiet can be constant velocity; no-activity is not a measured zero distance. Multiple events remain separate; total is conditional and may be invalid. No distance tuning or real-time ZUPT. Reference is for comparison only."
+}

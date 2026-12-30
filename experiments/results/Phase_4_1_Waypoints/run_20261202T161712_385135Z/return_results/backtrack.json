@@ -1,0 +1,116 @@
+{
+  "backend": "efficientnet_b0",
+  "source_journey": "journey_20261202T162617_966677Z",
+  "route_labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "return_edges": [
+    {
+      "start": "Q1",
+      "end": "Q2",
+      "distance_m": null,
+      "status": "UNAVAILABLE",
+      "candidate_count": 1,
+      "conditional_distance_m": 0.15941597591922704,
+      "padding_spread_cm": 2.0011191509089308,
+      "window_s": [
+        7.709919479,
+        12.389880716
+      ]
+    },
+    {
+      "start": "Q2",
+      "end": "Q3",
+      "distance_m": null,
+      "status": "UNAVAILABLE",
+      "candidate_count": 3
+    }
+  ],
+  "matches": [
+    {
+      "visual_scores": [
+        0.4388580024242401,
+        0.4988710880279541,
+        0.9178469777107239
+      ],
+      "fused_scores": [
+        0.4388580024242401,
+        0.4988710880279541,
+        0.9178469777107239
+      ],
+      "visual_best_index": 2,
+      "fused_best_index": 2,
+      "accepted_index": 2,
+      "margin": 0.4189758896827698,
+      "imu_prior_used": false,
+      "return_leg_distance_m": null,
+      "map_candidate_distances_m": [],
+      "screening": "MATCH",
+      "query": "Q1",
+      "visual_best": "C",
+      "fused_best": "C",
+      "accepted": "C",
+      "next_waypoint": "B",
+      "route_start_candidate": false,
+      "instruction": "NEXT_STORED_WAYPOINT"
+    },
+    {
+      "visual_scores": [
+        0.48431915044784546,
+        0.8105901479721069,
+        0.5439871549606323
+      ],
+      "fused_scores": [
+        0.48431915044784546,
+        0.8105901479721069,
+        0.5439871549606323
+      ],
+      "visual_best_index": 1,
+      "fused_best_index": 1,
+      "accepted_index": 1,
+      "margin": 0.2666029930114746,
+      "imu_prior_used": false,
+      "return_leg_distance_m": null,
+      "map_candidate_distances_m": [],
+      "screening": "MATCH",
+      "query": "Q2",
+      "visual_best": "B",
+      "fused_best": "B",
+      "accepted": "B",
+      "next_waypoint": "A",
+      "route_start_candidate": false,
+      "instruction": "NEXT_STORED_WAYPOINT"
+    },
+    {
+      "visual_scores": [
+        0.5682570934295654,
+        0.3012219965457916,
+        0.37809619307518005
+      ],
+      "fused_scores": [
+        0.5682570934295654,
+        0.3012219965457916,
+        0.37809619307518005
+      ],
+      "visual_best_index": 0,
+      "fused_best_index": 0,
+      "accepted_index": 0,
+      "margin": 0.19016090035438538,
+      "imu_prior_used": false,
+      "return_leg_distance_m": null,
+      "map_candidate_distances_m": [],
+      "screening": "MATCH",
+      "query": "Q3",
+      "visual_best": "A",
+      "fused_best": "A",
+      "accepted": "A",
+      "next_waypoint": null,
+      "route_start_candidate": true,
+      "instruction": "START_CANDIDATE_VERIFY_PHYSICALLY"
+    }
+  ],
+  "imu_prior_uses": 0,
+  "limitations": "Offline waypoint retrieval and conditional scalar IMU prior, not metric pose fusion or live turn-by-turn steering. Return images require similar viewpoint. Match gates are preliminary; no absolute position or safety guarantee."
+}

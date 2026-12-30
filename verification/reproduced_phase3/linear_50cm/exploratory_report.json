@@ -1,0 +1,62 @@
+{
+  "reference_cm": 50.0,
+  "journey": "journey_20261202T101924_181345Z",
+  "fixed_cm": 30.122941827437334,
+  "fixed_replay_difference_cm": 0.0,
+  "fixed_screening": "RECHECK",
+  "quiet_intervals": [
+    [
+      0.0,
+      6.489848826
+    ],
+    [
+      10.130084126,
+      29.989885477
+    ]
+  ],
+  "gravity_residual_before": 0.029450478474192875,
+  "gravity_residual_after": 0.025525877998723082,
+  "candidate_activity_s": [
+    6.505161891,
+    10.119894268000001
+  ],
+  "exploratory_padding": [
+    {
+      "padding_s": 0.25,
+      "window_s": [
+        6.255161891,
+        10.369894268000001
+      ],
+      "net_cm": 48.572309411826595,
+      "path_cm": 50.25028637340208,
+      "vertical_cm": -0.3912999133392068,
+      "peak_speed_m_s": 0.3452295082410603,
+      "raw_end_speed_m_s": 0.07962750112835464
+    },
+    {
+      "padding_s": 0.5,
+      "window_s": [
+        6.005161891,
+        10.619894268000001
+      ],
+      "net_cm": 48.05306945642289,
+      "path_cm": 50.674648032830326,
+      "vertical_cm": -0.5636660062170216,
+      "peak_speed_m_s": 0.3433254433659531,
+      "raw_end_speed_m_s": 0.08667103859946963
+    },
+    {
+      "padding_s": 1.0,
+      "window_s": [
+        5.505161891,
+        11.119894268000001
+      ],
+      "net_cm": 45.67421842932273,
+      "path_cm": 51.97886773285181,
+      "vertical_cm": -0.8643133859101174,
+      "peak_speed_m_s": 0.33726725258913515,
+      "raw_end_speed_m_s": 0.10264820238585742
+    }
+  ],
+  "warning": "Retrospective largest interior nonquiet gap; not verified zero velocity, not suitable for unseen data without validation. Reference not used in selection or integration. Exact sample boundaries can differ slightly from prior rounded-window estimates."
+}

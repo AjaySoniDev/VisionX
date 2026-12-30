@@ -1,0 +1,59 @@
+{
+  "sample_count": 3000,
+  "duration_s": 29.989891710000002,
+  "median_poll_hz": 100.03398154353653,
+  "max_interval_ms": 10.337555999999637,
+  "initial_reference_s": 3.0,
+  "residual_gyro_bias_rad_s": [
+    0.00016633584380252995,
+    0.0023039440128126646,
+    0.0001451024647086336
+  ],
+  "measured_rest_gravity_m_s2": 9.823840085874172,
+  "quiet_candidate_intervals_s": [
+    [
+      0.0,
+      9.599887422
+    ],
+    [
+      17.489895718,
+      29.289895529000002
+    ]
+  ],
+  "quiet_linear_rms_before_m_s2": 0.09290083250636609,
+  "quiet_linear_rms_after_m_s2": 0.0489874908081884,
+  "maximum_relative_rotation_deg": 21.959887046184384,
+  "distance_estimates": [
+    {
+      "window_s": [
+        9,
+        16
+      ],
+      "path_m": 0.819948371116766,
+      "net_displacement_m": 0.8001487789189372,
+      "uncorrected_endpoint_speed_m_s": 0.3531090245813515,
+      "assumption": "zero speed at both window endpoints; constant acceleration-bias correction; not automatically verified"
+    },
+    {
+      "window_s": [
+        9,
+        18
+      ],
+      "path_m": 1.2128385044223058,
+      "net_displacement_m": 1.192115178251669,
+      "uncorrected_endpoint_speed_m_s": 0.573994829604191,
+      "assumption": "zero speed at both window endpoints; constant acceleration-bias correction; not automatically verified"
+    },
+    {
+      "window_s": [
+        9,
+        15
+      ],
+      "path_m": 0.5486614761780991,
+      "net_displacement_m": 0.5381043257083293,
+      "uncorrected_endpoint_speed_m_s": 0.23758272974504094,
+      "assumption": "zero speed at both window endpoints; constant acceleration-bias correction; not automatically verified"
+    }
+  ],
+  "warning": "Quiet IMU is not proof of zero velocity; yaw unobservable; rest tilt anchors are offline assumptions. No distance accuracy claim."
+}

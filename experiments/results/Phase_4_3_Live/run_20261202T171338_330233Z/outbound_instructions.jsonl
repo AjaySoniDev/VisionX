@@ -1,0 +1,5 @@
+{"host_monotonic_s": 96171.703, "elapsed_host_s": 0.01600000000325963, "planned_start": 0, "planned_end": 8, "instruction": "HOLD", "detail": "Remain still at A"}
+{"host_monotonic_s": 96179.734, "elapsed_host_s": 8.062999999994645, "planned_start": 8, "planned_end": 13, "instruction": "MOVE", "detail": "Slide A to B"}
+{"host_monotonic_s": 96184.812, "elapsed_host_s": 13.14100000000326, "planned_start": 13, "planned_end": 22, "instruction": "HOLD", "detail": "Remain still at B"}
+{"host_monotonic_s": 96193.734, "elapsed_host_s": 22.062999999994645, "planned_start": 22, "planned_end": 27, "instruction": "MOVE", "detail": "Slide B to C"}
+{"host_monotonic_s": 96198.828, "elapsed_host_s": 27.156999999991967, "planned_start": 27, "planned_end": 40, "instruction": "HOLD", "detail": "Remain still at C"}

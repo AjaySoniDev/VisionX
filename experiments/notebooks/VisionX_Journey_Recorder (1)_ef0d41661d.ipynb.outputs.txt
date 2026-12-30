@@ -1,0 +1,191 @@
+CELL 3
+Recording: 0–10s rest | 10–15s tilt | 15–30s rest
+{
+  "protocol": "visionx-2",
+  "host": "pi-zero.local",
+  "port": 8766,
+  "requested_seconds": 30,
+  "clock": "pi_monotonic_ns",
+  "camera_timestamp": "JPEG extraction, not exposure",
+  "imu_timestamp": "host read completion, not hardware sample time",
+  "status": "completed",
+  "units": "m/s^2, rad/s",
+  "calibration": "(acc-bias)*scale; gyro-bias; raw SI preserved",
+  "started_utc": "2026-12-02T08:53:58.418085+00:00",
+  "session": "fade3284449643458c83b4a24322513d",
+  "reason": null,
+  "imu_samples": 3000,
+  "camera_frames": 60,
+  "packets": 60,
+  "missing_imu_ids": 0,
+  "imu_read_errors": 0,
+  "imu_hz": 100.00037392937422,
+  "camera_fps": 1.9933753602561828,
+  "imu_max_interval_ms": 11.353284,
+  "imu_mean_interval_ms": 9.9999626072024,
+  "intervals_above_20ms": 0,
+  "mean_abs_alignment_ms": 3.534860183333333,
+  "max_abs_alignment_ms": 4.657241,
+  "unbracketed_frames": 0,
+  "preview_errors": 0,
+  "host_elapsed_s": 30.10899999999674,
+  "screening": "PASS"
+}
+Saved: C:\Users\progr\Downloads\VisionX_Phase_3_2_Rotation_Validation\VisionX_Phase_3_2_Rotation_Validation\journeys\journey_20261202T085358_413487Z
+
+
+CELL 5
+protocol                                                      visionx-2
+host                                                      pi-zero.local
+port                                                               8766
+requested_seconds                                                    30
+clock                                                   pi_monotonic_ns
+camera_timestamp                          JPEG extraction, not exposure
+imu_timestamp            host read completion, not hardware sample time
+status                                                        completed
+units                                                      m/s^2, rad/s
+calibration               (acc-bias)*scale; gyro-bias; raw SI preserved
+started_utc                            2026-12-02T08:53:58.418085+00:00
+session                                fade3284449643458c83b4a24322513d
+reason                                                             None
+imu_samples                                                        3000
+camera_frames                                                        60
+packets                                                              60
+missing_imu_ids                                                       0
+imu_read_errors                                                       0
+imu_hz                                                       100.000374
+camera_fps                                                     1.993375
+imu_max_interval_ms                                           11.353284
+imu_mean_interval_ms                                           9.999963
+intervals_above_20ms                                                  0
+mean_abs_alignment_ms                                           3.53486
+max_abs_alignment_ms                                           4.657241
+unbracketed_frames                                                    0
+preview_errors                                                        0
+host_elapsed_s                                                   30.109
+screening                                                          PASS
+dtype: object
+
+CELL 5
+   sample_id          pi_ns    ax_raw    ay_raw    az_raw    gx_raw    gy_raw  \
+0      66077  2211950320973  0.062249  1.154005  9.768343  0.000000  0.000000   
+1      66078  2211960231706  0.102951  1.077391  9.785102  0.010653  0.004261   
+2      66079  2211970214365  0.088585  1.168370  9.787496  0.002131  0.003196   
+3      66080  2211980210410  0.110133  1.103727  9.837775  0.003196  0.006392   
+4      66081  2211990205777  0.090980  1.120486  9.806650  0.010653  0.006392   
+
+     gz_raw        ax        ay        az            gx        gy        gz  
+0  0.000000  0.027480  1.191581  9.692192 -2.130530e-03  0.000000  0.000000  
+1  0.000000  0.068102  1.115036  9.708936  8.522114e-03  0.004261  0.000000  
+2  0.001065  0.053765  1.205933  9.711328 -1.127937e-09  0.003196  0.001065  
+3 -0.001065  0.075270  1.141348  9.761560  1.065263e-03  0.006392 -0.001065  
+4  0.000000  0.056154  1.158092  9.730464  8.522114e-03  0.006392  0.000000  
+
+CELL 5
+   frame_id    frame_pi_ns  nearest_imu_id  nearest_imu_pi_ns  \
+0      3368  2212244777156           66106      2212240451009   
+1      3371  2212844614522           66166      2212840447437   
+2      3373  2213244944224           66206      2213240445785   
+3      3376  2213844632264           66266      2213840428774   
+4      3378  2214244815194           66306      2214240429776   
+
+   imu_minus_frame_ms  bracketed  
+0           -4.326147       True  
+1           -4.167085       True  
+2           -4.498439       True  
+3           -4.203490       True  
+4           -4.385418       True  
+
+CELL 5
+Saved images: 60 / 60
+
+
+CELL 6
+<Figure size 1200x400 with 1 Axes>
+
+CELL 7
+<Figure size 1200x400 with 1 Axes>
+
+CELL 9
+<PIL.JpegImagePlugin.JpegImageFile image mode=RGB size=640x480>
+
+CELL 9
+   frame_id    frame_pi_ns  nearest_imu_id  nearest_imu_pi_ns  \
+0      3368  2212244777156           66106      2212240451009   
+
+   imu_minus_frame_ms  bracketed  
+0           -4.326147       True  
+
+CELL 10
+Journey directory: C:\Users\progr\Downloads\VisionX_Phase_3_2_Rotation_Validation\VisionX_Phase_3_2_Rotation_Validation\journeys\journey_20261202T085358_413487Z
+Transport screening: PASS
+Mean absolute software alignment (ms): 3.534860183333333
+Unbracketed frames: 0
+
+
+CELL 12
+{
+  "reference_deg_nominal_or_measured": 90.0,
+  "start_window_s": [
+    2.0,
+    7.0
+  ],
+  "end_window_s": [
+    21.0,
+    26.0
+  ],
+  "quiet_fractions": [
+    1.0,
+    1.0
+  ],
+  "estimated_angles_deg": {
+    "gyro_only": 76.00287095622357,
+    "gravity_vector_tilt": 76.7394242711404,
+    "offline_fused": 76.7223536848612
+  },
+  "absolute_errors_deg": {
+    "gyro_only": 13.997129043776425,
+    "gravity_vector_tilt": 13.260575728859607,
+    "offline_fused": 13.277646315138796
+  },
+  "gyro_rotation_axis_in_initial_sensor_coordinates": [
+    0.9969249818932939,
+    -0.07200192914216226,
+    0.030924143914792614
+  ],
+  "dominant_sensor_axis_unsigned": "X",
+  "offline_fused_screening": "RECHECK",
+  "gyro_only_screening": "RECHECK",
+  "gravity_tilt_screening": "RECHECK",
+  "overall_screening": "RECHECK",
+  "limitations": "Nominal or measured physical reference; quiet is not proof of no motion. Offline fused estimate uses endpoint gravity anchors, so agreement with gravity tilt is not independent. No absolute heading or navigation accuracy claim. Threshold 5 degrees is preliminary."
+}
+
+
+CELL 13
+   Window  Samples   Gravity  Gyro RMS  Accel RMS Gravity check Gyro check  \
+0    0-3s      300  9.795362  0.003098   0.024020          PASS       PASS   
+1    1-4s      300  9.795389  0.002792   0.019016          PASS       PASS   
+2    2-5s      300  9.794479  0.002486   0.017388          PASS       PASS   
+3    3-6s      300  9.792716  0.002509   0.017419          PASS       PASS   
+4    4-7s      300  9.791464  0.002443   0.016928          PASS       PASS   
+5    5-8s      300  9.790637  0.002468   0.016336          PASS       PASS   
+6  21-26s      500  9.801070  0.005637   0.033411          PASS       PASS   
+
+  Accel check Overall  
+0        PASS    PASS  
+1        PASS    PASS  
+2        PASS    PASS  
+3        PASS    PASS  
+4        PASS    PASS  
+5        PASS    PASS  
+6        PASS    PASS  
+
+CELL 13
+Diagnostic completed.
+Original dataset remains unchanged.
+
+
+CELL 14
+Upload this experiment ZIP: C:\Users\progr\Downloads\VisionX_Rotation_journey_20261202T085358_413487Z.zip
+Save this executed notebook separately (Ctrl+S).

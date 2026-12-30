@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "backend": "efficientnet_b0",
+  "source_journey": "journey_20261202T162123_909096Z",
+  "stops": [
+    {
+      "label": "A",
+      "rest_s": [
+        1.0,
+        8.0
+      ],
+      "keyframes": [
+        {
+          "file": "stop_00_key_00.jpg",
+          "source_file": "images/000005771.jpg",
+          "frame_id": 5771,
+          "time_s": 1.3920339
+        },
+        {
+          "file": "stop_00_key_01.jpg",
+          "source_file": "images/000005779.jpg",
+          "frame_id": 5779,
+          "time_s": 2.991951874
+        },
+        {
+          "file": "stop_00_key_02.jpg",
+          "source_file": "images/000005786.jpg",
+          "frame_id": 5786,
+          "time_s": 4.391739541
+        },
+        {
+          "file": "stop_00_key_03.jpg",
+          "source_file": "images/000005794.jpg",
+          "frame_id": 5794,
+          "time_s": 5.991541072
+        },
+        {
+          "file": "stop_00_key_04.jpg",
+          "source_file": "images/000005801.jpg",
+          "frame_id": 5801,
+          "time_s": 7.391517975
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "rest_s": [
+        16.0,
+        22.0
+      ],
+      "keyframes": [
+        {
+          "file": "stop_01_key_00.jpg",
+          "source_file": "images/000005846.jpg",
+          "frame_id": 5846,
+          "time_s": 16.390880128
+        },
+        {
+          "file": "stop_01_key_01.jpg",
+          "source_file": "images/000005851.jpg",
+          "frame_id": 5851,
+          "time_s": 17.390999924
+        },
+        {
+          "file": "stop_01_key_02.jpg",
+          "source_file": "images/000005859.jpg",
+          "frame_id": 5859,
+          "time_s": 18.990538032
+        },
+        {
+          "file": "stop_01_key_03.jpg",
+          "source_file": "images/000005866.jpg",
+          "frame_id": 5866,
+          "time_s": 20.390806927
+        },
+        {
+          "file": "stop_01_key_04.jpg",
+          "source_file": "images/000005871.jpg",
+          "frame_id": 5871,
+          "time_s": 21.391088353
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "rest_s": [
+        32.0,
+        39.0
+      ],
+      "keyframes": [
+        {
+          "file": "stop_02_key_00.jpg",
+          "source_file": "images/000005926.jpg",
+          "frame_id": 5926,
+          "time_s": 32.390210145
+        },
+        {
+          "file": "stop_02_key_01.jpg",
+          "source_file": "images/000005934.jpg",
+          "frame_id": 5934,
+          "time_s": 33.990531336
+        },
+        {
+          "file": "stop_02_key_02.jpg",
+          "source_file": "images/000005941.jpg",
+          "frame_id": 5941,
+          "time_s": 35.390535988
+        },
+        {
+          "file": "stop_02_key_03.jpg",
+          "source_file": "images/000005949.jpg",
+          "frame_id": 5949,
+          "time_s": 36.990187578
+        },
+        {
+          "file": "stop_02_key_04.jpg",
+          "source_file": "images/000005956.jpg",
+          "frame_id": 5956,
+          "time_s": 38.389927151
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "start": "A",
+      "end": "B",
+      "distance_m": null,
+      "status": "UNAVAILABLE",
+      "candidate_count": 1,
+      "conditional_distance_m": 0.1918132392036231,
+      "padding_spread_cm": 2.5081293127737574,
+      "window_s": [
+        8.159828949000001,
+        14.96983456
+      ]
+    },
+    {
+      "start": "B",
+      "end": "C",
+      "distance_m": null,
+      "status": "UNAVAILABLE",
+      "candidate_count": 1,
+      "conditional_distance_m": 0.21074996771361135,
+      "padding_spread_cm": 0.650462696518332,
+      "window_s": [
+        21.829832365,
+        30.179913681000002
+      ]
+    }
+  ],
+  "embedding_dim": 1280,
+  "limitation": "Ordered observed waypoints, not a dense metric map; IMU lengths are conditional offline net displacements for short straight legs."
+}

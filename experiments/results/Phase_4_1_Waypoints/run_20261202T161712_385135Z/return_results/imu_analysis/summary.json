@@ -1,0 +1,430 @@
+{
+  "status": "RECHECK_UNBRACKETED",
+  "orientation": {
+    "sample_count": 4000,
+    "duration_s": 39.989899978000004,
+    "median_poll_hz": 100.02043417470688,
+    "max_interval_ms": 11.460394000000207,
+    "initial_reference_s": 3.0,
+    "residual_gyro_bias_rad_s": [
+      0.0007563366216458523,
+      0.0012605629159708177,
+      -0.0012037488127157952
+    ],
+    "measured_rest_gravity_m_s2": 9.81356778318226,
+    "quiet_candidate_intervals_s": [
+      [
+        0.149873271,
+        8.199927670000001
+      ],
+      [
+        11.89986565,
+        21.259907122
+      ],
+      [
+        21.650011554000002,
+        22.949880024000002
+      ],
+      [
+        25.659912283,
+        29.709868184
+      ],
+      [
+        31.240040419000003,
+        39.989899978000004
+      ]
+    ],
+    "quiet_linear_rms_before_m_s2": 0.026711068598445274,
+    "quiet_linear_rms_after_m_s2": 0.021000857121365294,
+    "maximum_relative_rotation_deg": 16.64611894107003,
+    "distance_estimates": [],
+    "warning": "Quiet IMU is not proof of zero velocity; yaw unobservable; rest tilt anchors are offline assumptions. No distance accuracy claim."
+  },
+  "physical_rest_intervals_s": [],
+  "stationary_control": false,
+  "segments": [
+    {
+      "activity_s": [
+        0.0,
+        0.13986463600000001
+      ],
+      "duration_s": 0.13986463600000001,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            -0.25,
+            0.389864636
+          ],
+          "endpoint_candidates_pass": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            -0.5,
+            0.639864636
+          ],
+          "endpoint_candidates_pass": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            -0.75,
+            0.889864636
+          ],
+          "endpoint_candidates_pass": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          -0.5,
+          0.639864636
+        ],
+        "endpoint_candidates_pass": false
+      },
+      "padding_spread_cm": null,
+      "screening": "RECHECK_UNBRACKETED"
+    },
+    {
+      "activity_s": [
+        8.209919479,
+        11.889880716
+      ],
+      "duration_s": 3.6799612370000006,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            7.959919479,
+            12.139880716
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 16.97929078767752,
+          "vector_cm": [
+            -2.360917976152184,
+            16.813202868223843,
+            0.19644661957325557
+          ],
+          "path_cm": 18.743548526178095,
+          "peak_speed_m_s": 0.1382187785375631,
+          "uncorrected_endpoint_speed_m_s": 0.03604852004316044,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            7.709919479,
+            12.389880716
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 15.941597591922704,
+          "vector_cm": [
+            -2.364339954850001,
+            15.764442163294223,
+            0.1636876319305284
+          ],
+          "path_cm": 18.71550822778713,
+          "peak_speed_m_s": 0.13552128489094314,
+          "uncorrected_endpoint_speed_m_s": 0.037104363977447534,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            7.459919479,
+            12.639880716
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 14.97817163676859,
+          "vector_cm": [
+            -2.260958696418037,
+            14.806389741754142,
+            0.06718756483490224
+          ],
+          "path_cm": 18.873664683474917,
+          "peak_speed_m_s": 0.13322670506704046,
+          "uncorrected_endpoint_speed_m_s": 0.03661605759587958,
+          "physical_endpoints_confirmed": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          7.709919479,
+          12.389880716
+        ],
+        "endpoint_candidates_pass": true,
+        "net_cm": 15.941597591922704,
+        "vector_cm": [
+          -2.364339954850001,
+          15.764442163294223,
+          0.1636876319305284
+        ],
+        "path_cm": 18.71550822778713,
+        "peak_speed_m_s": 0.13552128489094314,
+        "uncorrected_endpoint_speed_m_s": 0.037104363977447534,
+        "physical_endpoints_confirmed": false
+      },
+      "padding_spread_cm": 2.0011191509089308,
+      "screening": "CONDITIONAL_ESTIMATE"
+    },
+    {
+      "activity_s": [
+        21.269903929,
+        21.640088343000002
+      ],
+      "duration_s": 0.3701844140000006,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            21.019903929,
+            21.890088343000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 0.03717691662707028,
+          "vector_cm": [
+            0.016654748194048268,
+            0.0009628715939848247,
+            -0.03322371699227041
+          ],
+          "path_cm": 0.049818502133454234,
+          "peak_speed_m_s": 0.0021234067240770613,
+          "uncorrected_endpoint_speed_m_s": 0.0047629657549714596,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            20.769903929,
+            22.140088343000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 0.03975745554276599,
+          "vector_cm": [
+            0.012885163266009041,
+            -0.023817866227244352,
+            0.029109055072681397
+          ],
+          "path_cm": 0.09247262462641523,
+          "peak_speed_m_s": 0.0015581107623175256,
+          "uncorrected_endpoint_speed_m_s": 0.005901986665640831,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            20.519903929,
+            22.390088343000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 0.1013393976972899,
+          "vector_cm": [
+            0.05931984155635656,
+            -0.05238631896915688,
+            -0.06329694706887526
+          ],
+          "path_cm": 0.16648390206673272,
+          "peak_speed_m_s": 0.00219458759860753,
+          "uncorrected_endpoint_speed_m_s": 0.0070268744118653715,
+          "physical_endpoints_confirmed": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          20.769903929,
+          22.140088343000002
+        ],
+        "endpoint_candidates_pass": true,
+        "net_cm": 0.03975745554276599,
+        "vector_cm": [
+          0.012885163266009041,
+          -0.023817866227244352,
+          0.029109055072681397
+        ],
+        "path_cm": 0.09247262462641523,
+        "peak_speed_m_s": 0.0015581107623175256,
+        "uncorrected_endpoint_speed_m_s": 0.005901986665640831,
+        "physical_endpoints_confirmed": false
+      },
+      "padding_spread_cm": 0.06416248107021963,
+      "screening": "CONDITIONAL_ESTIMATE"
+    },
+    {
+      "activity_s": [
+        22.959902091,
+        25.650003969
+      ],
+      "duration_s": 2.690101878,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            22.709902091,
+            25.900003969
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 17.617798318298576,
+          "vector_cm": [
+            -5.353902568237832,
+            16.779869638591283,
+            0.39814543315593726
+          ],
+          "path_cm": 19.097329290238882,
+          "peak_speed_m_s": 0.20631427369339017,
+          "uncorrected_endpoint_speed_m_s": 0.04437667063032531,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            22.459902091,
+            26.150003969
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 17.554812773669816,
+          "vector_cm": [
+            -4.951866337884312,
+            16.84061509000601,
+            0.2101301515510035
+          ],
+          "path_cm": 19.40944135380627,
+          "peak_speed_m_s": 0.20737324725871598,
+          "uncorrected_endpoint_speed_m_s": 0.04446751427347416,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            22.209902091,
+            26.400003969
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 17.528338601338998,
+          "vector_cm": [
+            -5.084934920370785,
+            16.771267957138335,
+            0.33265911779103496
+          ],
+          "path_cm": 19.837473766036673,
+          "peak_speed_m_s": 0.2080985677745266,
+          "uncorrected_endpoint_speed_m_s": 0.04418181682552368,
+          "physical_endpoints_confirmed": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          22.459902091,
+          26.150003969
+        ],
+        "endpoint_candidates_pass": true,
+        "net_cm": 17.554812773669816,
+        "vector_cm": [
+          -4.951866337884312,
+          16.84061509000601,
+          0.2101301515510035
+        ],
+        "path_cm": 19.40944135380627,
+        "peak_speed_m_s": 0.20737324725871598,
+        "uncorrected_endpoint_speed_m_s": 0.04446751427347416,
+        "physical_endpoints_confirmed": false
+      },
+      "padding_spread_cm": 0.08945971695957766,
+      "screening": "CONDITIONAL_ESTIMATE"
+    },
+    {
+      "activity_s": [
+        29.719870093,
+        31.230098564000002
+      ],
+      "duration_s": 1.5102284710000013,
+      "estimates": [
+        {
+          "padding_s": 0.25,
+          "window_s": [
+            29.469870093,
+            31.480098564000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 0.4642731059800012,
+          "vector_cm": [
+            -0.09478192923311081,
+            -0.45357449402999556,
+            -0.028915068607916556
+          ],
+          "path_cm": 0.49368008664807184,
+          "peak_speed_m_s": 0.009078777129082888,
+          "uncorrected_endpoint_speed_m_s": 0.005102944031261623,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.5,
+          "window_s": [
+            29.219870093,
+            31.730098564000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 0.6854071054583519,
+          "vector_cm": [
+            -0.09530186082557018,
+            -0.6779693799686857,
+            -0.032526533182249254
+          ],
+          "path_cm": 0.7161529215882357,
+          "peak_speed_m_s": 0.009808237480100799,
+          "uncorrected_endpoint_speed_m_s": 0.006410945678026369,
+          "physical_endpoints_confirmed": false
+        },
+        {
+          "padding_s": 0.75,
+          "window_s": [
+            28.969870093,
+            31.980098564000002
+          ],
+          "endpoint_candidates_pass": true,
+          "net_cm": 0.9305278234161005,
+          "vector_cm": [
+            0.005732803744818451,
+            -0.9277664599044984,
+            -0.0714042084824407
+          ],
+          "path_cm": 0.9588419898387188,
+          "peak_speed_m_s": 0.010375023707083765,
+          "uncorrected_endpoint_speed_m_s": 0.007762747052939381,
+          "physical_endpoints_confirmed": false
+        }
+      ],
+      "primary": {
+        "padding_s": 0.5,
+        "window_s": [
+          29.219870093,
+          31.730098564000002
+        ],
+        "endpoint_candidates_pass": true,
+        "net_cm": 0.6854071054583519,
+        "vector_cm": [
+          -0.09530186082557018,
+          -0.6779693799686857,
+          -0.032526533182249254
+        ],
+        "path_cm": 0.7161529215882357,
+        "peak_speed_m_s": 0.009808237480100799,
+        "uncorrected_endpoint_speed_m_s": 0.006410945678026369,
+        "physical_endpoints_confirmed": false
+      },
+      "padding_spread_cm": 0.4662547174360993,
+      "screening": "CONDITIONAL_ESTIMATE"
+    }
+  ],
+  "segment_count": 5,
+  "conditional_net_cm": null,
+  "conditional_vector_cm": null,
+  "conditional_path_cm": null,
+  "all_candidate_endpoints_physically_confirmed": false,
+  "reference_cm": null,
+  "nominal_absolute_error_cm": null,
+  "limitations": "Offline noncausal orientation and rest-to-rest endpoint correction. Quiet can be constant velocity; no-activity is not a measured zero distance. Multiple events remain separate; total is conditional and may be invalid. No distance tuning or real-time ZUPT. Reference is for comparison only."
+}

@@ -1,0 +1,22 @@
+{
+  "journeys": 16,
+  "complete": 12,
+  "interrupted": 2,
+  "failed": 2,
+  "samples": 47723,
+  "frames": 957,
+  "decoded": 957,
+  "unique_files": 1306,
+  "source_entries": 3293,
+  "notebooks": 20,
+  "executed_notebooks": 11,
+  "unique_python": 32,
+  "unique_images_decoded": 965,
+  "parse_issues": 0,
+  "archive_count": 27,
+  "journey_variants": 0,
+  "test_suites": 9,
+  "test_pass_lines": 52,
+  "test_failures": 0,
+  "runtime_pass_lines": 33
+}

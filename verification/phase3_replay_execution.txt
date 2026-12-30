@@ -1,0 +1,1 @@
+PASS: 5 raw datasets, 15000 samples, 300 decoded images; three fixed-window reports reproduced.

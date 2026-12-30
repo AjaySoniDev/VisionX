@@ -1,0 +1,78 @@
+=== 02_Runtime/Laptop/test_adaptive_motion.py (exit 0) ===
+PASS: stationary control, no fabricated zero-distance estimate
+PASS: 30 cm at 6s, no fixed movement window
+PASS: 50 cm at 16s, no fixed movement window
+PASS: quiet endpoints alone are insufficient
+PASS: multiple events retained, net vs path separated
+PASS: unbracketed motion not integrated as complete journey
+PASS: missing IMU sample rejected
+PASS: reference distance does not influence segmentation or integration
+
+
+=== 02_Runtime/Laptop/test_online.py (exit 0) ===
+PASS: open-start middle-route recognition, no forced endpoint
+PASS: unrelated visual evidence rejected
+PASS: invalid image rejected
+PASS: invalid IMU exact visual-only fallback
+PASS: bounded active IMU contribution
+PASS: gap resets sequence context
+PASS: causal IMU window ignores future samples
+PASS: guided schedule boundaries and reverse instructions
+PASS: repeated indistinguishable route rejected as ambiguous
+
+
+=== 02_Runtime/Laptop/test_recorder_hooks.py (exit 0) ===
+PASS: simulated protocol, live packet hooks, stop and preserve partial raw data
+
+
+=== 02_Runtime/Laptop/test_route_memory.py (exit 0) ===
+PASS: route memory, keyframes, embeddings and two conditional IMU edges
+PASS: separate synthetic return C -> B -> A, two IMU prior uses
+PASS: ordered backtracking suggestions
+PASS: missing IMU distances cause explicit visual-only fallback
+PASS: ambiguous visual evidence rejected
+PASS: dark images rejected
+PASS: same journey cannot be used as independent return
+
+
+=== 02_Runtime/Laptop/test_sequence_dtw.py (exit 0) ===
+PASS: unequal-length reverse route with repeated observations
+PASS: monotone path and closed endpoint constraints
+PASS: quiet activity windows do not add IMU cost
+PASS: invalid IMU windows give exact visual-only fallback
+PASS: valid activity contributes bounded matching cost
+PASS: impossible alignment band rejected
+PASS: nonfinite cost rejected
+PASS: forced path with low visual support is flagged
+
+
+=== 05_Historical/Legacy_Analysis/Phase_3_5/test_linear_motion.py (exit 0) ===
+PASS: ideal 0 cm rest-to-rest experiment
+PASS: ideal 30 cm rest-to-rest experiment
+PASS: ideal 50 cm rest-to-rest experiment
+PASS: moving endpoint rejected for comparison
+PASS: physical rest confirmation required
+PASS: sample gap rejected
+
+
+=== 05_Historical/Legacy_Analysis/Phase_3_5/test_orientation.py (exit 0) ===
+PASS: stationary arbitrary tilt and bias
+PASS: controlled 30-degree rotation without translation
+PASS: ideal 0.5 m translation with explicitly known endpoints
+PASS: missing sample rejection
+PASS: antiparallel gravity alignment
+
+
+=== 05_Historical/Legacy_Analysis/Phase_3_5/test_rotation.py (exit 0) ===
+PASS: known 90-degree synthetic tilt
+PASS: incorrect angle flagged
+PASS: nonquiet endpoint rejected
+PASS: failed transport rejected
+
+
+=== 05_Historical/Legacy_Analysis/Phase_3_5/test_yaw.py (exit 0) ===
+PASS: synthetic yaw 90 degrees
+PASS: synthetic yaw -90 degrees
+PASS: synthetic yaw 180 degrees
+PASS: vertical tilt rejected as pure yaw
+

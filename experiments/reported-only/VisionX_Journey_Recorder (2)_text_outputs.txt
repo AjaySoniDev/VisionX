@@ -1,0 +1,57 @@
+CELL 4
+Recording: 0–10s rest | 10–15s tilt | 15–30s rest
+{
+  "protocol": "visionx-2",
+  "host": "pi-zero.local",
+  "port": 8766,
+  "requested_seconds": 30,
+  "clock": "pi_monotonic_ns",
+  "camera_timestamp": "JPEG extraction, not exposure",
+  "imu_timestamp": "host read completion, not hardware sample time",
+  "status": "completed",
+  "units": "m/s^2, rad/s",
+  "calibration": "(acc-bias)*scale; gyro-bias; raw SI preserved",
+  "started_utc": "2026-12-02T09:11:34.211051+00:00",
+  "session": "fade3284449643458c83b4a24322513d",
+  "reason": null,
+  "imu_samples": 3000,
+  "camera_frames": 60,
+  "packets": 60,
+  "missing_imu_ids": 0,
+  "imu_read_errors": 0,
+  "imu_hz": 100.00027414546646,
+  "camera_fps": 2.0069442019852226,
+  "imu_max_interval_ms": 11.316606,
+  "imu_mean_interval_ms": 9.999972585528509,
+  "intervals_above_20ms": 0,
+  "mean_abs_alignment_ms": 3.70438195,
+  "max_abs_alignment_ms": 4.925257,
+  "unbracketed_frames": 0,
+  "preview_errors": 0,
+  "host_elapsed_s": 30.063000000009197,
+  "screening": "PASS"
+}
+Saved: C:\Users\progr\Downloads\VisionX_Phase_3_2_Rotation_Validation\VisionX_Phase_3_2_Rotation_Validation\journeys\journey_20261202T091134_207889Z
+
+
+CELL 6
+Saved images: 60 / 60
+
+
+CELL 11
+Journey directory: C:\Users\progr\Downloads\VisionX_Phase_3_2_Rotation_Validation\VisionX_Phase_3_2_Rotation_Validation\journeys\journey_20261202T091134_207889Z
+Transport screening: PASS
+Mean absolute software alignment (ms): 3.70438195
+Unbracketed frames: 0
+
+
+CELL 13 ERROR ValueError: No usable initial quiet block
+
+CELL 14
+Diagnostic completed.
+Original dataset remains unchanged.
+
+
+CELL 15
+Upload this experiment ZIP: C:\Users\progr\Downloads\VisionX_Rotation_journey_20261202T091134_207889Z.zip
+Save this executed notebook separately (Ctrl+S).

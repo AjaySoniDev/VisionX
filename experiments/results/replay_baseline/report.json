@@ -1,0 +1,144 @@
+{
+  "backend": "baseline",
+  "archive": "VisionX_Integrated_run_20261202T161712_385135Z.zip",
+  "archive_sha256": "b22530c149298502ed7e9af8ba60336cb6c29fd95805bd50672c600fee979fff",
+  "outward_journey": "journey_20261202T162123_909096Z",
+  "return_journey": "journey_20261202T162617_966677Z",
+  "outward_frames_total": 80,
+  "return_frames_total": 80,
+  "outward_frames_used": 80,
+  "return_frames_used": 80,
+  "embedding_dim": 4552,
+  "embedding_seconds": 0.6473912970000129,
+  "archived_waypoint_backend": "efficientnet_b0",
+  "archived_waypoint_similarity": [
+    [
+      0.4388580620288849,
+      0.4988710284233093,
+      0.9178470373153687
+    ],
+    [
+      0.48431918025016785,
+      0.8105902671813965,
+      0.5439872741699219
+    ],
+    [
+      0.5682570934295654,
+      0.30122196674346924,
+      0.37809619307518005
+    ]
+  ],
+  "archived_waypoint_predictions": [
+    "C",
+    "B",
+    "A"
+  ],
+  "settings": {
+    "band": 0.4,
+    "insertion_penalty": 0.025,
+    "imu_weight": 0.1,
+    "imu_features": [
+      "gyro_vector_rms_rad_s",
+      "accel_vector_variation_rms_m_s2"
+    ]
+  },
+  "methods": {
+    "nearest": {
+      "query_frames": 80,
+      "visual_floor": 0.25,
+      "above_visual_floor": 80,
+      "annotated_query_frames": 40,
+      "correct_annotated_frames": 0,
+      "unaccepted_annotated_frames": 0,
+      "unlabelled_reference_matches": 40,
+      "mean_visual_similarity": 0.41694289445877075,
+      "reverse_index_violations": 1,
+      "per_stop": {
+        "C": {
+          "frames": 14,
+          "correct_and_above_floor": 0
+        },
+        "B": {
+          "frames": 12,
+          "correct_and_above_floor": 0
+        },
+        "A": {
+          "frames": 14,
+          "correct_and_above_floor": 0
+        }
+      },
+      "alignment_seconds": 5.1127000006090384e-05,
+      "path_cells": 80,
+      "mean_path_cost": 0.29152852296829224,
+      "penalized_total_cost": null,
+      "imu_active_path_cells": 0
+    },
+    "visual_dtw": {
+      "query_frames": 80,
+      "visual_floor": 0.25,
+      "above_visual_floor": 41,
+      "annotated_query_frames": 40,
+      "correct_annotated_frames": 22,
+      "unaccepted_annotated_frames": 14,
+      "unlabelled_reference_matches": 4,
+      "mean_visual_similarity": 0.26151353120803833,
+      "reverse_index_violations": 0,
+      "per_stop": {
+        "C": {
+          "frames": 14,
+          "correct_and_above_floor": 14
+        },
+        "B": {
+          "frames": 12,
+          "correct_and_above_floor": 8
+        },
+        "A": {
+          "frames": 14,
+          "correct_and_above_floor": 0
+        }
+      },
+      "alignment_seconds": 0.012499349000336224,
+      "path_cells": 80,
+      "mean_path_cost": 0.36924323439598083,
+      "penalized_total_cost": 29.53945901989937,
+      "imu_active_path_cells": 0
+    },
+    "imu_dtw": {
+      "query_frames": 80,
+      "visual_floor": 0.25,
+      "above_visual_floor": 44,
+      "annotated_query_frames": 40,
+      "correct_annotated_frames": 22,
+      "unaccepted_annotated_frames": 14,
+      "unlabelled_reference_matches": 4,
+      "mean_visual_similarity": 0.2710002362728119,
+      "reverse_index_violations": 0,
+      "per_stop": {
+        "C": {
+          "frames": 14,
+          "correct_and_above_floor": 12
+        },
+        "B": {
+          "frames": 12,
+          "correct_and_above_floor": 10
+        },
+        "A": {
+          "frames": 14,
+          "correct_and_above_floor": 0
+        }
+      },
+      "alignment_seconds": 0.013019804000123258,
+      "path_cells": 82,
+      "mean_path_cost": 0.3603501178538615,
+      "penalized_total_cost": 29.64870966401664,
+      "imu_active_path_cells": 33
+    }
+  },
+  "imu_changed_frame_mappings": 58,
+  "limitations": [
+    "Retrospective full-route alignment assumes known start/end and reverse order; no online/subsequence localization.",
+    "Stop annotations only used for evaluation; approximate visual windows, not independent ground truth. Repeated frames are correlated.",
+    "IMU activity proxy is speed dependent, not displacement or pose fusion; physical rest is not assumed.",
+    "Visual floor is heuristic, not calibrated confidence; forced alignment may be wrong even above floor. Same heading only."
+  ]
+}

@@ -1,0 +1,654 @@
+[
+  {
+    "source": "all/VisionX_Journey_Recorder/VisionX_Journey_Recorder/journey_recorder.py",
+    "sha256": "b7bea9a5b94257359ba835e75a811073e1ef1ff14af6bcd183bd4e5002fc2a3e",
+    "lines": 76,
+    "functions": [
+      "record",
+      "save"
+    ],
+    "imports": [
+      "bisect",
+      "csv",
+      "datetime",
+      "json",
+      "math",
+      "pathlib",
+      "shutil",
+      "socket",
+      "statistics",
+      "time",
+      "visionx_v2_test"
+    ]
+  },
+  {
+    "source": "all/VisionX_Journey_Recorder/VisionX_Journey_Recorder/visionx_v2_test.py",
+    "sha256": "afff3638fea93a05ad5d5b6eb3729dac16bdd097d390a9fd2a135a3ea2c897cb",
+    "lines": 71,
+    "functions": [
+      "exact",
+      "packet",
+      "run"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "math",
+      "socket",
+      "statistics",
+      "struct",
+      "time"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/test_sequence_dtw.py",
+    "sha256": "d145ac58359c5715a863648b54764cf51248950ca6263f893e2b1613be52f49e",
+    "lines": 21,
+    "functions": [
+      "seq"
+    ],
+    "imports": [
+      "numpy",
+      "sequence_dtw"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/sequence_dtw.py",
+    "sha256": "6e9431d1b31f1aa14843dfa8787d4544b60cd6df6ce256556a4fcd512dd73530",
+    "lines": 159,
+    "functions": [
+      "load_sequence",
+      "costs",
+      "dtw",
+      "mapping",
+      "label_at",
+      "evaluate",
+      "run"
+    ],
+    "imports": [
+      "PIL",
+      "argparse",
+      "hashlib",
+      "io",
+      "json",
+      "matplotlib.pyplot",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "route_memory",
+      "time",
+      "zipfile"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/adaptive_motion.py",
+    "sha256": "945731ee6d89cb73ff081a996b04558fca881d9d6fae533f911d994fce1b6ae3",
+    "lines": 91,
+    "functions": [
+      "integrate",
+      "endpoint_ok",
+      "evaluate",
+      "validate",
+      "physical"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "orientation_analysis",
+      "pandas",
+      "pathlib",
+      "scipy.integrate"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/route_memory.py",
+    "sha256": "86e3349ce888a1f15b566b9fe12f98c54fafd0bd550450ba742b36ad861dde42",
+    "lines": 185,
+    "functions": [
+      "dump",
+      "unit",
+      "Embedder",
+      "quality",
+      "stops_check",
+      "get_inputs",
+      "extract_stops",
+      "imu_edges",
+      "build_memory",
+      "route_distance",
+      "rank",
+      "backtrack",
+      "score_report",
+      "__init__",
+      "__call__"
+    ],
+    "imports": [
+      "PIL",
+      "adaptive_motion",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "shutil",
+      "torch",
+      "torchvision.models"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/orientation_analysis.py",
+    "sha256": "a2d033a3909c33b1db0cf9fe892771d6e9af52a75ad08df125122919e9ca339e",
+    "lines": 142,
+    "functions": [
+      "runs",
+      "align",
+      "analyse",
+      "save"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "scipy.integrate",
+      "scipy.ndimage",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/test_route_memory.py",
+    "sha256": "a7569716c84218188525a37eb955d359bc376a297ea74f364755f0e139212c94",
+    "lines": 40,
+    "functions": [
+      "mock"
+    ],
+    "imports": [
+      "PIL",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "route_memory",
+      "tempfile"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_2_DTW/VisionX_Phase_4_2_DTW/test_adaptive_motion.py",
+    "sha256": "4cf82f4a0542fd03ee398a8014d15f928e711124b88e3f83d6b8b7a85805eeb8",
+    "lines": 22,
+    "functions": [
+      "build"
+    ],
+    "imports": [
+      "adaptive_motion",
+      "numpy",
+      "pandas"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/replay_online.py",
+    "sha256": "a31a6df77878e05b0e85c6c544a20d8992b807767f80d77b3a2b08f6a1c07723",
+    "lines": 49,
+    "functions": [
+      "run",
+      "label"
+    ],
+    "imports": [
+      "argparse",
+      "hashlib",
+      "io",
+      "json",
+      "numpy",
+      "online_dtw",
+      "pandas",
+      "pathlib",
+      "route_memory",
+      "time",
+      "zipfile"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/journey_recorder.py",
+    "sha256": "f5801666b12d1c82a5590937ca96ed68383116bb8ec895ac319c6fbf46ee364b",
+    "lines": 79,
+    "functions": [
+      "record",
+      "save"
+    ],
+    "imports": [
+      "bisect",
+      "csv",
+      "datetime",
+      "json",
+      "math",
+      "pathlib",
+      "shutil",
+      "socket",
+      "statistics",
+      "time",
+      "visionx_v2_test"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/test_recorder_hooks.py",
+    "sha256": "49f890416c767ec66913ff7c6f4e7c7f142ea27c238ef45aab4944158c6f7959",
+    "lines": 30,
+    "functions": [
+      "run",
+      "serve",
+      "observe"
+    ],
+    "imports": [
+      "PIL",
+      "io",
+      "journey_recorder",
+      "json",
+      "pathlib",
+      "socket",
+      "struct",
+      "tempfile",
+      "threading",
+      "time"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/live_dashboard.py",
+    "sha256": "b2d10c9a346215860a38999ffd65489a7ad2c63d61028b29be342b69764235d9",
+    "lines": 163,
+    "functions": [
+      "uid",
+      "schedule",
+      "phase_at",
+      "build_reference",
+      "GuidedRun",
+      "__init__",
+      "update",
+      "snapshot",
+      "dashboard",
+      "start",
+      "_run",
+      "_event",
+      "acquire",
+      "export",
+      "infer",
+      "started",
+      "observe"
+    ],
+    "imports": [
+      "IPython.display",
+      "PIL",
+      "asyncio",
+      "collections",
+      "csv",
+      "datetime",
+      "html",
+      "io",
+      "ipywidgets",
+      "journey_recorder",
+      "json",
+      "math",
+      "numpy",
+      "online_dtw",
+      "pandas",
+      "pathlib",
+      "queue",
+      "route_memory",
+      "shutil",
+      "threading",
+      "time",
+      "winsound"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/test_online.py",
+    "sha256": "9e87dfb6c7c3659920ed28b04e8f4f2fef6157fd07871c07dbf4c0de5e6dcfff",
+    "lines": 33,
+    "functions": [
+      "m",
+      "run"
+    ],
+    "imports": [
+      "live_dashboard",
+      "numpy",
+      "online_dtw"
+    ]
+  },
+  {
+    "source": "all/VisionX_Phase_4_3_Live/VisionX_Phase_4_3_Live/online_dtw.py",
+    "sha256": "5c5bcb9e5b7f428e00e93708dd73fafde80f55d952e8ab232732c4107842e6cd",
+    "lines": 69,
+    "functions": [
+      "causal_feature",
+      "norm_rows",
+      "OnlineMatcher",
+      "__init__",
+      "reset",
+      "update"
+    ],
+    "imports": [
+      "collections",
+      "numpy"
+    ]
+  },
+  {
+    "source": "all/VisionX_Checkpoint_2026-11-28/VisionX_Checkpoint_2026-11-28/VisionX_Final_Receiver.py",
+    "sha256": "a7b3d4173d6f4761b39626fa58a4fe8bb31779fd9538042ba47fa4074d6a3674",
+    "lines": 251,
+    "functions": [
+      "VisionXReceiver",
+      "calibrated_packet",
+      "get_calibrated_imu",
+      "__init__",
+      "receive_exact",
+      "start",
+      "_run",
+      "snapshot",
+      "stop"
+    ],
+    "imports": [
+      "IPython.display",
+      "PIL",
+      "collections",
+      "io",
+      "json",
+      "math",
+      "numpy",
+      "pathlib",
+      "socket",
+      "statistics",
+      "struct",
+      "threading",
+      "time"
+    ]
+  },
+  {
+    "source": "all/VisionX_Checkpoint_2026-11-28/VisionX_Checkpoint_2026-11-28/visionx_server_v2.py",
+    "sha256": "7bbb0a01747aba2a6d05c988452466d1bfb74ccd8ff747d39c84c2406db3d9c6",
+    "lines": 120,
+    "functions": [
+      "State",
+      "acquire",
+      "stream",
+      "main",
+      "__init__"
+    ],
+    "imports": [
+      "collections",
+      "json",
+      "math",
+      "socket",
+      "struct",
+      "threading",
+      "time",
+      "uuid",
+      "visionx_server"
+    ]
+  },
+  {
+    "source": "all/VisionX_Checkpoint_2026-11-28/VisionX_Checkpoint_2026-11-28/pi/verify_visionx.py",
+    "sha256": "513dac3456064bc96e44f84db1e62c8c16c7d0116a27fd0f5aba0fd54cb95ad4",
+    "lines": 49,
+    "functions": [
+      "main"
+    ],
+    "imports": [
+      "bmi270.BMI270",
+      "math",
+      "statistics",
+      "struct",
+      "subprocess",
+      "time"
+    ]
+  },
+  {
+    "source": "all/VisionX_Checkpoint_2026-11-28/VisionX_Checkpoint_2026-11-28/pi/visionx_server.py",
+    "sha256": "f52dc33c1594267f82e06ac0390856fbfe9ee038084e0ca6296a2134db2c847b",
+    "lines": 281,
+    "functions": [
+      "Shared",
+      "imu_worker",
+      "camera_worker",
+      "stream_client",
+      "main",
+      "__init__",
+      "stopping"
+    ],
+    "imports": [
+      "bmi270.BMI270",
+      "collections",
+      "json",
+      "signal",
+      "socket",
+      "struct",
+      "subprocess",
+      "threading",
+      "time"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/test_orientation.py",
+    "sha256": "36aad3d29069572bcfaae90152fff2d133c0ea2ec3d68d34f740a205a81addef",
+    "lines": 50,
+    "functions": [
+      "build"
+    ],
+    "imports": [
+      "numpy",
+      "orientation_analysis",
+      "pandas",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/validate_yaw.py",
+    "sha256": "c3db0dbe297eff1ecedf3f73bb06dfe8f2b5fbe7be4d56567dd7c80906cd635e",
+    "lines": 105,
+    "functions": [
+      "rest_metrics",
+      "analyse_yaw",
+      "validate_yaw"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/test_yaw.py",
+    "sha256": "4170b3597609626d731872f894e2f47809b841c1845b4b4438d15b882c01d90a",
+    "lines": 10,
+    "functions": [
+      "synth"
+    ],
+    "imports": [
+      "numpy",
+      "pandas",
+      "scipy.spatial.transform",
+      "validate_yaw"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/linear_motion.py",
+    "sha256": "2e8c3a3fd219652b8820b8990fb5780bc1d275dd8dd50b22fee9a4169c342819",
+    "lines": 59,
+    "functions": [
+      "rms",
+      "estimate",
+      "validate"
+    ],
+    "imports": [
+      "json",
+      "numpy",
+      "orientation_analysis",
+      "pandas",
+      "pathlib",
+      "scipy.integrate",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/test_rotation.py",
+    "sha256": "6f2c607040a37272be85999edfd3e97580687b54411a3c08f5b080fb7bb6e401",
+    "lines": 27,
+    "functions": [
+      "synthetic"
+    ],
+    "imports": [
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "scipy.spatial.transform",
+      "tempfile",
+      "validate_rotation"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/validate_rotation.py",
+    "sha256": "ddb6c5b847b6fe2080a05b5b762135e8942786d341f13bb7cff05f083d1e36cc",
+    "lines": 52,
+    "functions": [
+      "validate",
+      "relative"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "orientation_analysis",
+      "pandas",
+      "pathlib",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_6_Motion_Segmentation_e25291d1/VisionX_Phase_3_6_Motion_Segmentation/test_linear_motion.py",
+    "sha256": "27e5765505522e01a2680ae24622a344e2cb824d3b457acec229a8bb41ed5ba6",
+    "lines": 24,
+    "functions": [
+      "build"
+    ],
+    "imports": [
+      "linear_motion",
+      "numpy",
+      "pandas"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_2_Rotation_Validation_11cd57b4/VisionX_Phase_3_2_Rotation_Validation/visionx_v2_diagnostics.py",
+    "sha256": "e819ee20b6519d474a79f1dc5a3c15cd450ac4efa4aab6396328b720f41fae61",
+    "lines": 115,
+    "functions": [
+      "diagnose"
+    ],
+    "imports": [
+      "argparse",
+      "csv",
+      "datetime",
+      "json",
+      "math",
+      "pathlib",
+      "socket",
+      "statistics",
+      "time",
+      "visionx_v2_test"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_2_Rotation_Validation_11cd57b4/VisionX_Phase_3_2_Rotation_Validation/orientation_analysis.py",
+    "sha256": "0f5494449801a6ebc702440b081fa3dec3e377b5a51bb92828aa5aa7e0174f90",
+    "lines": 142,
+    "functions": [
+      "runs",
+      "align",
+      "analyse",
+      "save"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "scipy.integrate",
+      "scipy.ndimage",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Phase_3_Offline_Analysis_4b44c905/VisionX_Phase_3_Offline_Analysis/orientation_analysis.py",
+    "sha256": "85126131c9aaaef37a27745771e494a96475911aac29a9a771129262c883b24b",
+    "lines": 142,
+    "functions": [
+      "runs",
+      "align",
+      "analyse",
+      "save"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "scipy.integrate",
+      "scipy.ndimage",
+      "scipy.spatial.transform"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/verify_checkpoint.py",
+    "sha256": "809ff826072c60fe75b81fb9fda601be596fbb044c0b7906394fa60f5b9e9d56",
+    "lines": 18,
+    "functions": [],
+    "imports": [
+      "hashlib",
+      "pathlib",
+      "sys"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/05_Reproducible_Analysis/replay_checkpoint.py",
+    "sha256": "ee7ba5ea52115d3614a4bbff5c61902aea3d2b944afca811331a0afccccbea77",
+    "lines": 47,
+    "functions": [
+      "dump",
+      "integrate",
+      "main"
+    ],
+    "imports": [
+      "PIL",
+      "argparse",
+      "json",
+      "linear_motion",
+      "numpy",
+      "orientation_analysis",
+      "pandas",
+      "pathlib",
+      "scipy.integrate",
+      "shutil",
+      "sys",
+      "validate_rotation"
+    ]
+  },
+  {
+    "source": "expanded/VisionX_Checkpoint_03_2026-12-02_e799689c/VisionX_Checkpoint_03_2026-12-02/08_Previous_Checkpoint/VisionX_Checkpoint_02_Final/03_Laptop_and_Jupyter/Offline_Analysis/imu_distance_sensitivity.py",
+    "sha256": "5cf91fb8fd6830a26fe30dc054d351f181fadb779538487a2513d9c65a3323b3",
+    "lines": 66,
+    "functions": [
+      "estimate"
+    ],
+    "imports": [
+      "argparse",
+      "json",
+      "numpy",
+      "pandas",
+      "pathlib",
+      "scipy.integrate",
+      "scipy.spatial.transform"
+    ]
+  }
+]

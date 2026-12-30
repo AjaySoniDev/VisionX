@@ -1,0 +1,25 @@
+VISIONX CHECKPOINT 05 - VERIFICATION UPDATE
+Date: 2026-12-30
+
+SCOPE: This renamed copy of Checkpoint 04 Final adds this verification update. The original remains intact. This is an engineering handover, not proof of readiness for independent navigation.
+
+The original SHA256SUMS.txt checked successfully for its listed entries; it excludes this addendum. The original README notes that the current Pi environment and model weights are not included. This is not an SD-card image.
+
+CLEANUP: The SD root filesystem reported clean offline. Only regenerable apt index caches, generated Python bytecode and empty directories were removed. Project scripts, venv, swap, apt archive and checkpoint history were retained.
+
+PI: After cleanup, Zero 2 W Rev 1.0 booted and SSH connected. Root ext4 had 2.4 GB used, 12 GB available (18% used); no failed units and throttled=0x0. NTP was active and synchronized. All three Pi scripts matched checkpoint SHA-256 hashes.
+
+CAMERA: OV5647 enumerated; rpicam-hello completed. The verifier counted 23 JPEG marker pairs in a nominal six seconds. A 2592x1944 JPEG was captured at /tmp/visionx_quality_20261230.jpg but not visually inspected; SCP needed authentication. Image quality and visual decode remain unverified.
+
+IMU: I2C 0x69 returned chip ID 0x24, consistent with BMI270. The stationary 200-sample verifier passed, with uncalibrated gravity 9.8918 m/s2 and no gyro spikes. This does not establish calibration, mounting or fresh-sample timing.
+
+TRANSPORT: The post-cleanup V2 screen reported 1,550 IMU samples over 15.501 seconds, 99.994 Hz polling, 2.0 camera FPS, zero missing IDs/read errors and no intervals over 20 ms or gyro spikes. Host polling does not prove fresh samples or navigation accuracy. The client disconnect produced a broken pipe; the server was stopped and no 8766 listener remained.
+
+LAPTOP: The five Runbook tests (adaptive motion, route memory, sequence DTW, online and recorder hooks) printed PASS in a separate working copy. These are synthetic/unit checks, not field validation. Torch, torchvision and ipywidgets imported; the live notebook and model behavior were not run.
+
+LOGS: The current boot journal contained ignored ALSA udev GOTO labels, Bluetooth failed to set mode (0x03), and wpa_supplicant nl80211/bgscan messages. Wi-Fi SSH worked and Bluetooth service was active, but Bluetooth functionality was not tested. These logs do not prove a specific failure.
+
+NEXT: Inspect a well-lit camera image, validate calibration and mounting, then run supervised route and power-endurance tests. The temporary still may disappear on reboot. Notebook weights were absent locally and may auto-download when the notebook runs.
+
+ARCHIVES: Both similarly named Checkpoint 02 archives were retained because extracted contents differ. Duplicate hashes in distinct project paths were not assumed to be unnecessary.
+SUBSEQUENT CAMERA INSPECTION (13:52): After user authentication, the still transferred to Windows and decoded in Paint. It shows a recognizable but dim, noisy scene; no obvious gross frame corruption was seen. A single low-light scene does not establish focus, image quality or navigation performance. Capture a well-lit test target for further evaluation.

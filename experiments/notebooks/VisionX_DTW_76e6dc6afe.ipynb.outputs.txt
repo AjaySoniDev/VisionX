@@ -1,0 +1,152 @@
+CELL 1
+Python: C:\Users\progr\AppData\Local\Programs\Python\Python310\python.exe
+Archive: C:\Users\progr\Downloads\VisionX_Integrated_run_20261202T161712_385135Z.zip
+Backend: efficientnet_b0
+Output: C:\Users\progr\Downloads\VisionX_Phase_4_2_DTW\VisionX_Phase_4_2_DTW\dtw_runs\run_20261202T165230_813440Z
+
+
+CELL 3
+{
+  "backend": "efficientnet_b0",
+  "archive": "VisionX_Integrated_run_20261202T161712_385135Z.zip",
+  "archive_sha256": "b22530c149298502ed7e9af8ba60336cb6c29fd95805bd50672c600fee979fff",
+  "outward_journey": "journey_20261202T162123_909096Z",
+  "return_journey": "journey_20261202T162617_966677Z",
+  "outward_frames_total": 80,
+  "return_frames_total": 80,
+  "outward_frames_used": 80,
+  "return_frames_used": 80,
+  "embedding_dim": 1280,
+  "embedding_seconds": 14.059382199993706,
+  "archived_waypoint_backend": "efficientnet_b0",
+  "archived_waypoint_similarity": [
+    [
+      0.4388580322265625,
+      0.4988711476325989,
+      0.9178467988967896
+    ],
+    [
+      0.4843190610408783,
+      0.8105901479721069,
+      0.5439872741699219
+    ],
+    [
+      0.5682570934295654,
+      0.30122193694114685,
+      0.3780961036682129
+    ]
+  ],
+  "archived_waypoint_predictions": [
+    "C",
+    "B",
+    "A"
+  ],
+  "settings": {
+    "band": 0.4,
+    "insertion_penalty": 0.025,
+    "imu_weight": 0.1,
+    "imu_features": [
+      "gyro_vector_rms_rad_s",
+      "accel_vector_variation_rms_m_s2"
+    ]
+  },
+  "methods": {
+    "nearest": {
+      "query_frames": 80,
+      "visual_floor": 0.45,
+      "above_visual_floor": 80,
+      "annotated_query_frames": 40,
+      "correct_annotated_frames": 39,
+      "unaccepted_annotated_frames": 0,
+      "unlabelled_reference_matches": 1,
+      "mean_visual_similarity": 0.7456263303756714,
+      "reverse_index_violations": 12,
+      "per_stop": {
+        "C": {
+          "frames": 14,
+          "correct_and_above_floor": 14
+        },
+        "B": {
+          "frames": 12,
+          "correct_and_above_floor": 11
+        },
+        "A": {
+          "frames": 14,
+          "correct_and_above_floor": 14
+        }
+      },
+      "alignment_seconds": 0.00015520000306423753,
+      "path_cells": 80,
+      "mean_path_cost": 0.1271868199110031,
+      "penalized_total_cost": null,
+      "imu_active_path_cells": 0
+    },
+    "visual_dtw": {
+      "query_frames": 80,
+      "visual_floor": 0.45,
+      "above_visual_floor": 77,
+      "annotated_query_frames": 40,
+      "correct_annotated_frames": 31,
+      "unaccepted_annotated_frames": 0,
+      "unlabelled_reference_matches": 9,
+      "mean_visual_similarity": 0.71099853515625,
+      "reverse_index_violations": 0,
+      "per_stop": {
+        "C": {
+          "frames": 14,
+          "correct_and_above_floor": 9
+        },
+        "B": {
+          "frames": 12,
+          "correct_and_above_floor": 8
+        },
+        "A": {
+          "frames": 14,
+          "correct_and_above_floor": 14
+        }
+      },
+      "alignment_seconds": 0.05380390000937041,
+      "path_cells": 90,
+      "mean_path_cost": 0.13866525888442993,
+      "penalized_total_cost": 12.97987347841263,
+      "imu_active_path_cells": 0
+    },
+    "imu_dtw": {
+      "query_frames": 80,
+      "visual_floor": 0.45,
+      "above_visual_floor": 77,
+      "annotated_query_frames": 40,
+      "correct_annotated_frames": 31,
+      "unaccepted_annotated_frames": 0,
+      "unlabelled_reference_matches": 9,
+      "mean_visual_similarity": 0.7108643054962158,
+      "reverse_index_violations": 0,
+      "per_stop": {
+        "C": {
+          "frames": 14,
+          "correct_and_above_floor": 9
+        },
+        "B": {
+          "frames": 12,
+          "correct_and_above_floor": 8
+        },
+        "A": {
+          "frames": 14,
+          "correct_and_above_floor": 14
+        }
+      },
+      "alignment_seconds": 0.040049900009762496,
+      "path_cells": 90,
+      "mean_path_cost": 0.14282798397099752,
+      "penalized_total_cost": 13.354518557389778,
+      "imu_active_path_cells": 27
+    }
+  },
+  "imu_changed_frame_mappings": 1,
+  "limitations": [
+    "Retrospective full-route alignment assumes known start/end and reverse order; no online/subsequence localization.",
+    "Stop annotations only used for evaluation; approximate visual windows, not independent ground truth. Repeated frames are correlated.",
+    "IMU activity proxy is speed dependent, not displacement or pose fusion; physical rest is not assumed.",
+    "Visual floor is heuristic, not calibrated confidence; forced alignment may be wrong even above floor. Same heading only."
+  ]
+}
