@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center">VisionX</h1>
 
 <p align="center">
@@ -167,3 +168,6 @@ python verification\reproduce_results.py --output ..\VisionX_Replay
 - **Do not mix embedding memories** across `VXN-RAMNet` (Keras/TF EfficientNetB0) and `laptop-live` (PyTorch EfficientNet-B0).
 - Raw experiment evidence (`experiments/journeys/`) is included in full; bulky nested ZIP backups stay only in your cold backup archive.
 - See [`docs/Engineering_Handover.md`](docs/Engineering_Handover.md), [`docs/achievement.md`](docs/achievement.md), [`docs/Runbook.md`](docs/Runbook.md), and [`docs/Limitations_and_Roadmap.md`](docs/Limitations_and_Roadmap.md) for full details.
+=======
+# VisionX
+>>>>>>> 6eded10b815ddfdb7edef7b1912e817384e00f45
