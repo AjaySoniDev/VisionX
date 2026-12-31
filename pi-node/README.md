@@ -17,6 +17,6 @@ Complete, verified runtime for the **VisionX V1** wearable belt node (`Raspberry
 - `check_imu_freshness.py` — Confirms `BMI270` hardware ODR registers & fresh consecutive reads
 - `calibrate_bmi270_full.py` — Auto-axis 6-position accelerometer ellipsoid solver + 60 s 3-axis gyro calibration
 - `verify_visionx.py` — Offline hardware sanity check
-- `setup_fresh.sh` / `finalize_checkpoint.sh` — Recovery & cleanup scripts
+- `setup_fresh.sh` — Fresh V2 recovery setup script
 - `Pi_Zero_2W_Setup_and_Verification_Guide.md` — Complete copy-paste setup, AP, `systemd`, OverlayFS & verification guide
 - `requirements.txt` — Pi Python dependencies
