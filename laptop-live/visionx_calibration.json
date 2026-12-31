@@ -1,22 +1,24 @@
 {
   "sensor": "BMI270",
+  "i2c_address": "0x69",
   "accelerometer_bias": [
-    0.03471592,
-    -0.03866636,
-    0.06733692
+    0.04360067151857319,
+    -0.04055492831823315,
+    0.07289669775587801
   ],
   "accelerometer_scale": [
-    0.99805068,
-    0.99908531,
-    0.9990914
+    0.998189010496835,
+    0.9988340845930304,
+    0.9993722666205564
   ],
   "gyroscope_bias": [
-    0.00213053,
-    0.0,
-    0.0
+    0.004233805762922143,
+    0.00036424599268637827,
+    0.00011565474950260916
   ],
   "gravity_reference": 9.80665,
-  "verified_gravity_error_percent": 0.23323612683358247,
-  "source": "2026-11-28 user-reported calibration output; constants rounded to displayed precision; prefer original full-precision JSON if saved",
-  "application": "Laptop only; Pi emits scaled uncalibrated SI readings"
+  "max_face_gravity_error_percent": 0.004597082891781268,
+  "created_utc": "2026-12-31T08:17:08Z",
+  "method": "auto-axis 6-face ellipsoid fit + 60s 3-axis stationary gyro mean",
+  "application": "Receiver only (laptop/Android); Pi emits raw uncalibrated SI readings"
 }
