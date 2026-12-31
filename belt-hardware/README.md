@@ -42,12 +42,8 @@ A rigid central electronics pouch mounted on a hook-and-loop (Velcro) waist belt
 ---
 
 ## Diagrams & Reference Photos (`diagrams/`)
-- `VisionX_V1_Simple_Architecture_DarkMono.svg` / `.png` — Simplified monochrome VisionX V1 end-to-end flow (Belt + Pi Wi-Fi AP + Mobile App + VXN-RAMNet + Bone-Conduction Earphones + V2 Distance slot)
-- `VXN-RAMNet_Simple_Architecture_DarkMono.svg` / `.png` — Simplified monochrome VXN-RAMNet research & core engine flow (zero formulas)
-- `belt_layout_v1.jpg` — Final v1 belt wiring & mechanical layout
-- `architecture.png/.svg/.dot` — Checkpoint 04/05 Pi ↔ Laptop pipeline
-- `evidence_flow.png/.svg/.dot` — Evidence provenance flow
-- `live_latency.png`, `live_progress.png` — Phase 4.3 live run charts
-- `All_Electronic_Components.jpeg` — Loose component inventory photo
-- `visionx-target-system-architecture.jpeg` — Earlier conceptual spectacles target diagram
-- `vxn-ramnet-route-learning-and-recognition.jpeg` — VXN-RAMNet route-learning conceptual diagram
+- `VisionX_V1_Simple_Architecture_DarkMono.svg` / `.png` — Current simplified monochrome VisionX V1 end-to-end flow (Belt + Pi Wi-Fi AP + Mobile App + VXN-RAMNet + Bone-Conduction Earphones + V2 Distance slot)
+- `VXN-RAMNet_Simple_Architecture_DarkMono.svg` / `.png` — Current simplified monochrome VXN-RAMNet research & core engine flow (zero formulas)
+- `belt_layout_v1.jpg` — Final V1 belt wiring & mechanical layout
+- `All_Electronic_Components.jpeg` — Loose hardware inventory photo
+- `live_latency.png`, `live_progress.png` — Measured Phase 4.3 live run charts
