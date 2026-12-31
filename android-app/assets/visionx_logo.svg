@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="VisionX VX Logo">
+  <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="#111214"/>
+  <rect x="20" y="20" width="472" height="472" rx="94" ry="94" fill="none" stroke="#2D323B" stroke-width="6"/>
+  <polygon points="246,370 308,370 430,142 368,142" fill="#ACB3BE"/>
+  <polygon points="162,370 222,370 300,142 242,142" fill="#ACB3BE"/>
+  <polygon points="236,134 316,134 440,378 360,378" fill="#111214"/>
+  <polygon points="252,142 314,142 428,370 366,370" fill="#EEF0F3"/>
+  <polygon points="82,142 144,142 222,370 162,370" fill="#EEF0F3"/>
+  <rect x="196" y="406" width="120" height="9" rx="4.5" fill="#5C6370"/>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "VisionX",
+    "slug": "visionx-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#111214",
+    "android": {
+      "package": "com.visionx.assistive",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.WAKE_LOCK"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#111214"
+      }
+    },
+    "assetBundlePatterns": [
+      "assets/**/*"
+    ]
+  }
+}

@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <img alt="Status" src="https://img.shields.io/badge/status-V1%20Pi%20node%20verified-brightgreen">
+  <img alt="Status" src="https://img.shields.io/badge/status-V1%20end--to--end%20verified-brightgreen">
   <img alt="Hardware" src="https://img.shields.io/badge/hardware-Pi%20Zero%202%20W%20%2B%20OV5647%20%2B%20BMI270-orange">
   <img alt="AP" src="https://img.shields.io/badge/AP-VisionX--Belt%20192.168.4.1%3A8766-purple">
-  <img alt="Stream" src="https://img.shields.io/badge/stream-100%20Hz%20IMU%20%2B%202%20FPS%20JPEG-blue">
-  <img alt="Core AI" src="https://img.shields.io/badge/core%20AI-VXN--RAMNet-lightgrey">
+  <img alt="App" src="https://img.shields.io/badge/app-React%20Native%20%2B%20LiteRT%20FP16-blue">
+  <img alt="Core AI" src="https://img.shields.io/badge/core%20AI-VXN--RAMNet%20v2-lightgrey">
 </p>
 
 <p align="center">
@@ -55,6 +55,7 @@ Companion Host (Laptop Verify → Target Android App):
 | **Hardware `100 Hz` IMU** | `ACC_CONF 0xA8` (`100 Hz`, `±8g`), `GYR_CONF 0xA9` (`200 Hz`, `±2000 deg/s`), **`0` dups / `0` zeros** |
 | **Full 3-axis calibration** | Auto-axis 6-face ellipsoid + 60 s gyro bias; live gravity **`9.81831 m/s²` (`0.119%` error)**; residual gyro **`[-0.0016, +0.0003, -0.0003] rad/s`** |
 | **Live AP Stream (`192.168.4.1:8766`)** | **`100.000 Hz`** IMU · **`2.000 FPS`** `640×480` JPEG · **`0`** missing IDs · **`0`** read errors · max dt **`14.523 ms`** → **`PASS`** |
+| **Android App (`android-app/`)** | Verified live on Android (`V2648`) with `5G+` ON via native `WifiBinderModule`; live `OV5647` preview, `|a| ≈ 9.8 m/s²`, tilt-proof IMU `LEFT`/`RIGHT`/`180°`, LiteRT FP16 landmark capture & save |
 
 ---
 
@@ -65,7 +66,7 @@ Companion Host (Laptop Verify → Target Android App):
 | Belt Hardware (`belt-hardware/`) | Final `belt_layout_v1.jpg`, simplified monochrome architecture SVGs/4K PNGs, BOM, exact wiring map, component photo, Phase 4.3 charts, and V2 `VL53L0X` ToF spec. |
 | Pi Node (`pi-node/`) | Hardened `visionx_server_v2.py` (`SIGTERM` + clean shutdown), `visionx_server.py`, `check_imu_freshness.py`, `calibrate_bmi270_full.py`, `verify_visionx.py`, `setup_fresh.sh`, and [`Pi_Zero_2W_Setup_and_Verification_Guide.md`](pi-node/Pi_Zero_2W_Setup_and_Verification_Guide.md). |
 | Laptop Live & Verify (`laptop-live/`) | Live AP verifier (`pi_verify_live.py`, `VisionX_Pi_Verify.ipynb`), updated full-precision `visionx_calibration.json`, Phase 4.3 runtime (`live_dashboard.py`, `online_dtw.py`, `sequence_dtw.py`, `route_memory.py`, `journey_recorder.py`, `adaptive_motion.py`, `orientation_analysis.py`), and 5 passing test suites. |
-| Android App (`android-app/`) | Integration contract & folder placeholder for the Java/XML Android companion app. |
+| Android App (`android-app/`) | Complete **React Native** companion app (`VX` monogram logo, 3 zero-scroll screens, `WifiBinderModule`, amplitude-graded `HapticsModule`, live camera preview, offline TTS, and embedded **`VXN-RAMNet v2`** LiteRT FP16 engine). |
 | Documentation (`docs/`) | Complete zero-formula specification [`VisionX_Architecture_2026-12-31.md`](docs/VisionX_Architecture_2026-12-31.md), handover, runbook, limitations/roadmap, and `VXN-RAMNet` boundary. |
 | Experiments (`experiments/`) | Measured Phase 4.1 / 4.2 / 4.3 results and 16 raw journey recordings for offline replay. |
 | Verification (`verification/`) | Checksum manifest, audits & independent replay scripts. |
@@ -94,7 +95,7 @@ See [`docs/VisionX_Architecture_2026-12-31.md`](docs/VisionX_Architecture_2026-1
 ```text
 VisionX/
 ├── README.md                         # Project documentation
-├── android-app/                      # Planned Android companion app contract
+├── android-app/                      # React Native V1 app (VXN-RAMNet v2 + LiteRT FP16)
 ├── belt-hardware/                    # V1 belt layout, simplified diagrams & V2 ToF notes
 ├── docs/                             # VisionX_Architecture_2026-12-31.md & core docs
 ├── experiments/                      # Phase 4.1–4.3 results & 16 raw journey recordings
@@ -125,5 +126,5 @@ python test_online.py
 python test_recorder_hooks.py
 ```
 
-### 3. Next Milestone: Android App V1
-Build the Android companion app connecting to **`192.168.4.1:8766`**, applying `visionx_calibration.json` once, running the exported **`VXN-RAMNet`** engine (`Packet in → User Action out`), and speaking priority-ordered cues via bone-conduction earphones.
+### 3. Android App V1 (APK via GitHub Releases)
+Download the latest prebuilt **`app-debug.apk`** from **GitHub Releases** on this repository (or build it from [`android-app/README.md`](android-app/README.md)), install it on your Android phone, connect phone Wi-Fi to **`VisionX-Belt`**, open **VisionX**, and tap **Connect** → **Teach Route** / **Start Guiding**.
