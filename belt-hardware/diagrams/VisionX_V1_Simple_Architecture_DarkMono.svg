@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1120" viewBox="0 0 1920 1120" role="img" aria-label="VisionX V1 Simple Complete Architecture">
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Inter, Arial, Helvetica, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; fill: #9096A0; letter-spacing: 1.8px; }
+      .title { font-size: 30px; font-weight: 700; fill: #ECEEF1; letter-spacing: -0.3px; }
+      .subtitle { font-size: 14.5px; font-weight: 400; fill: #9096A0; }
+      .sec { font-size: 12.2px; font-weight: 700; fill: #ECEEF1; letter-spacing: 0.9px; }
+      .ct { font-size: 14px; font-weight: 700; fill: #ECEEF1; }
+      .cb { font-size: 12px; font-weight: 400; fill: #C8CCD2; }
+      .cm { font-size: 11px; font-weight: 400; fill: #9096A0; }
+      .chip { font-size: 10px; font-weight: 700; letter-spacing: 0.6px; }
+      .foot { font-size: 11px; font-weight: 400; fill: #9096A0; }
+    </style>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B1E23" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrHi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.6 5 L 0 8.8 z" fill="#D4D8DE"/>
+    </marker>
+    <marker id="arrMid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.4" markerHeight="6.4" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.6 5 L 0 8.8 z" fill="#A0A6B0"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.6 5 L 0 8.8 z" fill="#5E646D"/>
+    </marker>
+  </defs>
+  <rect width="1920" height="1120" fill="#111214"/>
+  <rect width="1920" height="1120" fill="url(#grid)"/>
+
+<line x1="48" y1="22" x2="1872" y2="22" stroke="#D4D8DE" stroke-width="1.6"/>
+<text x="48" y="48" class="eyebrow">VISIONX  ·  WEARABLE ASSISTIVE NAVIGATION BELT  ·  SIMPLE COMPLETE FLOW</text>
+<text x="48" y="84" class="title">VisionX V1 — How the Entire System Works</text>
+<text x="48" y="110" class="subtitle">A wearable belt captures what is ahead and how you move, sends it to your phone over its own Wi-Fi, runs VXN-RAMNet, and speaks simple directions into bone-conduction earphones.</text>
+<g><rect x="1506" y="36" width="134" height="22" rx="4" fill="#1E2126" stroke="#A0A6B0" stroke-width="0.9"/><text x="1573.0" y="50.5" text-anchor="middle" class="chip" fill="#ECEEF1">V1: BELT COMPLETE</text></g>
+<g><rect x="1650" y="36" width="132" height="22" rx="4" fill="#1E2126" stroke="#A0A6B0" stroke-width="0.9"/><text x="1716.0" y="50.5" text-anchor="middle" class="chip" fill="#ECEEF1">CORE: VXN-RAMNet</text></g>
+<g><rect x="1792" y="36" width="120" height="22" rx="4" fill="#16181B" stroke="#5E646D" stroke-width="0.9"/><text x="1852.0" y="50.5" text-anchor="middle" class="chip" fill="#9096A0">V2: +DISTANCE</text></g>
+<line x1="48" y1="128" x2="1872" y2="128" stroke="#363B43" stroke-width="1.1"/>
+<rect x="48" y="156" width="396" height="704" rx="11" fill="#16181B" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="48" y="156" width="396" height="38" rx="11" fill="#272B32" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="49" y="178" width="394" height="16" fill="#272B32"/>
+  <line x1="48" y1="194" x2="444" y2="194" stroke="#5E646D" stroke-width="1"/>
+  <rect x="60" y="165" width="26" height="20" rx="4" fill="#111214" stroke="#A0A6B0" stroke-width="1"/>
+  <text x="73" y="178.8" text-anchor="middle" font-size="11" font-weight="700" fill="#ECEEF1">1</text>
+  <text x="96" y="179" class="sec">WEARABLE BELT (PI ZERO 2 W)</text>
+<rect x="492" y="156" width="290" height="704" rx="11" fill="#16181B" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="492" y="156" width="290" height="38" rx="11" fill="#272B32" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="493" y="178" width="288" height="16" fill="#272B32"/>
+  <line x1="492" y1="194" x2="782" y2="194" stroke="#5E646D" stroke-width="1"/>
+  <rect x="504" y="165" width="26" height="20" rx="4" fill="#111214" stroke="#A0A6B0" stroke-width="1"/>
+  <text x="517" y="178.8" text-anchor="middle" font-size="11" font-weight="700" fill="#ECEEF1">2</text>
+  <text x="540" y="179" class="sec">DIRECT WI-FI LINK</text>
+<rect x="830" y="156" width="588" height="704" rx="11" fill="#16181B" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="830" y="156" width="588" height="38" rx="11" fill="#272B32" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="831" y="178" width="586" height="16" fill="#272B32"/>
+  <line x1="830" y1="194" x2="1418" y2="194" stroke="#5E646D" stroke-width="1"/>
+  <rect x="842" y="165" width="26" height="20" rx="4" fill="#111214" stroke="#A0A6B0" stroke-width="1"/>
+  <text x="855" y="178.8" text-anchor="middle" font-size="11" font-weight="700" fill="#ECEEF1">3</text>
+  <text x="878" y="179" class="sec">MOBILE APP (RUNS VXN-RAMNet)</text>
+<rect x="1466" y="156" width="406" height="704" rx="11" fill="#16181B" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="1466" y="156" width="406" height="38" rx="11" fill="#272B32" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="1467" y="178" width="404" height="16" fill="#272B32"/>
+  <line x1="1466" y1="194" x2="1872" y2="194" stroke="#5E646D" stroke-width="1"/>
+  <rect x="1478" y="165" width="26" height="20" rx="4" fill="#111214" stroke="#A0A6B0" stroke-width="1"/>
+  <text x="1491" y="178.8" text-anchor="middle" font-size="11" font-weight="700" fill="#ECEEF1">4</text>
+  <text x="1514" y="179" class="sec">VOICE GUIDANCE</text>
+<rect x="66" y="212" width="360" height="94" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="81" y="237" font-size="13.5" font-weight="700" fill="#ECEEF1">Camera (OV5647 V1.3)</text>
+  <g><rect x="369" y="222" width="46" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="392.0" y="235.0" text-anchor="middle" class="chip" fill="#ECEEF1">V1</text></g>
+  <line x1="79" y1="247" x2="413" y2="247" stroke="#363B43" stroke-width="0.9"/>
+  <text x="81" y="267" class="cb">Looks straight ahead from the belt</text>
+  <text x="81" y="286" class="cb">Takes clear 640×480 photos (2 per sec)</text>
+<rect x="66" y="324" width="360" height="94" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="81" y="349" font-size="13.5" font-weight="700" fill="#ECEEF1">Motion Sensor (BMI270)</text>
+  <g><rect x="369" y="334" width="46" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="392.0" y="347.0" text-anchor="middle" class="chip" fill="#ECEEF1">V1</text></g>
+  <line x1="79" y1="359" x2="413" y2="359" stroke="#363B43" stroke-width="0.9"/>
+  <text x="81" y="379" class="cb">Feels walking, stopping &amp; turning</text>
+  <text x="81" y="398" class="cb">Reads motion 100 times per second</text>
+<rect x="66" y="436" width="360" height="94" rx="8" fill="#16181B" stroke="#5E646D" stroke-width="1.25" stroke-dasharray="5,4"/>
+  <text x="81" y="461" font-size="13.5" font-weight="700" fill="#ECEEF1">Distance Sensor (VL53L0X)</text>
+  <g><rect x="356.2" y="446" width="58.800000000000004" height="19" rx="4" fill="#272B32" stroke="#5E646D" stroke-width="0.9"/><text x="385.59999999999997" y="459.0" text-anchor="middle" class="chip" fill="#9096A0">V2 PLAN</text></g>
+  <line x1="79" y1="471" x2="413" y2="471" stroke="#363B43" stroke-width="0.9"/>
+  <text x="81" y="491" class="cb">Measures obstacle distance in front</text>
+  <text x="81" y="510" class="cb">Will be added in VisionX V2 for safety</text>
+<rect x="66" y="546" width="360" height="30" rx="5" fill="#272B32" stroke="#363B43" stroke-width="1"/>
+<text x="246.0" y="565" text-anchor="middle" font-size="10.8" font-weight="600" fill="#C8CCD2">Camera + Motion Sensor fixed tightly together</text>
+<rect x="66" y="592" width="360" height="108" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="81" y="617" font-size="13.5" font-weight="700" fill="#ECEEF1">Packet Builder (on Pi)</text>
+  <g><rect x="356.2" y="602" width="58.800000000000004" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="385.59999999999997" y="615.0" text-anchor="middle" class="chip" fill="#ECEEF1">2 / SEC</text></g>
+  <line x1="79" y1="627" x2="413" y2="627" stroke="#363B43" stroke-width="0.9"/>
+  <text x="81" y="647" class="cb">Combines 1 photo + matching motion</text>
+  <text x="81" y="666" class="cb">Adds exact time stamp so nothing</text>
+  <text x="81" y="685" class="cb">falls out of sync</text>
+<rect x="66" y="716" width="360" height="92" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="81" y="741" font-size="13.5" font-weight="700" fill="#ECEEF1">Pi Wi-Fi Hotspot</text>
+  <g><rect x="356.2" y="726" width="58.800000000000004" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="385.59999999999997" y="739.0" text-anchor="middle" class="chip" fill="#ECEEF1">HOTSPOT</text></g>
+  <line x1="79" y1="751" x2="413" y2="751" stroke="#363B43" stroke-width="0.9"/>
+  <text x="81" y="771" class="cb">Pi creates its own private Wi-Fi</text>
+  <text x="81" y="790" class="cb">No internet, SIM, or GPS required</text>
+<text x="246.0" y="836" text-anchor="middle" class="cm">No heavy AI runs on the belt — stays light &amp; cool</text>
+<line x1="426" y1="259" x2="434" y2="259" stroke="#A0A6B0" stroke-width="1.6"/>
+<line x1="426" y1="371" x2="434" y2="371" stroke="#A0A6B0" stroke-width="1.6"/>
+<line x1="426" y1="483" x2="434" y2="483" stroke="#5E646D" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="434" y1="259" x2="434" y2="646" stroke="#A0A6B0" stroke-width="1.6"/>
+<path d="M 434 646 L 426 646" fill="none" stroke="#A0A6B0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 246.0 700 L 246.0 716" fill="none" stroke="#D4D8DE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<rect x="510" y="282" width="254" height="152" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="525" y="307" font-size="13.5" font-weight="700" fill="#ECEEF1">What Each Packet Sends</text>
+  <g><rect x="707" y="292" width="46" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="730.0" y="305.0" text-anchor="middle" class="chip" fill="#ECEEF1">2 FPS</text></g>
+  <line x1="523" y1="317" x2="751" y2="317" stroke="#363B43" stroke-width="0.9"/>
+  <text x="525" y="337" class="cb">1. One forward photo</text>
+  <text x="525" y="356" class="cb">2. Motion readings (last 0.5 s)</text>
+  <text x="525" y="375" class="cb">3. Time &amp; packet number</text>
+  <text x="525" y="394" class="cb">4. Obstacle distance (V2 only)</text>
+  <text x="525" y="413" class="cb">Sent 2 times every second</text>
+<rect x="510" y="472" width="254" height="84" rx="8" fill="#272B32" stroke="#D4D8DE" stroke-width="1.6"/>
+<text x="637.0" y="500" text-anchor="middle" class="chip" fill="#9096A0">SIMPLE DATA FLOW</text>
+<text x="637.0" y="524" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ECEEF1">Photo + Motion Packet</text>
+<text x="637.0" y="542" text-anchor="middle" class="cm">Belt  →  Phone (private Wi-Fi)</text>
+<rect x="510" y="600" width="254" height="114" rx="8" fill="#16181B" stroke="#5E646D" stroke-width="1.25" stroke-dasharray="5,4"/>
+  <text x="525" y="625" font-size="13.5" font-weight="700" fill="#ECEEF1">Connection Check</text>
+  <g><rect x="700.6" y="610" width="52.400000000000006" height="19" rx="4" fill="#272B32" stroke="#5E646D" stroke-width="0.9"/><text x="726.8000000000001" y="623.0" text-anchor="middle" class="chip" fill="#9096A0">SAFETY</text></g>
+  <line x1="523" y1="635" x2="751" y2="635" stroke="#363B43" stroke-width="0.9"/>
+  <text x="525" y="655" class="cb">Phone checks if packets keep</text>
+  <text x="525" y="674" class="cb">arriving on time</text>
+  <text x="525" y="693" class="cb">Warns user if link drops</text>
+<rect x="510" y="744" width="254" height="86" rx="8" fill="#1E2126" stroke="#363B43" stroke-width="1"/>
+<text x="524" y="771" font-size="12" font-weight="700" fill="#ECEEF1">Why Direct Wi-Fi?</text>
+<text x="524" y="792" class="cb">• Works indoors &amp; offline</text>
+<text x="524" y="812" class="cb">• Keeps photos private on phone</text>
+<path d="M 426 762 L 468 762 L 468 358 L 510 358" fill="none" stroke="#D4D8DE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<g><rect x="444.0" y="550" width="48" height="20" rx="4" fill="#111214" stroke="#5E646D" stroke-width="1"/><text x="468" y="563.5" text-anchor="middle" class="chip" fill="#C8CCD2">Wi-Fi</text></g>
+<path d="M 637.0 434 L 637.0 472" fill="none" stroke="#D4D8DE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<rect x="848" y="212" width="552" height="88" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="863" y="237" font-size="13.5" font-weight="700" fill="#ECEEF1">Receive &amp; Clean Packet</text>
+  <g><rect x="1336.6" y="222" width="52.400000000000006" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1362.8" y="235.0" text-anchor="middle" class="chip" fill="#ECEEF1">STEP A</text></g>
+  <line x1="861" y1="247" x2="1387" y2="247" stroke="#363B43" stroke-width="0.9"/>
+  <text x="863" y="267" class="cb">Connects automatically to the belt's Wi-Fi hotspot</text>
+  <text x="863" y="286" class="cb">Drops old delayed packets so directions are never late</text>
+<path d="M 764 514 L 806 514 L 806 256 L 848 256" fill="none" stroke="#D4D8DE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<g><rect x="779.0" y="376" width="54" height="20" rx="4" fill="#111214" stroke="#5E646D" stroke-width="1"/><text x="806" y="389.5" text-anchor="middle" class="chip" fill="#C8CCD2">Packet</text></g>
+<rect x="845" y="323" width="558" height="364" rx="12" fill="none" stroke="#363B43" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="848" y="326" width="552" height="358" rx="10" fill="#16181B" stroke="#D4D8DE" stroke-width="2.1"/>
+<rect x="848" y="326" width="552" height="40" rx="10" fill="#272B32" stroke="#D4D8DE" stroke-width="1.6"/>
+<rect x="849" y="348" width="550" height="18" fill="#272B32"/>
+<line x1="848" y1="366" x2="1400" y2="366" stroke="#A0A6B0" stroke-width="1"/>
+<g><rect x="860" y="336" width="118" height="20" rx="4" fill="#111214" stroke="#D4D8DE" stroke-width="0.9"/><text x="919.0" y="349.5" text-anchor="middle" class="chip" fill="#ECEEF1">BRAIN INSIDE APP</text></g>
+<text x="990" y="351" font-size="14.5" font-weight="700" fill="#ECEEF1">VXN-RAMNet</text>
+<text x="1386" y="350" text-anchor="end" class="cm">Packet in  →  What to do out</text>
+<rect x="862" y="382" width="254.0" height="118" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="877" y="407" font-size="13.5" font-weight="700" fill="#ECEEF1">Learning Mode</text>
+  <g><rect x="1027.0" y="392" width="78.0" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1066.0" y="405.0" text-anchor="middle" class="chip" fill="#ECEEF1">TEACH ONCE</text></g>
+  <line x1="875" y1="417" x2="1103.0" y2="417" stroke="#363B43" stroke-width="0.9"/>
+  <text x="877" y="437" class="cb">Walk the route one time</text>
+  <text x="877" y="456" class="cb">Saves key visual landmarks &amp;</text>
+  <text x="877" y="475" class="cb">turns into route memory</text>
+<rect x="1132.0" y="382" width="254.0" height="118" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1147.0" y="407" font-size="13.5" font-weight="700" fill="#ECEEF1">Assist Mode</text>
+  <g><rect x="1297.0" y="392" width="78.0" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1336.0" y="405.0" text-anchor="middle" class="chip" fill="#ECEEF1">GUIDE LIVE</text></g>
+  <line x1="1145.0" y1="417" x2="1373.0" y2="417" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1147.0" y="437" class="cb">Matches live photo + motion</text>
+  <text x="1147.0" y="456" class="cb">against saved route memory</text>
+  <text x="1147.0" y="475" class="cb">Keeps track using DTW syncing</text>
+<rect x="862" y="524" width="524" height="142" rx="8" fill="#272B32" stroke="#A0A6B0" stroke-width="1.25"/>
+  <text x="877" y="549" font-size="13.5" font-weight="700" fill="#ECEEF1">Decides What the User Should Do</text>
+  <g><rect x="1322.6" y="534" width="52.400000000000006" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1348.8" y="547.0" text-anchor="middle" class="chip" fill="#ECEEF1">OUTPUT</text></g>
+  <line x1="875" y1="559" x2="1373" y2="559" stroke="#363B43" stroke-width="0.9"/>
+  <text x="877" y="579" class="cb">Uses EfficientNet-B0 to recognize places + IMU to confirm turns.</text>
+  <text x="877" y="598" class="cb">Outputs one clear, honest answer every half-second:</text>
+  <text x="877" y="617" class="cb">• On route → Go straight / Left turn ahead / Turn left / Turn right / Arrived</text>
+  <text x="877" y="636" class="cb">• Not sure → Walk slowly (never forces a risky guess)</text>
+  <text x="877" y="655" class="cb">• Unknown place → Off route, please pause</text>
+<path d="M 1124.0 300 L 1124.0 326" fill="none" stroke="#D4D8DE" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 1116.0 441 L 1132.0 441" fill="none" stroke="#D4D8DE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 989.0 500 L 989.0 524" fill="none" stroke="#A0A6B0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 1259.0 500 L 1259.0 524" fill="none" stroke="#A0A6B0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<rect x="848" y="710" width="174.66666666666666" height="124" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="863" y="735" font-size="12.6" font-weight="700" fill="#ECEEF1">Saved Routes</text>
+  <line x1="861" y1="745" x2="1009.6666666666666" y2="745" stroke="#363B43" stroke-width="0.9"/>
+  <text x="863" y="765" class="cb">Stored offline on phone</text>
+  <text x="863" y="784" class="cb">Small &amp; fast to load</text>
+  <text x="863" y="803" class="cb">No cloud needed</text>
+<rect x="1036.6666666666667" y="710" width="174.66666666666666" height="124" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1051.6666666666667" y="735" font-size="12.6" font-weight="700" fill="#ECEEF1">Simple App Controls</text>
+  <line x1="1049.6666666666667" y1="745" x2="1198.3333333333335" y2="745" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1051.6666666666667" y="765" class="cb">Start Learning</text>
+  <text x="1051.6666666666667" y="784" class="cb">Start Guiding</text>
+  <text x="1051.6666666666667" y="803" class="cb">Big Stop Button</text>
+<rect x="1225.3333333333333" y="710" width="174.66666666666666" height="124" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1240.3333333333333" y="735" font-size="12.6" font-weight="700" fill="#ECEEF1">Test Log Saver</text>
+  <line x1="1238.3333333333333" y1="745" x2="1387.0" y2="745" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1240.3333333333333" y="765" class="cb">Saves walk records</text>
+  <text x="1240.3333333333333" y="784" class="cb">for checking accuracy</text>
+  <text x="1240.3333333333333" y="803" class="cb">&amp; improving VXN</text>
+<path d="M 935.3333333333334 684 L 935.3333333333334 710" fill="none" stroke="#A0A6B0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 1124.0 710 L 1124.0 684" fill="none" stroke="#A0A6B0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 1312.6666666666665 684 L 1312.6666666666665 710" fill="none" stroke="#A0A6B0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 848 656 L 764 656" fill="none" stroke="#5E646D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4" marker-end="url(#arrDim)"/>
+<path d="M 510 656 L 426 762" fill="none" stroke="#5E646D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4" marker-end="url(#arrDim)"/>
+<rect x="1484" y="212" width="370" height="62" rx="8" fill="#272B32" stroke="#D4D8DE" stroke-width="1.6"/>
+<text x="1669.0" y="236" text-anchor="middle" class="chip" fill="#9096A0">SPEECH PRIORITY ORDER</text>
+<text x="1669.0" y="259" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ECEEF1">1. Fault  →  2. Obstacle  →  3. Route</text>
+<rect x="1484" y="292" width="370" height="92" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1499" y="317" font-size="13.5" font-weight="700" fill="#ECEEF1">1. Connection Lost</text>
+  <g><rect x="1797" y="302" width="46" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1820.0" y="315.0" text-anchor="middle" class="chip" fill="#ECEEF1">TOP</text></g>
+  <line x1="1497" y1="327" x2="1841" y2="327" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1499" y="347" class="cb">Speaks first if belt stops sending:</text>
+  <text x="1499" y="366" class="cb">"Sensor disconnected, please pause"</text>
+<rect x="1484" y="400" width="370" height="92" rx="8" fill="#16181B" stroke="#5E646D" stroke-width="1.25" stroke-dasharray="5,4"/>
+  <text x="1499" y="425" font-size="13.5" font-weight="700" fill="#ECEEF1">2. Obstacle Ahead (V2)</text>
+  <g><rect x="1784.2" y="410" width="58.800000000000004" height="19" rx="4" fill="#272B32" stroke="#5E646D" stroke-width="0.9"/><text x="1813.6000000000001" y="423.0" text-anchor="middle" class="chip" fill="#9096A0">V2 PLAN</text></g>
+  <line x1="1497" y1="435" x2="1841" y2="435" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1499" y="455" class="cb">Works even if route is uncertain:</text>
+  <text x="1499" y="474" class="cb">"Stop, obstacle ahead"</text>
+<rect x="1484" y="508" width="370" height="98" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1499" y="533" font-size="13.5" font-weight="700" fill="#ECEEF1">3. Route Guidance (V1)</text>
+  <g><rect x="1797" y="518" width="46" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1820.0" y="531.0" text-anchor="middle" class="chip" fill="#ECEEF1">V1</text></g>
+  <line x1="1497" y1="543" x2="1841" y2="543" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1499" y="563" class="cb">Clear short cues from VXN-RAMNet:</text>
+  <text x="1499" y="582" class="cb">"Turn left", "Go straight", "Off route"</text>
+<rect x="1484" y="624" width="370" height="86" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1499" y="649" font-size="13.5" font-weight="700" fill="#ECEEF1">Offline Phone Speech</text>
+  <g><rect x="1797" y="634" width="46" height="19" rx="4" fill="#272B32" stroke="#A0A6B0" stroke-width="0.9"/><text x="1820.0" y="647.0" text-anchor="middle" class="chip" fill="#ECEEF1">TTS</text></g>
+  <line x1="1497" y1="659" x2="1841" y2="659" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1499" y="679" class="cb">Immediately cuts off outdated cues</text>
+  <text x="1499" y="698" class="cb">No internet voice required</text>
+<rect x="1484" y="728" width="370" height="106" rx="10" fill="#272B32" stroke="#D4D8DE" stroke-width="1.9"/>
+<path d="M 1507 785 A 15 15 0 1 1 1537 785" fill="none" stroke="#ECEEF1" stroke-width="2.8" stroke-linecap="round"/>
+<rect x="1502" y="783" width="9" height="16" rx="4" fill="#ECEEF1"/>
+<rect x="1533" y="783" width="9" height="16" rx="4" fill="#ECEEF1"/>
+<text x="1560" y="768" font-size="14" font-weight="700" fill="#ECEEF1">Bone-Conduction Earphones</text>
+<text x="1560" y="789" class="cb">Ears stay open so you still hear</text>
+<text x="1560" y="807" class="cb">traffic, footsteps &amp; people nearby.</text>
+<path d="M 1400 596 L 1442 596 L 1442 557 L 1484 557" fill="none" stroke="#D4D8DE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<g><rect x="1416.0" y="590" width="52" height="20" rx="4" fill="#111214" stroke="#5E646D" stroke-width="1"/><text x="1442" y="603.5" text-anchor="middle" class="chip" fill="#C8CCD2">Action</text></g>
+<path d="M 1669.0 606 L 1669.0 624" fill="none" stroke="#A0A6B0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<path d="M 1669.0 710 L 1669.0 728" fill="none" stroke="#D4D8DE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 1854 338 L 1866 338 L 1866 667 L 1854 667" fill="none" stroke="#A0A6B0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrMid)"/>
+<line x1="1854" y1="446" x2="1866" y2="446" stroke="#5E646D" stroke-width="1.3" stroke-dasharray="4,3"/>
+<rect x="48" y="886" width="1824" height="152" rx="11" fill="#16181B" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="48" y="886" width="1824" height="38" rx="11" fill="#272B32" stroke="#5E646D" stroke-width="1.35"/>
+  <rect x="49" y="908" width="1822" height="16" fill="#272B32"/>
+  <line x1="48" y1="924" x2="1872" y2="924" stroke="#5E646D" stroke-width="1"/>
+  <rect x="60" y="895" width="26" height="20" rx="4" fill="#111214" stroke="#A0A6B0" stroke-width="1"/>
+  <text x="73" y="908.8" text-anchor="middle" font-size="11" font-weight="700" fill="#ECEEF1">PW</text>
+  <text x="96" y="909" class="sec">BELT V1 POWER FLOW (HOOK &amp; LOOP WAIST STRAP)</text>
+<rect x="68" y="938" width="260" height="82" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="83" y="963" font-size="13" font-weight="700" fill="#ECEEF1">18650 Battery</text>
+  <line x1="81" y1="973" x2="315" y2="973" stroke="#363B43" stroke-width="0.9"/>
+  <text x="83" y="993" class="cb">1200 mAh rechargeable cell</text>
+<rect x="368" y="938" width="290" height="82" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="383" y="963" font-size="13" font-weight="700" fill="#ECEEF1">IP5310 Charge &amp; 5V Module</text>
+  <line x1="381" y1="973" x2="645" y2="973" stroke="#363B43" stroke-width="0.9"/>
+  <text x="383" y="993" class="cb">USB-C charging · 5V power out</text>
+<rect x="698" y="938" width="270" height="82" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="713" y="963" font-size="13" font-weight="700" fill="#ECEEF1">AD2212 Power Switch</text>
+  <line x1="711" y1="973" x2="955" y2="973" stroke="#363B43" stroke-width="0.9"/>
+  <text x="713" y="993" class="cb">Press to turn belt ON / OFF</text>
+<rect x="1008" y="938" width="280" height="82" rx="8" fill="#1E2126" stroke="#5E646D" stroke-width="1.25"/>
+  <text x="1023" y="963" font-size="13" font-weight="700" fill="#ECEEF1">Raspberry Pi Zero 2 W</text>
+  <line x1="1021" y1="973" x2="1275" y2="973" stroke="#363B43" stroke-width="0.9"/>
+  <text x="1023" y="993" class="cb">Powers Pi, camera &amp; motion sensor</text>
+<path d="M 328 979 L 368 979" fill="none" stroke="#D4D8DE" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 658 979 L 698 979" fill="none" stroke="#D4D8DE" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<path d="M 968 979 L 1008 979" fill="none" stroke="#D4D8DE" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrHi)"/>
+<rect x="1322" y="938" width="528" height="82" rx="8" fill="#1E2126" stroke="#363B43" stroke-width="1"/>
+<text x="1342" y="967" font-size="12.5" font-weight="700" fill="#ECEEF1">V1  vs  V2  Summary</text>
+<text x="1342" y="989" class="cb">• V1 (Now): Camera + Motion + Phone VXN-RAMNet + Earphones</text>
+<text x="1342" y="1008" class="cb">• V2 (Next): Adds VL53L0X distance sensor for obstacle safety</text>
+<rect x="48" y="1056" width="1824" height="36" rx="6" fill="#16181B" stroke="#363B43" stroke-width="1"/>
+<line x1="72" y1="1074" x2="108" y2="1074" stroke="#D4D8DE" stroke-width="2.2"/>
+<text x="116" y="1078" class="cm">Active V1 Flow</text>
+<line x1="238" y1="1074" x2="274" y2="1074" stroke="#5E646D" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="282" y="1078" class="cm">Planned V2 (Distance Sensor) / Connection Check</text>
+<text x="1852" y="1078" text-anchor="end" class="foot">VisionX V1  ·  Assistive Research Prototype (Always use alongside a primary mobility aid)</text>
+</svg>
